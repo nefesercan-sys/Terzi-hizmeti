@@ -131,9 +131,7 @@ export default function HurmaTerziPage() {
               Paça Kısaltma, Bel Daraltma, Fermuar Değişimi
             </h1>
             <p className="hero-desc">
-              Hurma mahallesine özel adrese servisli terzi hizmeti. Paça kısaltma, fermuar
-              değişimi, bel daraltma, özel dikim, gelinlik tadilatı —
-              ₺200'den başlayan fiyatlarla; normal işler aynı gün, acil işler 1–2 saatte teslim.
+              Hurma mahallesine özel adrese servisli terzi hizmeti. Paça kısaltma, fermuar değişimi ve bel daraltma ₺200'den; tadilatta normal işler aynı gün, acil işler 1–2 saatte teslim. Özel dikim ve gelinlik tadilatında fiyat ve süre işe göre belirlenir.
             </p>
             <div className="hero-btns">
               <a href={WA_DEF} target="_blank" rel="noopener noreferrer" className="btn-primary">💬 WhatsApp'tan Yazın →</a>

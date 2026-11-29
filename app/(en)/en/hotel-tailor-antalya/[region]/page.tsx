@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: { params: Promise<{ region: s
         'x-default': `${SITE}/otele-gelen-terzi-antalya/${r.slug}`,
       },
     }),
-    openGraph: { title, description: kwd, url, type: 'website', locale: 'en_US', siteName: 'Terzi Can Antalya', images: [{ url: ogImage, width: 1200, height: 630, alt: `Hotel tailor in ${r.name}` }] },
+    openGraph: { title, description: kwd, url, type: 'website', locale: 'en_US', siteName: 'Terzi Can Antalya', images: [{ url: ogImage, width: 1024, height: 1024, alt: `Hotel tailor in ${r.name}` }] },
     twitter: { card: 'summary_large_image', title, description: kwd, images: [ogImage] },
     robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large' } },
   };

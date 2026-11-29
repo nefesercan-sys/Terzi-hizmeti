@@ -54,7 +54,7 @@ Aktiviteler: plaj (Konyaaltı, Lara), tarihi (Kaleiçi, Perge, Aspendos, Myra, O
 
 ## 6. Sitelerde dikkat edilecek kurallar (sahip kararları, Kasım 2026)
 - Ev ve otele alım-teslim her bölgede ücretsiz (tek genel kural). 08:00–23:00, her gün. WhatsApp +90 531 898 64 18.
-- Hizmet YOK: gelinlik dikimi (sadece tadilat), düğme ve astar hizmeti, kuru temizleme/ütü/çamaşır (şimdilik), ilan/pazar/bal (gizli).
+- Hizmet YOK: gelinlik dikimi (sadece tadilat), kuru temizleme/ütü/çamaşır (şimdilik), ilan/pazar/bal (gizli). (Düğme ve astar 29 Kasım 2026'da sahip onayıyla VAR; aşağıya bakın.)
 - Hizmet var: tadilat (paça/bel/kol/boy kısaltma-daraltma ₺200'den = €4; fermuar ₺300'den = €5 (pantolon/standart ve mont/ceket/deri fermuarı); deri ceket/pantolon/yelek ₺400'den = €7; kot ~₺200'den), abiye-gelinlik TADİLATI: SABİT FİYAT YOK, 'fotoğrafa veya işin detayına göre' (sahip kararı, Kasım 2026); süre: aynı gün veya duruma göre 1–2 gün; fiyatlara KDV DAHİLDİR (sahip kararı, 25 Kasım 2026); verilen fiyatlar başlangıç fiyatlarıdır, kesin fiyat kumaş ve işçilik detayına göre netleşir — her sayfanın altında not (sahip kararı, 26 Kasım 2026; components/FiyatNotu.tsx); tüm para birimleriyle ödeme (nakit/kart); otellerle ortaklık yok, tüm otellere hizmet; 20 yıl deneyim (2006'dan beri), seri üretim (Anavera Tekstil, alt marka; minimum adet yok; dünyaya gönderim).
 - DİKİM işlerinde (elbise, abiye, etek, pantolon, çocuk, damatlık/takım, özel dikim, yelek/tulum/bluz/eşofman dikimi) SABİT FİYAT YAZILMAZ: "fotoğrafa ve istediğiniz modele göre" (EN: by photo and the model you want; RU: по фото и желаемой модели; DE: nach Foto und gewünschtem Modell). Tek kaynak: lib/facts.ts BY_PHOTO_MODEL. Eski ₺800/₺1000/₺20.000 ve €40/€50/€1000 dikim fiyatları KALDIRILDI.
 - Teslim: acil 1–2 saat, normal işler aynı gün (işin durumuna göre), özel dikim modele/adede göre. "Ertesi gün / 24–48 saat / dakika / km" yazılmaz. Süre cümleleri lib/delivery.ts'ten.
@@ -83,3 +83,13 @@ Aktiviteler: plaj (Konyaaltı, Lara), tarihi (Kaleiçi, Perge, Aspendos, Myra, O
 - Gelinlik DİKİMİ yapılmaz (değişmedi); gelinlikte yalnızca tadilat.
 - Perde dikimi ve perde kısaltma yapılır (tül, fon perde). Fiyat kumaşa ve metreye göre; sabit fiyat ve süre yazılmaz.
 - Yabancı diller (26 Kasım, sahip isteği): "Fotoğraf gönderin, fiyat alın" 10 dilde açıklamada (lib/meta-fit.ts photoPrice; tekstil ve ölçü rehberi hariç). Başlıklarda dikim/tamir/tadilat mantığı o dilin kelimeleriyle (sewing/repairs/alterations, пошив/ремонт/подгонка, Nähen/Reparatur/Änderung…). swaphubs bölge sayfaları "Call a Tailor / Портной на дом / Schneider rufen" yönünde.
+
+### 29 Kasım 2026: Bağımsız denetim sonrası sahip kararları
+- Düğme dikme ve astar değişimi hizmeti VAR (sitelerdeki sayfalar doğru).
+- Promosyon/logolu tekstilde en az 50 adet kuralı geçerli. Seri üretimde (fason) adet projeye göre.
+- WhatsApp'tan 10 dilde cevap veriliyor ("4 dil" ifadeleri 10'a çevrildi). Personel/ekip/kurye iddiası yazılmaz.
+- Dikim ve tadilatta işçilik garantisi geçerli: beğenilmezse ücretsiz yeniden düzeltme.
+- KVKK aydınlatma metni şimdilik ertelendi (sahip kararı); hazırlanacaksa avukat onayı gerekir.
+- Belgelenmemiş indirim/kampanya yazılmaz (eski "%15 seri üretim indirimi" kaldırıldı). Otellerle ortaklık iddiası yazılmaz.
+- Gelinlik tadilatında süre işin kapsamına göre (iki sitede aynı metin); abiye tadilatı aynı gün.
+

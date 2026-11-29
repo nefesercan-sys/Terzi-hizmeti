@@ -67,7 +67,8 @@ export function buildFiyatJsonLd(lang: FLang) {
         hasOfferCatalog: {
           '@type': 'OfferCatalog', name: T.catalogName,
           itemListElement: priceRowsFor(lang).flatMap((g, i) => g.rows.map((p, j) => ({ p, i, j })).filter((x) => /[0-9]/.test(x.p)).map(({ p, i, j }) => ({
-            '@type': 'Offer', priceCurrency: lang === 'tr' ? 'TRY' : 'EUR', price: p.replace(/[^0-9]/g, ''),
+            // Fiyat her dilde TL'dir (TL önce yazılır; € yalnız yaklaşık karşılık). İlk sayı alınır: "₺200 (≈€4)" → 200 TRY.
+            '@type': 'Offer', priceCurrency: 'TRY', price: (p.match(/\d[\d.,]*/)?.[0] ?? '').replace(/[.,]/g, ''),
             itemOffered: { '@type': 'Service', name: T.priceNames[i][j] },
           }))),
         },

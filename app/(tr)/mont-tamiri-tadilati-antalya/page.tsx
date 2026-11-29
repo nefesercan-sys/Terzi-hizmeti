@@ -74,7 +74,7 @@ const jsonLd = {
         offers: [
           { '@type': 'Offer', name: 'Mont Kısaltma / Daraltma', price: '200', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
           { '@type': 'Offer', name: 'Mont Tamiri', price: '200', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
-          { '@type': 'Offer', name: 'Mont Fermuarı Değişimi', price: '200', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
+          { '@type': 'Offer', name: 'Mont Fermuarı Değişimi', price: '300', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
         ],
       },
     },

@@ -31,9 +31,9 @@ const EUR_ROWS: { icon: string; rows: (string | null)[] }[] = [
   { icon: '✂️', rows: [null, null, null, null] }, // dikimde sabit fiyat yok: FOREIGN_BY_PHOTO yazılır
 ];
 export const FOREIGN_NOTE: Record<'en' | 'de' | 'ru', string> = {
-  en: 'Starting prices in euro. Leather alterations (length etc.) from ₺400 (≈€7); coat and leather-jacket zippers from ₺300 (≈€5). Custom sewing has no fixed price: it is quoted by photo and the model you want. The final price is confirmed from your photo.',
-  de: 'Ab-Preise in Euro. Lederänderungen (z. B. Länge) ab ₺400 (≈€7); Reißverschlüsse für Mäntel und Lederjacken ab ₺300 (≈€5). Maßanfertigung hat keinen Festpreis: Der Preis richtet sich nach Foto und gewünschtem Modell. Der Endpreis wird anhand Ihres Fotos bestätigt.',
-  ru: 'Цены указаны «от», в евро. Переделка кожаных изделий (длина и др.) — от ₺400 (≈€7); замена молний на пальто, куртках и кожаных куртках — от ₺300 (≈€5). У пошива нет фиксированной цены: она определяется по фото и желаемой модели. Итоговая цена подтверждается по фото.',
+  en: 'Starting prices in Turkish lira, with the approximate euro value. Leather alterations (length etc.) from ₺400 (≈€7); coat and leather-jacket zippers from ₺300 (≈€5). Custom sewing has no fixed price: it is quoted by photo and the model you want. The final price is confirmed from your photo.',
+  de: 'Ab-Preise in Türkischer Lira, mit ungefährem Euro-Wert. Lederänderungen (z. B. Länge) ab ₺400 (≈€7); Reißverschlüsse für Mäntel und Lederjacken ab ₺300 (≈€5). Maßanfertigung hat keinen Festpreis: Der Preis richtet sich nach Foto und gewünschtem Modell. Der Endpreis wird anhand Ihres Fotos bestätigt.',
+  ru: 'Цены указаны «от», в турецких лирах, с примерным пересчётом в евро. Переделка кожаных изделий (длина и др.) — от ₺400 (≈€7); замена молний на пальто, куртках и кожаных куртках — от ₺300 (≈€5). У пошива нет фиксированной цены: она определяется по фото и желаемой модели. Итоговая цена подтверждается по фото.',
 };
 /** Dile göre fiyat tablosu: tr → ₺ (PRICE_ROWS), en/de/ru → € (EUR_ROWS). */
 export function priceRowsFor(lang: FLang): { icon: string; rows: string[] }[] {

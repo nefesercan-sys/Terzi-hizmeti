@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: { params: Promise<{ region: s
         'x-default': url,
       },
     }),
-    openGraph: { title, description: desc, url, type: 'website', locale: 'tr_TR', images: [{ url: 'https://terzihizmeti.com.tr/antalya-terzi-can-dikim-tamir-tadilat.jpg', width: 1200, height: 630, alt: 'Terzi Can Antalya · dikim, tamir, tadilat' }], },
+    openGraph: { title, description: desc, url, type: 'website', locale: 'tr_TR', images: [{ url: 'https://terzihizmeti.com.tr/antalya-terzi-can-dikim-tamir-tadilat.jpg', width: 1024, height: 1024, alt: 'Terzi Can Antalya · dikim, tamir, tadilat' }], },
     robots: { index: true, follow: true },
   };
 }

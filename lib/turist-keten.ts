@@ -857,7 +857,7 @@ const meta = (lang: TLang, title: string, desc: string, keywords: string[], url:
   alternates: withTwin({ canonical: url, languages }),
   openGraph: {
     title, description: desc, url, siteName: 'Terzi Can', locale: UI[lang].locale, type: 'website',
-    images: [{ url: image, width: 1200, height: 630, alt: imgAlt }],
+    images: [{ url: image, alt: imgAlt }], // boyut yazılmaz: görseller farklı ölçülerde (yanlış boyut önizlemeyi bozar),
   },
   twitter: { card: 'summary_large_image', title, description: desc, images: [image] },
   other: { 'geo.region': 'TR-07', 'geo.placename': 'Antalya' },

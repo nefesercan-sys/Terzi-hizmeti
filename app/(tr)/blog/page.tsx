@@ -30,6 +30,7 @@ export const metadata: Metadata = {
     title: 'Blog | Terzi Can Antalya',
     description: 'Dikim, tadilat ve kıyafet bakımı üzerine rehberler.',
     url: `${SITE}/blog`, siteName: 'Terzi Hizmeti', locale: 'tr_TR', type: 'website',
+    images: [{ url: 'https://terzihizmeti.com.tr/antalya-terzi-can-dikim-tamir-tadilat.jpg', width: 1200, height: 630, alt: 'Terzi Can Antalya · dikim, tamir, tadilat' }],
   },
 };
 

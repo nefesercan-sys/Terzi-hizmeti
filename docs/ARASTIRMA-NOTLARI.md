@@ -93,3 +93,4 @@ Aktiviteler: plaj (Konyaaltı, Lara), tarihi (Kaleiçi, Perge, Aspendos, Myra, O
 - Belgelenmemiş indirim/kampanya yazılmaz (eski "%15 seri üretim indirimi" kaldırıldı). Otellerle ortaklık iddiası yazılmaz.
 - Gelinlik tadilatında süre işin kapsamına göre (iki sitede aynı metin); abiye tadilatı aynı gün.
 - İkinci Google profili (cid=5846987472659818117, g.page/r/CYUmDLIgrCRREAE) sitelerde HİÇBİR şekilde kullanılmaz (link, yorum, şema, llms). Resmî profil tek: cid=6436895271281342624 (29 Kasım 2026, sahip kararı).
+- atakasa.com (Likya Home sineklik/panjur): hizmet YALNIZCA Antalya'da; Türkiye geneli, yurt içi/yurt dışı proje ya da kargo ifadesi yazılmaz (30 Kasım 2026, sahip kararı).

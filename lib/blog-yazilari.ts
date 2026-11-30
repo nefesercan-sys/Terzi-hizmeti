@@ -276,7 +276,7 @@ export const BLOG_YAZILARI: BlogYazi[] = [
     baslik: 'Terziye Gitmeden Önce Neler Hazırlanmalı? 6 Maddelik Liste',
     ozet: 'Tadilat için terziye giderken yanınıza ne almalısınız, hangi bilgileri vermelisiniz? Hızlı ve doğru sonuç için kontrol listesi.',
     tarih: '2026-10-31',
-    gorsel: '/gorseller/antalya-terzi-dikim-tamir-dikis-makinesi.webp',
+    gorsel: '/gorseller/antalya-terzi-dikim-tamir-elbise-tadilati.webp',
     gorselAlt: 'Dikiş makinesinde çalışan eller (örnek görsel)',
     giris: 'Terzide geçen süre ve işin sonucu, büyük ölçüde nasıl hazırlandığınıza bağlıdır. Doğru kıyafet, doğru ayakkabı ve net bir beklenti, ikinci provayı gereksiz kılabilir. İşte kısa bir kontrol listesi.',
     bolumler: [

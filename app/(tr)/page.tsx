@@ -475,7 +475,7 @@ export default function TerziHizmetiPage() {
             </div>
             <div className="gallery-grid">
               {[
-                { src:'/gorseller/antalya-terzi-dikim-tamir-dikis-makinesi.webp', alt:'Dikiş makinesinde çalışma – Antalya terzi: dikim, tamir, tadilat (örnek görsel)' },
+                { src:'/gorseller/antalya-terzi-dikim-tamir-elbise-tadilati.webp', alt:'Dikiş makinesinde çalışma – Antalya terzi: dikim, tamir, tadilat (örnek görsel)' },
                 { src:'/gorseller/antalya-tekstil-tisort-seri-uretim.webp', alt:'Tekstil atölyesi, katlanmış hazır giyim – Antalya terzi: dikim, tamir, tadilat (örnek görsel)' },
                 { src:'/gorseller/antalya-baskili-bez-canta-uretim.webp', alt:'Atölyede bez çantalar – Antalya terzi: dikim, tamir, tadilat (örnek görsel)' },
               ].map((g,i)=>(

@@ -8,7 +8,7 @@
 //   • Gelinlik/abiye tadilatı süresi: WEDDING_TIME ("işin durumuna göre"). Paça/bel/tamir "aynı gün" kuralı (lib/delivery.ts) değişmez.
 //   • Fiyatlara KDV DAHİLDİR (sahip kararı, 25 Kasım 2026; önceki kural 'KDV dahil değildir' idi).
 //   • Otellerle ortaklık YOKTUR; Antalya'daki tüm otellere hizmet verilir (HOTEL_NOTE).
-//   • Yabancı dil sayfalarında fiyat EURO; € fiyatlar TL fiyatın 56 TL/€ kuruyla karşılığıdır, tam euroya yuvarlanır (sahip kararı 25 Kasım 2026; eski '₺20 = €1' turist fiyatı kaldırıldı). TRY_PER_EUR yalnız EUR_OVERRIDE'ı olmayan kalemler içindir.
+//   • Yabancı dil sayfalarında fiyat EURO; € fiyatlar TL fiyatın 56 TL/€ kuruyla karşılığıdır, tam euroya yuvarlanır (sahip kararı 25 Kasım 2026; eski sabit turist kuru kaldırıldı). TRY_PER_EUR yalnız EUR_OVERRIDE'ı olmayan kalemler içindir.
 // ============================================================
 export const TRY_PER_EUR = 56; // sahip kararı 25 Kasım 2026: 1 € = 56 TL; € fiyat = TL fiyat / kur, tam euroya yuvarlanır
 export const HOURS = { open: '08:00', close: '23:00', text: '08:00–23:00' } as const;

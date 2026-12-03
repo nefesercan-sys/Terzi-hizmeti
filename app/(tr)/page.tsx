@@ -108,7 +108,7 @@ const jsonLd = {
         'Schneider Can Antalya', 'Änderungsschneiderei Konyaaltı',
       ],
       description:
-        'Professional tailor and clothing alteration workshop in Konyaaltı, Antalya since 2006. Services: pants hemming, zipper replacement, waist adjustment, dressmaking, wedding dress alterations. Mobile tailor service to Hurma, Liman, Sarisu, Gursu, Uncali. message us on WhatsApp in your language.',
+        'Professional tailor and clothing alteration workshop in Konyaaltı, Antalya since 2006. Services: pants hemming, zipper replacement, waist adjustment, dressmaking, wedding dress alterations. Mobile tailor service to Hurma, Liman, Sarisu, Gursu, Uncali. Message us on WhatsApp in your language.',
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
         name: 'Tailor Services Antalya 2026 / Услуги Ателье Анталья',
@@ -203,7 +203,7 @@ export default function TerziHizmetiPage() {
           .nav-logo{font-family:var(--font-syne),sans-serif;font-size:1rem;font-weight:800;color:#fff;letter-spacing:.04em;display:flex;align-items:center;gap:8px}
           .nav-dot{width:8px;height:8px;border-radius:50%;background:#C9A96E}
           .nav-langs{display:flex;gap:6px;align-items:center}
-          .lang-badge{font-size:.68rem;font-weight:700;color:rgba(255,255,255,.75);background:rgba(255,255,255,.1);padding:3px 8px;border-radius:3px;border:1px solid rgba(255,255,255,.15)}
+          .lang-badge{font-size:.68rem;font-weight:700;color:rgba(255,255,255,.75);background:rgba(255,255,255,.1);padding:3px 8px;border-radius:3px;border:1px solid rgba(255,255,255,.15);text-decoration:none;display:inline-block;min-width:32px;text-align:center;line-height:26px}
           .nav-wa{display:inline-flex;align-items:center;gap:8px;background:#C9A96E;color:#1E3329;font-weight:800;font-size:.8rem;padding:9px 16px;border-radius:4px;letter-spacing:.03em}
 
           .hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;padding:7.5rem 1.5rem 3.5rem;background:linear-gradient(160deg,#1E3329 0%,#2C4A3E 60%,#3A5A4E 100%)}
@@ -310,10 +310,10 @@ export default function TerziHizmetiPage() {
             TERZİ CAN
           </div>
           <div className="nav-langs">
-            <span className="lang-badge">TR</span>
-            <span className="lang-badge">EN</span>
-            <span className="lang-badge">RU</span>
-            <span className="lang-badge">DE</span>
+            <a className="lang-badge" href="/" hrefLang="tr" aria-current="page">TR</a>{' '}
+            <a className="lang-badge" href="/en/hotel-tailor-antalya" hrefLang="en" lang="en" aria-label="English">EN</a>{' '}
+            <a className="lang-badge" href="/ru/vyezdnoy-portnoy-antalya" hrefLang="ru" lang="ru" aria-label="Русский">RU</a>{' '}
+            <a className="lang-badge" href="/de/schneider-service-hotel-antalya" hrefLang="de" lang="de" aria-label="Deutsch">DE</a>
           </div>
           <a href={WA_TR} target="_blank" rel="noopener noreferrer" className="nav-wa">
             WHATSAPP →
@@ -425,7 +425,7 @@ export default function TerziHizmetiPage() {
         {/* SUMMARY / INTRODUCTION */}
         <div style={{background:C.bg2,padding:'2.2rem 1.5rem',borderBottom:`1px solid rgba(44,74,62,.10)`}}>
           <p style={{maxWidth:920,margin:'0 auto',fontSize:'.85rem',color:C.muted,lineHeight:1.9,textAlign:'center'}}>
-            <strong style={{color:'#2C4A3E'}}>Terzi Can Antalya</strong> — Konyaaltı'nda 2006'dan bu yana, 20 yıllık deneyimle faaliyet gösteren profesyonel terzi atölyesidir. WhatsApp'tan kendi dilinde yazışabildiğimiz ekibimizle hem yerli hem de yabancı misafirlerimize terzilik, kıyafet tamiri, elbise dikimi, gelinlik tadilatı hizmeti sunuyoruz. Hurma, Liman, Sarısu, Gürsu ve Uncalı başta olmak üzere Konyaaltı ve çevresi'ya araçlı terzi servisi sağlıyoruz.
+            <strong style={{color:'#2C4A3E'}}>Terzi Can Antalya</strong> — Konyaaltı'nda 2006'dan bu yana, 20 yıllık deneyimle faaliyet gösteren profesyonel terzi atölyesidir. WhatsApp'tan kendi dilinde yazışabildiğimiz ekibimizle hem yerli hem de yabancı misafirlerimize terzilik, kıyafet tamiri, elbise dikimi, gelinlik tadilatı hizmeti sunuyoruz. Hurma, Liman, Sarısu, Gürsu ve Uncalı başta olmak üzere Konyaaltı ve çevresine araçlı terzi servisi sağlıyoruz.
           </p>
         </div>
 
@@ -580,7 +580,7 @@ export default function TerziHizmetiPage() {
         </section>
         <footer>
           <div>© 2026 Terzi Can · Konyaaltı, Antalya · {PHONE}</div>
-          <div style={{marginTop:4,fontSize:'.68rem',color:'rgba(255,255,255,.7)'}}>message us on WhatsApp in your language & German</div>
+          <div style={{marginTop:4,fontSize:'.68rem',color:'rgba(255,255,255,.7)'}}>Message us on WhatsApp in your language</div>
           <nav className="foot-links" aria-label="District Pages">
             <a href="/antalya-terzi">Antalya Terzi (Tüm Bölgeler)</a>
             <a href="/hurma-terzi">Hurma Terzi</a>

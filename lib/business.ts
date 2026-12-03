@@ -15,6 +15,7 @@ export const YANDEX_MAPS_URL = 'https://yandex.com.tr/maps/org/terzi_can_kiyafet
 export const INSTAGRAM_URL = 'https://www.instagram.com/tailorantalyaterzican/';
 export const AREA_SERVED = [
   'Konyaaltı, Antalya', 'Hurma, Konyaaltı', 'Liman, Konyaaltı', 'Sarısu, Konyaaltı', 'Gürsu, Konyaaltı', 'Uncalı, Konyaaltı', 'Çakırlar, Konyaaltı',
+  'Altınkum, Konyaaltı', 'Siteler, Konyaaltı', 'Toros, Konyaaltı', 'Uluç, Konyaaltı', 'Öğretmenevleri, Konyaaltı', 'Arapsuyu, Konyaaltı',
   'Muratpaşa, Antalya', 'Lara, Antalya', 'Kundu, Antalya', 'Güzeloba, Antalya', 'Meltem, Muratpaşa', 'Şirinyalı, Muratpaşa', 'Fener, Muratpaşa',
   'Kepez, Antalya', 'Aksu, Antalya', 'Döşemealtı, Antalya', 'Belek, Antalya', 'Side, Manavgat, Antalya', 'Kemer, Antalya', 'Beldibi, Kemer, Antalya', 'Göynük, Kemer, Antalya', 'Antalya',
 ];

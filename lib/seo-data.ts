@@ -585,10 +585,10 @@ export const abs = (p: string) => `${SITE}${p}`;
 // DISTRICTS dizisinin kendi sırası DEĞİŞTİRİLMEZ (başlık havuzları dizindeki sıraya göre seçiliyor); sıralama yalnız görüntüde.
 export const DISTRICT_PRIORITY: readonly string[] = [
   'konyaalti', 'hurma', 'liman', 'gursu', 'uncali', 'ogretmenevleri',
-  'sarisu', 'uluc', 'altinkum', 'siteler', 'arapsuyu',
+  'sarisu', 'uluc', 'altinkum', 'siteler', 'arapsuyu', 'toros',
   // Turist ve otel bölgeleri (sahibin isteği: buralardaki turistlerden trafik gelsin)
   'muratpasa', 'lara', 'guzeloba', 'kundu', 'belek', 'side', 'kemer', 'goynuk', 'beldibi',
-  'meltem', 'fener', 'sirinyali', 'toros', 'kepez', 'aksu', 'manavgat',
+  'meltem', 'fener', 'sirinyali', 'kepez', 'aksu', 'manavgat',
   'dosemealti', 'serik',
 ];
 export const FAR_SLUGS: readonly string[] = ['dosemealti', 'serik'];

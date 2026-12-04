@@ -13,4 +13,4 @@ jobs:
           INDEXNOW_SECRET: ${{ secrets.INDEXNOW_SECRET }}
         run: |
           if [ -z "$INDEXNOW_SECRET" ]; then echo "INDEXNOW_SECRET tanımlı değil, atlandı."; exit 0; fi
-          curl -sS -X POST "https://terzihizmeti.com.tr/api/indexnow" -H "Authorization: Bearer $INDEXNOW_SECRET" -w "\nHTTP %{http_code}\n" || true
+          curl -fsS -m 60 -X POST "https://terzihizmeti.com.tr/api/indexnow" -H "Authorization: Bearer $INDEXNOW_SECRET" -w "\nHTTP %{http_code}\n"

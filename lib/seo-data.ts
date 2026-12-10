@@ -388,15 +388,15 @@ export const SERVICES: Service[] = [
     q: { tr: 'takım elbise tadilatı', en: 'suit alteration', ru: 'подгонка костюма', de: 'Anzug ändern' },
     intro: {
       tr: 'Takım elbise ve ceketlerde daraltma, kısaltma, kol boyu ve omuz düzeltmesi yaparız. Ceket ve pantolon birlikte provaya alınır; bay ve bayan kesimler için geçerlidir.',
-      en: 'Suits and jackets: we take in, shorten and correct sleeve length and shoulders. Jacket and trousers are fitted together, for men\'s and women\'s cuts.',
-      ru: 'Костюмы и пиджаки: ушиваем, укорачиваем, правим длину рукавов и плечи. Пиджак и брюки примеряем вместе, для мужских и женских фасонов.',
-      de: 'Anzüge und Sakkos: Wir machen sie enger, kürzen und korrigieren Ärmellänge und Schultern. Sakko und Hose werden zusammen anprobiert, für Herren- und Damenschnitte.',
+      en: 'Suits, jackets and vests: we take in, shorten and correct sleeve length and shoulders. Jacket and trousers are fitted together, for men\'s and women\'s cuts.',
+      ru: 'Костюмы, пиджаки и жилеты: ушиваем, укорачиваем, правим длину рукавов и плечи. Пиджак и брюки примеряем вместе, для мужских и женских фасонов.',
+      de: 'Anzüge, Sakkos und Westen: Wir machen sie enger, kürzen und korrigieren Ärmellänge und Schultern. Sakko und Hose werden zusammen anprobiert, für Herren- und Damenschnitte.',
     },
     vars: {
       tr: ['takım elbise tadilatı', 'ceket daraltma', 'ceket kısaltma', 'ceket kol kısaltma', 'takım elbise daraltma', 'blazer ceket tadilat', 'bay bayan ceket tadilatı'],
-      en: ['suit alteration', 'jacket alteration', 'tailor suit near me', 'take in jacket', 'shorten jacket sleeves', 'blazer alteration'],
-      ru: ['подгонка костюма', 'ушить пиджак', 'укоротить рукава пиджака', 'ателье мужские костюмы', 'переделка пиджака', 'ушить костюм'],
-      de: ['Anzug ändern', 'Sakko ändern', 'Sakko enger machen', 'Sakkoärmel kürzen', 'Anzug Änderung Schneider', 'Blazer ändern lassen'],
+      en: ['suit alteration', 'jacket alteration', 'tailor suit near me', 'take in jacket', 'shorten jacket sleeves', 'blazer alteration', 'vest alteration', 'waistcoat alteration', 'take in vest'],
+      ru: ['подгонка костюма', 'ушить пиджак', 'укоротить рукава пиджака', 'ателье мужские костюмы', 'переделка пиджака', 'ушить костюм', 'ушить жилет', 'переделка жилета'],
+      de: ['Anzug ändern', 'Sakko ändern', 'Sakko enger machen', 'Sakkoärmel kürzen', 'Anzug Änderung Schneider', 'Blazer ändern lassen', 'Weste ändern', 'Weste enger machen'],
     },
   },
   {

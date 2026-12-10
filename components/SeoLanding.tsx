@@ -32,7 +32,7 @@ import { serviceKwDesc, areaJobsDesc, trAreaJobsDesc } from '@/lib/kw-desc';
 import { angleFor, angleTitles, angleDescs, angleKeywords } from '@/lib/seo-angles';
 import { fgNearDistrict, fgServiceMeta, eurFromText, EUR_FROM } from '@/lib/fg-meta';
 import { trNearDistrict } from '@/lib/tr-meta';
-import { fitDesc, fitKeywords, resimFiyat, photoPrice } from '@/lib/meta-fit';
+import { fitDesc, fitKeywords, resimFiyat, photoPrice, richPhotoPrice } from '@/lib/meta-fit';
 import KargoFermuarKutusu, { type KFVariant } from '@/components/KargoFermuarKutusu';
 import KargoKisa from '@/components/KargoKisa';
 import TerziHizmetleriBolumu from '@/components/TerziHizmetleriBolumu';
@@ -343,7 +343,7 @@ export function districtMetadata(lang: Lang, d: District): Metadata {
   return {
     metadataBase: new URL(SITE),
     title: { absolute: c.title },
-    description: photoPrice(c.desc, lang),
+    description: richPhotoPrice(c.desc, lang),
     keywords: fitKeywords(kw),
     // Türkçe + uzak bölge: dizine alınmasın, linkler takip edilsin.
     robots: !isIndexable(lang, d.slug)
@@ -363,7 +363,7 @@ export function serviceMetadata(lang: Lang, s: Service): Metadata {
   return {
     metadataBase: new URL(SITE),
     title: { absolute: c.title },
-    description: photoPrice(c.desc, lang),
+    description: richPhotoPrice(c.desc, lang),
     keywords: fitKeywords([
       ...c.kw,
       ...s.vars[lang],

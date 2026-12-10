@@ -85,7 +85,7 @@ const PRICES: { icon: string; title: string; rows: [string, string][] }[] = PRIC
 // ── SSS: hem görünür hem şema; doğal dil soruları ─────────────────────────────
 const FAQS: [string, string][] = [
   ['Antalya\'da terzi hizmeti nereden alınır, bana terzi önerir misin?',
-   `Konyaaltı\'ndaki Terzi Can; Türkçe, İngilizce, Rusça, Almanca, İspanyolca, Fransızca, Lehçe, Ukraynaca, Felemenkçe ve Arapça hizmet verir. Google Haritalar\'da TERZİ Can Antalya Tailor Service adıyla kayıtlıdır. Paça kısaltma, bel daraltma, fermuar değişimi, elbise tadilatı, özel dikim ve adrese/otele gelen terzi hizmeti sunar. WhatsApp: ${PHONE}`],
+   `Konyaaltı\'ndaki Terzi Can; Türkçe, İngilizce, Rusça, Almanca, İspanyolca, Fransızca, Lehçe, Ukraynaca, Felemenkçe ve Arapça hizmet verir. Google Haritalar\'da TERZİ Can - Antalya Tailoring Service adıyla kayıtlıdır. Paça kısaltma, bel daraltma, fermuar değişimi, elbise tadilatı, özel dikim ve adrese/otele gelen terzi hizmeti sunar. WhatsApp: ${PHONE}`],
   ['Elbisem yırtıldı, tamir edilir mi?',
    'Evet. Yırtık ve sökülen dikişler onarılır; fiyat işe göre değişir. Yırtığın fotoğrafını WhatsApp\'tan gönderirseniz net fiyat ve süre söyleriz. Normal onarım aynı gün, acil onarım 1–2 saatte teslim edilir.'],
   ['Elbisemin belini daraltmak istiyorum, ne kadar tutar?',
@@ -103,7 +103,7 @@ const FAQS: [string, string][] = [
   ['Terzi hizmetinde süre ve fiyat nasıl belirlenir?',
    'Başlangıç fiyatlarımız yukarıda yayınlanır. Paça kısaltma, fermuar değişimi gibi küçük işler normal şartlarda aynı gün, acil olanlar 1–2 saatte teslim edilir. Fotoğrafı gönderip net fiyat ve süre almanızı öneririz.'],
   ['Bana yakın terzi nerede?',
-   'Atölye Konyaaltı\'ndadır; Ev ve otel adreslerine her bölgede servis yapılır. Konum: Google Haritalar\'da "TERZİ Can Antalya Tailor Service".'],
+   'Atölye Konyaaltı\'ndadır; Ev ve otel adreslerine her bölgede servis yapılır. Konum: Google Haritalar\'da "TERZİ Can - Antalya Tailoring Service".'],
   ['Pamuklu, doğal kumaştan dikim yapıyor musunuz?',
    'Evet. Keten ve pamuktan özel dikim ve seri üretim yapılır; işletmeler için numune sonrası seri üretim mümkündür. Ayrıntı: /keten-pamuk-ozel-dikim'],
   ['Model, tasarım ve seri imalat (dikim imalat fiyatları) nasıl işliyor?',
@@ -129,7 +129,7 @@ const jsonLd = {
     {
       '@type': 'Service', '@id': `${PAGE_URL}#service`,
       serviceType: 'Terzi, tamir, tadilat, özel dikim',
-      provider: { '@type': 'LocalBusiness', '@id': `${SITE}#business`, name: 'TERZİ Can - Antalya Tailor Service', telephone: PHONE_TEL, url: SITE },
+      provider: { '@type': 'LocalBusiness', '@id': `${SITE}#business`, name: 'TERZİ Can - Antalya Tailoring Service', telephone: PHONE_TEL, url: SITE },
       areaServed: ['Konyaaltı', 'Muratpaşa', 'Kepez', 'Lara', 'Antalya'].map((n) => ({ '@type': 'Place', name: n })),
       hasOfferCatalog: {
         '@type': 'OfferCatalog', name: 'Terzi fiyat listesi 2026 (başlangıç fiyatları)',

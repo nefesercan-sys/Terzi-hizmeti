@@ -52,11 +52,11 @@ const jsonLd = {
       '@id': `${SITE}${BASE_PATH}#service`,
       name: 'Mobile Tailor Service in Antalya Hotel Districts',
       serviceType: 'Alterations and repairs — mobile hotel service',
-      provider: { '@type': 'LocalBusiness', '@id': `${SITE}#business`, name: 'TERZİ Can - Antalya Tailor Service', telephone: '+905318986418', url: `${SITE}/antalya-terzi`,
+      provider: { '@type': 'LocalBusiness', '@id': `${SITE}#business`, name: 'TERZİ Can - Antalya Tailoring Service', telephone: '+905318986418', url: `${SITE}/antalya-terzi`,
         hasMap: 'https://www.google.com/maps?cid=6436895271281342624',
         address: {
           '@type': 'PostalAddress',
-          streetAddress: 'Hurma Mahallesi',
+          streetAddress: 'Hurma Mahallesi 37. Cadde No 88',
           addressLocality: 'Konyaaltı',
           addressRegion: 'Antalya',
           postalCode: '07130',

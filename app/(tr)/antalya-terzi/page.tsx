@@ -18,7 +18,7 @@ const WA_NUM    = '905318986418';
 const WA        = (m: string) => `https://wa.me/${WA_NUM}?text=${encodeURIComponent(m)}`;
 const WA_DEF    = WA('Merhaba, terzi ve tekstil atölyesi hizmetleriniz hakkında bilgi almak istiyorum.');
 const MAPS      = 'https://www.google.com/maps?cid=6436895271281342624';
-const BIZ       = 'TERZİ Can Antalya Tailor Service';
+const BIZ       = 'TERZİ Can - Antalya Tailoring Service';
 const TODAY     = lastMod('/antalya-terzi', '2026-10-04');
 const OG        = `${SITE}/antalya-terzi-can-dikim-tamir-tadilat.jpg`;
 

@@ -30,9 +30,9 @@ export function businessNode(opts: { reviews?: boolean } = {}) {
   ...(opts.reviews === false ? {} : reviewSchema()),
   additionalType: ['https://schema.org/SewingService'],
   '@id': BUSINESS_ID,
-  name: 'TERZİ Can - Antalya Tailor Service',
+  name: 'TERZİ Can - Antalya Tailoring Service',
   alternateName: [
-    'Terzi Can', 'TERZİ Can Antalya Tailor Service', 'Terzi Can Antalya', 'Konyaaltı Terzi', 'Tailor Can Antalya',
+    'Terzi Can', 'TERZİ Can - Antalya Tailoring Service', 'Terzi Can Antalya', 'Konyaaltı Terzi', 'Tailor Can Antalya',
     'Портной Кан Анталья', 'Schneider Can Antalya', 'Terzi Hizmeti Antalya', 'Dikiş Atölyesi Antalya',
   ],
   description: "Antalya Konyaaltı'nda 2006'dan bu yana hizmet veren profesyonel terzi atölyesi. Paça kısaltma, fermuar değişimi, bel daraltma, özel dikim, gelinlik tadilatı, tekstil imalatı. Hurma, Liman, Sarısu, Gürsu, Uncalı bölgelerine hizmet.",
@@ -48,7 +48,7 @@ export function businessNode(opts: { reviews?: boolean } = {}) {
   hasMap: MAPS,
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'Hurma Mahallesi',
+    streetAddress: 'Hurma Mahallesi 37. Cadde No 88',
     addressLocality: 'Konyaaltı',
     addressRegion: 'Antalya',
     postalCode: '07130',

@@ -47,7 +47,7 @@ const OG_LOCALE: Record<Lang, string> = { tr: 'tr_TR', en: 'en_US', ru: 'ru_RU',
 const UI = {
   tr: {
     home: '← Ana Sayfa', wa: 'WHATSAPP →', waBtn: "💬 WhatsApp'tan Yazın →", brand: 'Terzi Can', svcWord: 'Hizmetler',
-    popular: 'Sık aranan aramalar', faq: 'Sık Sorulan Sorular', nearby: 'Yakın bölgeler', all: 'Tüm hizmetler',
+    popular: 'Yaptığımız işler', faq: 'Sık Sorulan Sorular', nearby: 'Yakın bölgeler', all: 'Tüm hizmetler',
     otherLang: 'Diğer diller', hotelLink: 'Otel bölgesi sayfası', districts: 'Hizmet verdiğimiz bölgeler',
     related: 'İlgili hizmetler', time: 'Teslim süresi', price: 'Fiyat', photoPrice: 'Fotoğraf gönderin, fiyatı hemen söyleyelim',
     mahalle: 'Konyaaltı mahalleleri', ctaH: 'Hemen Ulaşın', free: 'Otel ve eve servis', paid: 'Otellere servis',
@@ -56,7 +56,7 @@ const UI = {
   },
   en: {
     home: '← Home', wa: 'WHATSAPP →', waBtn: '💬 Message us on WhatsApp →', brand: 'Terzi Can', svcWord: 'Services',
-    popular: 'Popular searches', faq: 'Frequently Asked Questions', nearby: 'Nearby areas', all: 'All services',
+    popular: 'Our services', faq: 'Frequently Asked Questions', nearby: 'Nearby areas', all: 'All services',
     otherLang: 'Other languages', hotelLink: 'Hotel area page', districts: 'Areas we serve',
     related: 'Related services', time: 'Turnaround', price: 'Price', photoPrice: 'Send a photo and we will quote right away',
     mahalle: 'Konyaaltı neighbourhoods (Turkish)', ctaH: 'Get in Touch', free: 'Service to hotels and homes', paid: 'Hotel service',
@@ -65,7 +65,7 @@ const UI = {
   },
   ru: {
     home: '← Главная', wa: 'WHATSAPP →', waBtn: '💬 Написать в WhatsApp →', brand: 'Terzi Can', svcWord: 'Услуги',
-    popular: 'Частые запросы', faq: 'Частые вопросы', nearby: 'Ближайшие районы', all: 'Все услуги',
+    popular: 'Наши услуги', faq: 'Частые вопросы', nearby: 'Ближайшие районы', all: 'Все услуги',
     otherLang: 'Другие языки', hotelLink: 'Страница отельного района', districts: 'Районы обслуживания',
     related: 'Похожие услуги', time: 'Срок', price: 'Цена', photoPrice: 'Пришлите фото — сразу назовём цену',
     mahalle: 'Районы Коньяалты (тур.)', ctaH: 'Свяжитесь с нами', free: 'Выезд в отели и на дом', paid: 'Выезд в отели',
@@ -74,7 +74,7 @@ const UI = {
   },
   de: {
     home: '← Startseite', wa: 'WHATSAPP →', waBtn: '💬 Per WhatsApp schreiben →', brand: 'Terzi Can', svcWord: 'Leistungen',
-    popular: 'Häufige Suchanfragen', faq: 'Häufige Fragen', nearby: 'Nahegelegene Gebiete', all: 'Alle Leistungen',
+    popular: 'Unsere Leistungen', faq: 'Häufige Fragen', nearby: 'Nahegelegene Gebiete', all: 'Alle Leistungen',
     otherLang: 'Andere Sprachen', hotelLink: 'Seite für das Hotelgebiet', districts: 'Gebiete, die wir bedienen',
     related: 'Ähnliche Leistungen', time: 'Dauer', price: 'Preis', photoPrice: 'Foto senden, Preis sofort per WhatsApp',
     mahalle: 'Stadtteile in Konyaaltı (türk.)', ctaH: 'Kontakt aufnehmen', free: 'Service zu Hotels und nach Hause', paid: 'Hotelservice',
@@ -537,11 +537,14 @@ export function DistrictPage({ lang, d }: { lang: Lang; d: District }) {
   // Aynı türden az bölge varsa (ör. Türkçede Beldibi) diğer açık bölgelerle tamamla; iç link ağı boş kalmasın.
   if (nearby.length < 3) nearby = [...nearby, ...nearbyAll.filter((x) => x.kind !== d.kind).slice(0, 4)];
   const hotel = d.hotelSlug && OTEL_BOLGELERI.some((r) => r.slug === d.hotelSlug) ? `${HOTEL_BASE[lang]}/${d.hotelSlug}` : null;
-  // Aynı bölge için farklı yazılışlar: her bölge hizmet varyantlarının farklı bir dilimini gösterir
-  const popular = SERVICES.map((s, i) => {
-    const v = s.vars[lang][(idx + i) % s.vars[lang].length];
-    return lang === 'ru' ? `${v} ${d.loc.ru}` : lang === 'tr' ? `${d.loc.tr} ${v}` : `${v} ${d.loc[lang]}`;
-  });
+  // "Yaptığımız işler": anahtar kelime listesi yerine gerçek hizmet sayfalarına 8 bağlantı
+  // (5 temel hizmet + bölgeye göre dönen 3 hizmet; böylece tüm hizmet sayfaları iç bağlantı alır).
+  const CORE_SVC = ['paca', 'fermuar', 'bel', 'elbise-tamir', 'ozel-dikim'];
+  const restSvc = SERVICES.filter((s) => !CORE_SVC.includes(s.id));
+  const popular = [
+    ...CORE_SVC.map((id) => SERVICES.find((s) => s.id === id)).filter((s): s is Service => !!s),
+    ...[0, 1, 2].map((k) => restSvc[(idx * 3 + k) % restSvc.length]),
+  ];
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -579,7 +582,9 @@ export function DistrictPage({ lang, d }: { lang: Lang; d: District }) {
   };
 
   // H1 varyantları: slug'a göre deterministik seçilir (sayfalar birbirinin kopyası olmasın); anahtar kelime ve doğrulanmış bilgi korunur.
-  const hv = [...d.slug].reduce((x, ch) => x + ch.charCodeAt(0), 0) % 4;
+  const hvRaw = [...d.slug].reduce((x, ch) => x + ch.charCodeAt(0), 0) % 4;
+  // Uzak bölgelerde (Serik, Döşemealtı) "acil 1–2 saat" vaadi veren 3. varyant kullanılmaz.
+  const hv = isFar(d.slug) && hvRaw === 2 ? 0 : hvRaw;
   const h1 = {
     tr: [
       (<>{d.name.tr} <span className="accent">Terzi</span><br />Paça Kısaltma, Bel Daraltma, Fermuar Değişimi</>),
@@ -661,7 +666,7 @@ export function DistrictPage({ lang, d }: { lang: Lang; d: District }) {
           <div className="ctr" style={{ maxWidth: 820 }}>
             <div className="sec-head"><h2 className="sec-h ff" id="pop-h">{u.popular} — {d.name[lang]}</h2></div>
             <ul style={{ listStyle: 'none', padding: 0, margin: 0, columns: '2 260px', fontSize: '.84rem', lineHeight: 2, color: 'rgba(255,255,255,.7)' }}>
-              {popular.map((p) => (<li key={p}>✂️ {p}</li>))}
+              {popular.map((s) => (<li key={s.id}><a href={serviceUrl(lang, s)} style={{ color: 'rgba(255,255,255,.85)' }}>✂️ {s.name[lang]}</a></li>))}
             </ul>
             {hotel && (<p style={{ marginTop: '1.2rem', fontSize: '.84rem' }}><a href={hotel} style={{ color: '#C9A96E', fontWeight: 700 }}>{u.hotelLink} →</a></p>)}
           </div>
@@ -797,14 +802,6 @@ export function ServicePage({ lang, s }: { lang: Lang; s: Service }) {
           </div>
         </section>
 
-        <section className="sec" style={{ background: 'rgba(0,0,0,.12)' }} aria-labelledby="var-h">
-          <div className="ctr" style={{ maxWidth: 820 }}>
-            <div className="sec-head"><h2 className="sec-h ff" id="var-h">{u.popular}</h2></div>
-            <ul style={{ listStyle: 'none', padding: 0, margin: 0, columns: '2 260px', fontSize: '.84rem', lineHeight: 2, color: 'rgba(255,255,255,.7)' }}>
-              {s.vars[lang].map((v) => (<li key={v}>✂️ {v}</li>))}
-            </ul>
-          </div>
-        </section>
 
         <section className="sec" aria-labelledby="areas-h">
           <div className="ctr" style={{ maxWidth: 900 }}>

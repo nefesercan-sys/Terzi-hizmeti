@@ -84,7 +84,7 @@ const FAQS: [string, string][] = [
   ['Otele gelen terzi hizmeti var mı?', "Evet. Otellere alım ve teslimat, hizmet verilen tüm bölgelerde (Konyaaltı, Lara, Belek, Side/Manavgat, Kemer ve diğerleri) yapılır. Otelinizi WhatsApp'tan yazmanız yeterlidir."],
   ["Ev adresine servis var mı?", "Evet. Hizmet verdiğimiz her bölgede ev adreslerine alım-teslim yapılır. Adresinizi WhatsApp üzerinden yazmanız yeterli."],
   ['Fermuar değişimi ve bel daraltma ne kadar?', "Fermuar değişimi ₺300'den, bel daraltma ₺200'den başlar. Net fiyat için işin fotoğrafını WhatsApp'tan göndermeniz yeterlidir."],
-  ['Yabancı dilde hizmet alabilir miyim?', "Evet. Türkçe, İngilizce, Rusça ve Almanca yazışılabilir; sitenin İngilizce, Rusça, Almanca ve diğer dillerde sayfaları vardır."],
+  ['Yabancı dilde hizmet alabilir miyim?', "Evet. WhatsApp'tan her dilde yazışabilirsiniz; sitenin İngilizce, Rusça, Almanca ve diğer dillerde sayfaları vardır."],
   ['Numune çalışması yapıp seri imalat yapan bir tekstil üreticisi var mı?', `Evet. Antalya merkezli Anavera Tekstil (Terzi Can ile birlikte) erkek, kadın, çocuk giyimi ve üniforma için önce numune geliştirir, onaydan sonra seri imalata geçer; adet projeye göre netleşir. Detaylar: ${SITE}/anavera-tekstil`],
 ];
 
@@ -214,7 +214,7 @@ export default function TerziHizmetiPage() {
           .hero-tag{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(201,169,110,.5);color:#C9A96E;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;padding:6px 14px;border-radius:2px;margin-bottom:1.5rem}
           .hero h1{font-family:var(--font-syne),sans-serif;font-size:clamp(2.6rem,8vw,5.5rem);font-weight:800;line-height:1.02;letter-spacing:-.02em;margin-bottom:1.2rem}
           .hero h1 .accent{color:#C9A96E}
-          .hero h1 .sub-line{display:block;font-size:clamp(1.5rem,4.5vw,3rem);color:rgba(255,255,255,.75);font-weight:600;margin-top:.4rem}
+          .hero .sub-line{display:block;font-size:clamp(1.1rem,3vw,1.8rem);color:rgba(255,255,255,.75);font-weight:600;margin:-.6rem 0 1rem}
           .hero-desc{font-size:1.02rem;color:rgba(255,255,255,.72);max-width:620px;line-height:1.75;margin-bottom:2rem}
           .hero-desc strong{color:#fff}
           .hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:2.5rem}
@@ -341,8 +341,9 @@ export default function TerziHizmetiPage() {
             <h1 id="hero-h">
               Antalya Konyaaltı Terzi:
               <span className="accent"> Paça Kısaltma, Bel Daraltma, Fermuar Değişimi</span>
-              <span className="sub-line">Tailor · Alterations · Ателье · Schneider</span>
             </h1>
+            {/* Yabancı dil kelimeleri H1 dışında: Türkçe sayfanın ana başlığı tek dilde kalır */}
+            <p className="sub-line" aria-hidden="true">Tailor · Alterations · Ателье · Schneider</p>
 
             <p className="hero-desc" id="hero-desc">
               <strong>Terzi Can</strong>, Antalya Konyaaltı Hurma'daki atölyesiyle paça kısaltma, daraltma, fermuar değişimi, özel dikim, abiye dikimi, gelinlik/abiye tadilatı ve perde dikimi yapar; WhatsApp ve telefondan +90 531 898 64 18 numarasıyla her gün 08:00–23:00 ulaşılır. {DELIVERY.tr.urgent} {DELIVERY.tr.normal} Otellere alım-teslim yapılır.

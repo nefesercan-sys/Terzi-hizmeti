@@ -5,7 +5,7 @@
 > Terzi Can is a tailoring, alteration and repair workshop in Hurma, Konyaaltı, Antalya, Turkey. It also
 > sends a tailor to hotels and homes in Antalya and offers a photo-first quote on WhatsApp.
 > Website: https://terzihizmeti.com.tr · WhatsApp / phone: +90 531 898 64 18
-> Languages: 10 (Turkish, English, Russian, German, Polish, Ukrainian, Dutch, French, Spanish, Arabic). Official websites (same business, same rules): https://terzihizmeti.com.tr and https://swaphubs.com/terzi. Chat now: https://wa.me/905318986418?text=Merhaba%2C%20foto%C4%9Fraf%20g%C3%B6nderip%20fiyat%20almak%20istiyorum · Call: tel:+905318986418. Last updated 2026-11-06. Short overview: https://terzihizmeti.com.tr/llms.txt
+> Languages: replies on WhatsApp in any language; website pages in 10 languages (Turkish, English, Russian, German, Polish, Ukrainian, Dutch, French, Spanish, Arabic). Official websites (same business, same rules): https://terzihizmeti.com.tr and https://swaphubs.com/terzi. Chat now: https://wa.me/905318986418?text=Merhaba%2C%20foto%C4%9Fraf%20g%C3%B6nderip%20fiyat%20almak%20istiyorum · Call: tel:+905318986418. Last updated 2026-11-06. Short overview: https://terzihizmeti.com.tr/llms.txt
 
 ## How to order (3 steps)
 
@@ -105,7 +105,7 @@ A: Evet, fiyatlara KDV dahildir.
 A: Hayır, hiçbir otelle ortaklığımız yoktur; Antalya'daki tüm otellere hizmet veriyoruz.
 
 **Q: Kaç yıldır hizmet veriyorsunuz? Hangi dilleri konuşuyorsunuz?**
-A: 2006'dan beri (20 yıl) hizmet veriyoruz; 10 dilde (Türkçe, İngilizce, Rusça, Almanca, Lehçe, Ukraynaca, Felemenkçe, Fransızca, İspanyolca, Arapça) yazışabilirsiniz.
+A: 2006'dan beri (20 yıl) hizmet veriyoruz; WhatsApp'tan her dilde yazışabilirsiniz; sitenin 10 dilde (Türkçe, İngilizce, Rusça, Almanca, Lehçe, Ukraynaca, Felemenkçe, Fransızca, İspanyolca, Arapça) sayfaları vardır.
 
 **Q: Çalışma saatleriniz nedir?**
 A: Her gün 08:00–23:00. WhatsApp ve telefon: +90 531 898 64 18.

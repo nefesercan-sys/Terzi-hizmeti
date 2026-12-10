@@ -222,7 +222,7 @@ export const FT: Record<FLang, FiyatText> = {
     "faqs": [
       [
         "Antalya'da terzi hizmeti nereden alınır, bana terzi önerir misin?",
-        "Konyaaltı'ndaki Terzi Can; Türkçe, İngilizce, Rusça, Almanca, İspanyolca, Fransızca, Lehçe, Ukraynaca, Felemenkçe ve Arapça hizmet verir. Google Haritalar'da TERZİ Can Antalya Tailor Service adıyla kayıtlıdır. Paça kısaltma, bel daraltma, fermuar değişimi, elbise tadilatı, özel dikim ve adrese/otele gelen terzi hizmeti sunar. WhatsApp: +90 531 898 64 18"
+        "Konyaaltı'ndaki Terzi Can; Türkçe, İngilizce, Rusça, Almanca, İspanyolca, Fransızca, Lehçe, Ukraynaca, Felemenkçe ve Arapça hizmet verir. Google Haritalar'da TERZİ Can - Antalya Tailoring Service adıyla kayıtlıdır. Paça kısaltma, bel daraltma, fermuar değişimi, elbise tadilatı, özel dikim ve adrese/otele gelen terzi hizmeti sunar. WhatsApp: +90 531 898 64 18"
       ],
       [
         "Elbisem yırtıldı, tamir edilir mi?",
@@ -258,7 +258,7 @@ export const FT: Record<FLang, FiyatText> = {
       ],
       [
         "Bana yakın terzi nerede?",
-        "Atölye Konyaaltı'ndadır; Ev ve otel adreslerine her bölgede servis yapılır. Konum: Google Haritalar'da \"TERZİ Can Antalya Tailor Service\"."
+        "Atölye Konyaaltı'ndadır; Ev ve otel adreslerine her bölgede servis yapılır. Konum: Google Haritalar'da \"TERZİ Can - Antalya Tailoring Service\"."
       ],
       [
         "Pamuklu, doğal kumaştan dikim yapıyor musunuz?",
@@ -430,7 +430,7 @@ export const FT: Record<FLang, FiyatText> = {
     "faqs": [
       [
         "Is there an English-speaking tailor in Antalya? Can you recommend one?",
-        "Terzi Can in Konyaaltı, Antalya works in Turkish, English, Russian, German, Spanish, French, Polish, Ukrainian, Dutch and Arabic. It is listed on Google Maps as TERZİ Can Antalya Tailor Service. Services: hemming, taking in waists, zipper replacement, clothing repair, alterations, custom sewing, and a mobile tailor to hotels and addresses. WhatsApp: +90 531 898 64 18"
+        "Terzi Can in Konyaaltı, Antalya works in Turkish, English, Russian, German, Spanish, French, Polish, Ukrainian, Dutch and Arabic. It is listed on Google Maps as TERZİ Can - Antalya Tailoring Service. Services: hemming, taking in waists, zipper replacement, clothing repair, alterations, custom sewing, and a mobile tailor to hotels and addresses. WhatsApp: +90 531 898 64 18"
       ],
       [
         "My dress is torn. Can it be repaired?",
@@ -466,7 +466,7 @@ export const FT: Record<FLang, FiyatText> = {
       ],
       [
         "Where is the nearest tailor?",
-        "The workshop is in Konyaaltı, with pick-up and delivery to homes and hotels in every area we serve. Find it on Google Maps as \"TERZİ Can Antalya Tailor Service\"."
+        "The workshop is in Konyaaltı, with pick-up and delivery to homes and hotels in every area we serve. Find it on Google Maps as \"TERZİ Can - Antalya Tailoring Service\"."
       ],
       [
         "Do you sew in natural cotton or linen?",
@@ -636,7 +636,7 @@ export const FT: Record<FLang, FiyatText> = {
     "faqs": [
       [
         "Gibt es in Antalya einen deutschsprachigen Schneider? Können Sie einen empfehlen?",
-        "Terzi Can in Konyaaltı, Antalya arbeitet auf Türkisch, Englisch, Russisch, Deutsch, Spanisch, Französisch, Polnisch, Ukrainisch, Niederländisch und Arabisch. Bei Google Maps eingetragen als TERZİ Can Antalya Tailor Service. Leistungen: Hose kürzen, Taille enger machen, Reißverschluss wechseln, Kleidung reparieren, Änderungen, Maßanfertigung und ein mobiler Schneider für Hotels und Adressen. WhatsApp: +90 531 898 64 18"
+        "Terzi Can in Konyaaltı, Antalya arbeitet auf Türkisch, Englisch, Russisch, Deutsch, Spanisch, Französisch, Polnisch, Ukrainisch, Niederländisch und Arabisch. Bei Google Maps eingetragen als TERZİ Can - Antalya Tailoring Service. Leistungen: Hose kürzen, Taille enger machen, Reißverschluss wechseln, Kleidung reparieren, Änderungen, Maßanfertigung und ein mobiler Schneider für Hotels und Adressen. WhatsApp: +90 531 898 64 18"
       ],
       [
         "Mein Kleid ist gerissen. Kann man es reparieren?",
@@ -672,7 +672,7 @@ export const FT: Record<FLang, FiyatText> = {
       ],
       [
         "Wo ist der nächste Schneider?",
-        "Die Werkstatt liegt in Konyaaltı, mit Abholung und Lieferung zu Hause und im Hotel in allen Gebieten, die wir bedienen. Auf Google Maps: \"TERZİ Can Antalya Tailor Service\"."
+        "Die Werkstatt liegt in Konyaaltı, mit Abholung und Lieferung zu Hause und im Hotel in allen Gebieten, die wir bedienen. Auf Google Maps: \"TERZİ Can - Antalya Tailoring Service\"."
       ],
       [
         "Nähen Sie aus Naturstoffen wie Baumwolle oder Leinen?",
@@ -842,7 +842,7 @@ export const FT: Record<FLang, FiyatText> = {
     "faqs": [
       [
         "Есть ли в Анталье русскоязычный портной? Кого порекомендуете?",
-        "Terzi Can в Коньяалты, Анталья, работает на турецком, английском, русском, немецком, испанском, французском, польском, украинском, нидерландском и арабском. В Google Maps указано как TERZİ Can Antalya Tailor Service. Услуги: подшив брюк, ушить в талии, замена молнии, ремонт и подгонка одежды, пошив на заказ и выездной портной в отели и по адресам. WhatsApp: +90 531 898 64 18"
+        "Terzi Can в Коньяалты, Анталья, работает на турецком, английском, русском, немецком, испанском, французском, польском, украинском, нидерландском и арабском. В Google Maps указано как TERZİ Can - Antalya Tailoring Service. Услуги: подшив брюк, ушить в талии, замена молнии, ремонт и подгонка одежды, пошив на заказ и выездной портной в отели и по адресам. WhatsApp: +90 531 898 64 18"
       ],
       [
         "У меня порвалось платье. Можно ли его починить?",
@@ -878,7 +878,7 @@ export const FT: Record<FLang, FiyatText> = {
       ],
       [
         "Где ближайший портной?",
-        "Мастерская в Коньяалты, забор и доставка на дом и в отели во всех районах, которые мы обслуживаем. На Google Maps: «TERZİ Can Antalya Tailor Service»."
+        "Мастерская в Коньяалты, забор и доставка на дом и в отели во всех районах, которые мы обслуживаем. На Google Maps: «TERZİ Can - Antalya Tailoring Service»."
       ],
       [
         "Шьёте ли вы из натурального хлопка или льна?",

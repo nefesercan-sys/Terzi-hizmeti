@@ -54,8 +54,8 @@ export function buildFiyatJsonLd(lang: FLang) {
       {
         '@type': 'Service', '@id': `${url}#service`, serviceType: T.serviceType,
         provider: {
-          '@type': 'LocalBusiness', '@id': `${SITE}#business`, name: 'TERZİ Can - Antalya Tailor Service', telephone: PHONE_TEL, url: SITE,
-          address: { '@type': 'PostalAddress', streetAddress: 'Hurma Mahallesi', addressLocality: 'Konyaaltı', addressRegion: 'Antalya', postalCode: '07130', addressCountry: 'TR' },
+          '@type': 'LocalBusiness', '@id': `${SITE}#business`, name: 'TERZİ Can - Antalya Tailoring Service', telephone: PHONE_TEL, url: SITE,
+          address: { '@type': 'PostalAddress', streetAddress: 'Hurma Mahallesi 37. Cadde No 88', addressLocality: 'Konyaaltı', addressRegion: 'Antalya', postalCode: '07130', addressCountry: 'TR' },
           openingHoursSpecification: [{
             '@type': 'OpeningHoursSpecification',
             dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],

@@ -76,7 +76,7 @@ const jsonLd = {
     {
       '@type': 'Service', '@id': `${PAGE_URL}#service`,
       serviceType: 'Mobile Tailoring, Repair and Alterations Service',
-      provider: { '@type': 'LocalBusiness', name: 'TERZİ Can - Antalya Tailor Service', telephone: PHONE_TEL, url: SITE },
+      provider: { '@type': 'LocalBusiness', name: 'TERZİ Can - Antalya Tailoring Service', telephone: PHONE_TEL, url: SITE },
       areaServed: [
         'Konyaaltı', 'Muratpaşa', 'Kepez', 'Lara', 'Döşemealtı', 'Aksu', 'Belek', 'Kemer',
         'Serik', 'Side', ].map((n) => ({ '@type': 'Place', name: n })),
@@ -165,7 +165,7 @@ export default function TailorServiceAntalyaPage() {
           </div>
           <div className="hero-content">
             <span className="hero-tag">📍 Konyaaltı & Nearby Districts · Hotel & Address Visits</span>
-            <span className="hero-eng">Antalya Tailor Service</span>
+            <span className="hero-eng">Antalya Tailoring Service</span>
             <h1 id="hero-h">
               Tailor, Repair & Alterations<br /><span className="accent">Delivered to Your Hotel</span>
             </h1>
@@ -184,7 +184,7 @@ export default function TailorServiceAntalyaPage() {
         <main id="main-content">
           <div className="seo-intro-wrap">
             <p className="seo-intro" id="seo-intro">
-              <strong style={{ color: '#C9A96E' }}>Antalya Tailor Service</strong> — Terzi Can serves all
+              <strong style={{ color: '#C9A96E' }}>Antalya Tailoring Service</strong> — Terzi Can serves all
               districts of Antalya with tailoring, repair and alterations. Our mobile
               tailor visits hotels and addresses in Belek, Lara, Kemer, Side and every other
               district, in addition to our Konyaaltı workshop.
@@ -316,7 +316,7 @@ export default function TailorServiceAntalyaPage() {
         <ReviewsBlock lang="en" schema />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@graph': [businessNode('en')] }) }} />
         <footer>
-          <div>© {new Date().getFullYear()} Terzi Can · Antalya Tailor Service · {PHONE}</div>
+          <div>© {new Date().getFullYear()} Terzi Can · Antalya Tailoring Service · {PHONE}</div>
           <nav className="foot-links" aria-label="Footer links">
             <a href="/en/tailor-prices-antalya">Tailor Prices 2026</a>
             <a href="/">Ana Sayfa (TR)</a>
@@ -336,7 +336,7 @@ export default function TailorServiceAntalyaPage() {
             <a href="/en/anavera-tekstil">B2B Clothing Manufacturer (Anavera Tekstil)</a>
           </nav>
           <p style={{ marginTop: '1rem', fontSize: '.68rem', color: 'rgba(255,255,255,.45)', lineHeight: 1.8 }}>
-            Antalya Tailor Service — tailoring, repair and alterations across Konyaaltı and nearby districts:
+            Antalya Tailoring Service — tailoring, repair and alterations across Konyaaltı and nearby districts:
             Konyaaltı, Muratpaşa, Kepez, Lara, Belek, Kemer, Side and more. Mobile tailor to
             your hotel or address. {PHONE}
           </p>

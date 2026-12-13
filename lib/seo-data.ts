@@ -155,6 +155,10 @@ export interface Service {
   priceText?: L4;     // fiyat birden fazla kaleme bölünüyorsa serbest metin
   timeText?: L4;      // süre için özel metin (varsa time yerine)
   extra?: { href: string; label: L4 };
+  /** true: SSS'ye yanık/delik/yırtık sorusu eklenir (yalnızca giysi onarımı yapılan hizmetler). */
+  damage?: boolean;
+  /** Hizmet sayfasında ek satırlar (Türkçe): [iş, fiyat/not]; yalnızca bilinen fiyatlar yazılır. */
+  rows?: { tr?: [string, string][] };
 }
 
 export const SERVICES: Service[] = [
@@ -270,6 +274,8 @@ export const SERVICES: Service[] = [
   },
   {
     id: 'elbise-tamir', icon: '🧵', time: 'next',
+    damage: true,
+    rows: { tr: [['Elbise daraltma', 'Fotoğrafa göre'], ['Elbise boy kısaltma', 'Fotoğrafa göre'], ['Askı ve kol ayarı', 'Fotoğrafa göre'], ['Sökük dikimi ve onarım', 'Fotoğrafa göre'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'elbise-tamiri-tadilati', en: 'dress-repair-alteration', ru: 'remont-i-pereshiv-platya', de: 'kleid-aendern-reparieren' },
     name: { tr: 'Elbise Tamiri ve Tadilatı', en: 'Dress Repair & Alteration', ru: 'Ремонт и переделка платьев', de: 'Kleider ändern und reparieren' },
     q: { tr: 'elbise tamiri ve tadilatı', en: 'clothing repair and alterations', ru: 'ремонт и переделка одежды', de: 'Kleidung ändern und reparieren' },
@@ -341,13 +347,15 @@ export const SERVICES: Service[] = [
   },
   {
     id: 'pantolon', icon: '👖', time: 'same', priceText: {
+    damage: true,
+    rows: { tr: [['Paça kısaltma ve paça daraltma', '₺200\'den'], ['Bel daraltma ve genişletme, pens', 'Fotoğrafa göre'], ['Pantolon boyu kısaltma', 'Fotoğrafa göre'], ['Fermuar değişimi', '₺300\'den'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
       tr: 'Paça kısaltma ve bel daraltma ₺200\'den başlar.', en: 'Price by photo on WhatsApp.', ru: 'Цена по фото в WhatsApp.', de: 'Preis per Foto über WhatsApp.',
     },
     slug: { tr: 'pantolon-tadilati', en: 'trouser-alteration', ru: 'podgonka-bryuk', de: 'hose-aendern' },
     name: { tr: 'Pantolon Tadilatı', en: 'Trouser Alteration', ru: 'Подгонка брюк', de: 'Hosen ändern' },
     q: { tr: 'pantolon tadilatı', en: 'trouser alteration', ru: 'подгонка брюк', de: 'Hose ändern' },
     intro: {
-      tr: 'Kumaş pantolon, takım pantolonu ve kotta paça kısaltma, bel daraltma ve genişletme, dar kesim (daraltma), fermuar değişimi ve söküklerin tamiri yapılır. Pantolon ayakta, giyeceğiniz ayakkabıyla denenir; normal işte aynı gün, acil işte 1–2 saatte teslim edilir.',
+      tr: 'Kumaş pantolon, takım pantolonu ve kotta paça kısaltma, bel daraltma ve genişletme, dar kesim (daraltma), pantolon boyu kısaltma, fermuar değişimi, söküklerin ve yanık, delik, yırtıkların tamiri yapılır. Pantolon ayakta, giyeceğiniz ayakkabıyla denenir; normal işte aynı gün, acil işte 1–2 saatte teslim edilir.',
       en: 'For dress trousers, suit trousers and jeans: hemming, taking in or letting out the waist, slimming the legs, zipper replacement and mending seams. Trousers are tried on standing, with the shoes you will wear; normal jobs are ready the same day, urgent ones in 1–2 hours.',
       ru: 'Классические, костюмные брюки и джинсы: подшив, ушивание и расширение в поясе, сужение штанин, замена молнии и ремонт швов. Брюки примеряют стоя, в обуви, с которой вы их будете носить; обычные работы готовы в тот же день, срочные — за 1–2 часа.',
       de: 'Stoffhosen, Anzughosen und Jeans: Kürzen, Bund enger oder weiter machen, Beine schmaler machen, Reißverschluss wechseln und Nähte reparieren. Die Hose wird im Stehen mit den Schuhen anprobiert, die Sie tragen werden; normale Arbeiten sind am selben Tag fertig, eilige in 1–2 Stunden.',
@@ -382,12 +390,34 @@ export const SERVICES: Service[] = [
     },
   },
   {
+    id: 'ceket', icon: '🧥', time: 'next',
+    damage: true,
+    rows: { tr: [['Ceket daraltma', 'Fotoğrafa göre'], ['Ceket kol kısaltma', 'Fotoğrafa göre'], ['Ceket boy kısaltma', 'Fotoğrafa göre'], ['Astar değişimi ve onarımı', 'Fotoğrafa göre'], ['Fermuar değişimi', '₺300\'den'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']] },
+    slug: { tr: 'ceket-tamiri-tadilati', en: 'jacket-repair-alteration', ru: 'remont-i-podgonka-kurtki', de: 'jacke-reparieren-aendern' },
+    name: { tr: 'Ceket Tamiri ve Tadilatı', en: 'Jacket Repair & Alteration', ru: 'Ремонт и подгонка пиджака и куртки', de: 'Jacke reparieren und ändern' },
+    q: { tr: 'ceket tamiri ve tadilatı', en: 'jacket repair and alteration', ru: 'ремонт и подгонка пиджака', de: 'Jacke reparieren und ändern' },
+    intro: {
+      tr: 'Ceketlerde daraltma, kol kısaltma, boy kısaltma, astar değişimi, fermuar değişimi, yırtık, sökük, yanık ve delik onarımı yapılır. Bay ve bayan ceketlerinde ölçü, ceket üzerinizdeyken alınır.',
+      en: 'Jackets: taking in, sleeve and hem shortening, lining replacement, zipper replacement, and repair of tears, open seams, burns and holes, for men\'s and women\'s jackets, measured while you wear them.',
+      ru: 'Пиджаки и куртки: ушивание, укорочение рукавов и низа, замена подкладки и молнии, ремонт разрывов, распоротых швов, прожогов и дыр — мужские и женские, мерки снимаем на вас.',
+      de: 'Jacken und Sakkos: Enger machen, Ärmel und Saum kürzen, Futter und Reißverschluss erneuern sowie Risse, offene Nähte, Brandlöcher und Löcher reparieren, für Herren- und Damenjacken, gemessen am getragenen Stück.',
+    },
+    vars: {
+      tr: ['ceket tamiri', 'ceket tadilatı', 'ceket daraltma', 'ceket kol kısaltma', 'ceket boy kısaltma', 'ceket astar değişimi', 'bay bayan ceket tamiri'],
+      en: ['jacket repair', 'jacket alteration', 'take in jacket', 'shorten jacket sleeves', 'jacket lining replacement', 'jacket tailor near me'],
+      ru: ['ремонт пиджака', 'подгонка пиджака', 'ушить пиджак', 'укоротить рукава пиджака', 'замена подкладки пиджака', 'ателье пиджаки'],
+      de: ['Jacke reparieren', 'Sakko ändern', 'Jacke enger machen', 'Ärmel kürzen Jacke', 'Jackenfutter wechseln', 'Jacke Änderung Schneider'],
+    },
+  },
+  {
     id: 'takim', icon: '🤵', time: 'next',
+    damage: true,
+    rows: { tr: [['Ceket daraltma, beden ayarı', 'Fotoğrafa göre'], ['Ceket kol ve boy kısaltma', 'Fotoğrafa göre'], ['Pantolon paça kısaltma', '₺200\'den'], ['Astar ve sökük onarımı', 'Fotoğrafa göre'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'takim-elbise-ceket-tadilati', en: 'suit-jacket-alteration', ru: 'podgonka-kostyuma-pidzhaka', de: 'anzug-sakko-aendern' },
     name: { tr: 'Takım Elbise ve Ceket Tadilatı', en: 'Suit & Jacket Alteration', ru: 'Подгонка костюма и пиджака', de: 'Anzug und Sakko ändern' },
     q: { tr: 'takım elbise tadilatı', en: 'suit alteration', ru: 'подгонка костюма', de: 'Anzug ändern' },
     intro: {
-      tr: 'Takım elbise ve ceketlerde daraltma, kısaltma, kol boyu ve omuz düzeltmesi yaparız. Ceket ve pantolon birlikte provaya alınır; bay ve bayan kesimler için geçerlidir.',
+      tr: 'Takım elbise ve ceketlerde daraltma, kısaltma, kol boyu ve omuz düzeltmesi, yanık, delik ve yırtık onarımı yaparız. Ceket ve pantolon birlikte provaya alınır; bay ve bayan kesimler için geçerlidir.',
       en: 'Suits, jackets and vests: we take in, shorten and correct sleeve length and shoulders. Jacket and trousers are fitted together, for men\'s and women\'s cuts.',
       ru: 'Костюмы, пиджаки и жилеты: ушиваем, укорачиваем, правим длину рукавов и плечи. Пиджак и брюки примеряем вместе, для мужских и женских фасонов.',
       de: 'Anzüge, Sakkos und Westen: Wir machen sie enger, kürzen und korrigieren Ärmellänge und Schultern. Sakko und Hose werden zusammen anprobiert, für Herren- und Damenschnitte.',
@@ -401,6 +431,8 @@ export const SERVICES: Service[] = [
   },
   {
     id: 'mont', icon: '🧥', time: 'next',
+    damage: true,
+    rows: { tr: [['Mont, kaban ve palto daraltma', 'Fotoğrafa göre'], ['Boy ve kol kısaltma', 'Fotoğrafa göre'], ['Fermuar değişimi', '₺300\'den'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'mont-palto-tadilati', en: 'coat-jacket-alteration', ru: 'podgonka-kurtki-palto', de: 'mantel-jacke-aendern' },
     name: { tr: 'Mont ve Palto Tadilatı', en: 'Coat & Jacket Alteration', ru: 'Подгонка курток и пальто', de: 'Mantel und Jacke ändern' },
     q: { tr: 'mont tadilatı', en: 'coat alteration', ru: 'подгонка куртки', de: 'Mantel ändern' },
@@ -419,11 +451,13 @@ export const SERVICES: Service[] = [
   },
   {
     id: 'gomlek', icon: '👔', time: 'next',
+    damage: true,
+    rows: { tr: [['Yan daraltma', 'Fotoğrafa göre'], ['Kol boyu ve etek boyu kısaltma', 'Fotoğrafa göre'], ['Düğme dikme, söküklerin tamiri', 'Fotoğrafa göre'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'gomlek-daraltma-kisaltma', en: 'shirt-alteration', ru: 'podgonka-rubashki', de: 'hemd-aendern' },
     name: { tr: 'Gömlek Daraltma ve Kısaltma', en: 'Shirt Alteration', ru: 'Подгонка рубашек', de: 'Hemd ändern' },
     q: { tr: 'gömlek daraltma', en: 'shirt alteration', ru: 'подгонка рубашки', de: 'Hemd enger machen' },
     intro: {
-      tr: 'Gömleklerde yan daraltma, kol boyu ve etek boyu kısaltma yaparız. Erkek ve kadın gömleklerinde ölçü, gömlek üzerinizdeyken alınır.',
+      tr: 'Gömleklerde yan daraltma, kol boyu ve etek boyu kısaltma, yanık, delik ve yırtık onarımı yaparız. Erkek ve kadın gömleklerinde ölçü, gömlek üzerinizdeyken alınır.',
       en: 'Shirts: side taking-in and shortening of sleeves and hems, for men\'s and women\'s shirts, measured while you wear them.',
       ru: 'Рубашки: ушивание по бокам, укорочение рукавов и низа — мужские и женские, мерки снимаем, пока рубашка на вас.',
       de: 'Hemden: seitliches Enger machen sowie Ärmel und Saum kürzen, für Herren- und Damenhemden, gemessen am getragenen Hemd.',
@@ -455,6 +489,8 @@ export const SERVICES: Service[] = [
   },
   {
     id: 'tisort', icon: '👕', time: 'next',
+    damage: true,
+    rows: { tr: [['Şort ve tişört kısaltma', 'Fotoğrafa göre'], ['Şort ve tişört daraltma', 'Fotoğrafa göre'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'tisort-sort-tadilati', en: 'tshirt-shorts-alteration', ru: 'podgonka-futbolok-shortov', de: 'tshirt-shorts-aendern' },
     name: { tr: 'Tişört ve Şort Tadilatı', en: 'T-shirt & Shorts Alteration', ru: 'Подгонка футболок и шортов', de: 'T-Shirt und Shorts ändern' },
     q: { tr: 'tişört şort tadilatı', en: 'shorts alteration', ru: 'подгонка шортов', de: 'Shorts ändern' },
@@ -473,6 +509,8 @@ export const SERVICES: Service[] = [
   },
   {
     id: 'etek', icon: '👗', time: 'next',
+    damage: true,
+    rows: { tr: [['Etek kısaltma', 'Fotoğrafa göre'], ['Etek daraltma', 'Fotoğrafa göre'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'etek-kisaltma-daraltma', en: 'skirt-hemming-alteration', ru: 'podgonka-yubki', de: 'rock-kuerzen-aendern' },
     name: { tr: 'Etek Kısaltma ve Daraltma', en: 'Skirt Hemming & Alteration', ru: 'Подгонка и укорачивание юбок', de: 'Rock kürzen und ändern' },
     q: { tr: 'etek kısaltma', en: 'skirt hemming', ru: 'подшить юбку', de: 'Rock kürzen' },

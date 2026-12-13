@@ -100,6 +100,7 @@ const jsonLd = {
         { '@type': 'Question', name: 'Mont fermuarı değişiyor mu?', acceptedAnswer: { '@type': 'Answer', text: 'Evet. Mont, kaban ve ceket fermuarı değişimi ₺300\'den başlar. Ayrıntı için mont fermuarı değişimi sayfamıza bakabilirsiniz.' } },
         { '@type': 'Question', name: 'Mont tamiri ve tadilatı ne kadar sürer?', acceptedAnswer: { '@type': 'Answer', text: 'Normal işler aynı gün teslim edilir; acil işler 1–2 saatte tamamlanır. Kapsamlı işlerde süreyi fotoğrafı görünce söyleriz.' } },
         { '@type': 'Question', name: 'Yırtık veya sökülen mont dikilir mi?', acceptedAnswer: { '@type': 'Answer', text: 'Evet. Söküklerin dikilmesi ve yırtık onarımı yapılır; fiyat işe göre değişir. Fotoğrafı gönderirseniz net fiyatı söyleriz.' } },
+        { '@type': 'Question', name: 'Yanık veya delik olan mont tamir edilir mi?', acceptedAnswer: { '@type': 'Answer', text: "Küçük yanık ve delikler çoğu zaman onarılabilir; yapılıp yapılamayacağı kumaşa, astara ve yanığın boyutuna göre fotoğraftan değerlendirilir. Fotoğrafı WhatsApp'tan gönderin, net fiyatı söyleyelim." } },
         { '@type': 'Question', name: 'Montu eve veya otele gelip alıyor musunuz?', acceptedAnswer: { '@type': 'Answer', text: 'Evet. Konyaaltı, Muratpaşa ve çevresinde eve ve otele alım-teslim yapılır.' } },
       ],
     },
@@ -133,7 +134,7 @@ export default function Page() {
             <h1 id="hero-h">
               Mont Tamiri ve Tadilatı <span className="accent">Antalya</span><br />₺200'den, Aynı Gün Teslim</h1>
             <p className="hero-desc">
-              Mont boy ve kol kısaltma, daraltma, tamir ve fermuar değişimi. Eve ve otele servis; her gün 08:00–23:00.
+              Mont boy ve kol kısaltma, daraltma, tamir ve fermuar değişimi. Eve ve otele servis; her gün 08:00–23:00. Yırtık, sökük, yanık ve delik onarımı da yapılır.
             </p>
             <p className="hero-desc"><strong>Kısa cevap:</strong> Mont kısaltma ve daraltma ₺200'den, mont fermuarı değişimi ₺300'den başlar; normal işler aynı gün, acil işler 1–2 saatte teslim edilir.</p>
             <div className="hero-btns">
@@ -163,6 +164,7 @@ export default function Page() {
                   <tr><td>Mont Daraltma</td><td>₺200+</td></tr>
                   <tr><td>Mont Fermuarı Değişimi</td><td>₺300+</td></tr>
                   <tr><td>Yırtık / Sökük Onarımı</td><td>Fotoğrafa göre</td></tr>
+                  <tr><td>Yanık / Delik Onarımı</td><td>Fotoğrafa göre</td></tr>
                 </tbody></table>
               </div>
             </div>
@@ -202,6 +204,7 @@ export default function Page() {
               ['Mont fermuarı değişiyor mu?', 'Evet. Mont, kaban ve ceket fermuarı değişimi ₺300\'den başlar. Ayrıntı için mont fermuarı değişimi sayfamıza bakabilirsiniz.'],
               ['Mont tamiri ve tadilatı ne kadar sürer?', 'Normal işler aynı gün teslim edilir; acil işler 1–2 saatte tamamlanır. Kapsamlı işlerde süreyi fotoğrafı görünce söyleriz.'],
               ['Yırtık veya sökülen mont dikilir mi?', 'Evet. Söküklerin dikilmesi ve yırtık onarımı yapılır; fiyat işe göre değişir. Fotoğrafı gönderirseniz net fiyatı söyleriz.'],
+              ['Yanık veya delik olan mont tamir edilir mi?', "Küçük yanık ve delikler çoğu zaman onarılabilir; yapılıp yapılamayacağı kumaşa, astara ve yanığın boyutuna göre fotoğraftan değerlendirilir. Fotoğrafı WhatsApp'tan gönderin, net fiyatı söyleyelim."],
               ['Montu eve veya otele gelip alıyor musunuz?', 'Evet. Konyaaltı, Muratpaşa ve çevresinde eve ve otele alım-teslim yapılır.'],
             ].map(([q, a]) => (
               <div key={q} className="faq-item">

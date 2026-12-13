@@ -36,7 +36,7 @@ import { fitDesc, fitKeywords, resimFiyat, photoPrice, richPhotoPrice } from '@/
 import KargoFermuarKutusu, { type KFVariant } from '@/components/KargoFermuarKutusu';
 import KargoKisa from '@/components/KargoKisa';
 import TerziHizmetleriBolumu from '@/components/TerziHizmetleriBolumu';
-const KF_SHORT = new Set(['paca', 'kot', 'bel', 'elbise-tamir', 'gelinlik-abiye', 'pantolon', 'kol', 'takim', 'gomlek', 'deri', 'tisort', 'etek', 'kiyafet-tamiri', 'beden']);
+const KF_SHORT = new Set(['paca', 'kot', 'bel', 'elbise-tamir', 'gelinlik-abiye', 'pantolon', 'kol', 'takim', 'ceket', 'gomlek', 'deri', 'tisort', 'etek', 'kiyafet-tamiri', 'beden']);
 const KF_VARIANT: Record<string, KFVariant | undefined> = { fermuar: 'both', abiye: 'abiye', 'gece-kiyafeti': 'abiye', mont: 'mont' };
 
 const WA = (m: string) => `https://wa.me/${PHONE_TEL.replace('+', '')}?text=${encodeURIComponent(m)}`;
@@ -273,6 +273,19 @@ function serviceCopy(lang: Lang, s: Service) {
 }
 
 function serviceFaq(lang: Lang, s: Service): [string, string][] {
+  const base = serviceFaqBase(lang, s);
+  if (!s.damage) return base;
+  const nm0 = s.name[lang];
+  const extra: Record<Lang, [string, string]> = {
+    tr: [`${nm0} kapsamında yanık, delik veya yırtık onarımı yapılıyor mu?`, "Evet. Yırtık, sökük, yanık ve delikler çoğu zaman onarılabilir; yapılıp yapılamayacağı kumaşa, astara ve hasarın boyutuna göre fotoğraftan değerlendirilir. Fotoğrafı WhatsApp'tan gönderin, net fiyatı söyleyelim."],
+    en: ['Do you repair burns, holes and tears?', 'Yes. Tears, open seams, burns and holes can often be repaired; whether it is possible depends on the fabric, lining and size of the damage, which we assess from a photo. Send a photo on WhatsApp and we will confirm the price.'],
+    ru: ['Чините ли вы прожоги, дыры и разрывы?', 'Да. Разрывы, распоротые швы, прожоги и дыры часто можно починить; возможность зависит от ткани, подкладки и размера повреждения, оцениваем по фото. Пришлите фото в WhatsApp, назовём цену.'],
+    de: ['Reparieren Sie Brandlöcher, Löcher und Risse?', 'Ja. Risse, offene Nähte, Brandlöcher und Löcher lassen sich oft reparieren; ob es möglich ist, hängt von Stoff, Futter und Größe des Schadens ab und wird per Foto beurteilt. Senden Sie ein Foto per WhatsApp, wir nennen den Preis.'],
+  };
+  return [...base, extra[lang]];
+}
+
+function serviceFaqBase(lang: Lang, s: Service): [string, string][] {
   const nm = s.name[lang];
   const price = priceOf(lang, s);
   const time = timeOf(lang, s);
@@ -726,7 +739,7 @@ const HIZMET_GORSEL: Record<string, GorselAnahtar[]> = {
   fermuar: ['polar-yelek', 'kadin-trenckot-atolye'],
   'elbise-dikim': ['abiye-elbise-atolye', 'keten-blazer-atolye', 'manken-bej-ceket'], 'ozel-dikim': ['abiye-elbise-atolye', 'keten-blazer-atolye', 'manken-bej-ceket'],
   'elbise-tamir': ['abiye-elbise-atolye', 'abiye-askida'], 'gece-kiyafeti': ['abiye-elbise-atolye', 'abiye-askida'], 'gelinlik-abiye': ['abiye-askida', 'abiye-elbise-atolye'],
-  takim: ['erkek-takim-olcu', 'manken-palto-takim'], mont: ['erkek-palto-atolye', 'palto-yaka-detay', 'kadin-trenckot-atolye'],
+  takim: ['erkek-takim-olcu', 'manken-palto-takim'], ceket: ['erkek-takim-olcu', 'manken-bej-ceket'], mont: ['erkek-palto-atolye', 'palto-yaka-detay', 'kadin-trenckot-atolye'],
   abiye: ['abiye-elbise-atolye', 'abiye-askida', 'manken-bej-ceket'], pantolon: ['yun-pantolon-metre', 'keten-pantolon-katli'], kol: ['erkek-takim-olcu', 'beyaz-gomlek-katli', 'palto-yaka-detay'],
   gomlek: ['beyaz-gomlek-katli', 'erkek-gomlek-atolye'], tisort: ['sweatshirt-katli'], etek: ['pilili-etek'],
   'kiyafet-tamiri': ['erkek-takim-olcu', 'beyaz-gomlek-katli', 'pilili-etek'], beden: ['erkek-takim-olcu', 'beyaz-gomlek-katli', 'pilili-etek'],
@@ -796,6 +809,7 @@ export function ServicePage({ lang, s }: { lang: Lang; s: Service }) {
             <div className="howto-list">
               <div className="howto-item"><div className="howto-t">{u.time}</div><div className="howto-d">{timeOf(lang, s)}</div></div>
               {price && (<div className="howto-item"><div className="howto-t">{u.price}</div><div className="howto-d">{price}</div></div>)}
+              {lang === 'tr' && s.rows?.tr?.map(([k, v]) => (<div className="howto-item" key={k}><div className="howto-t">{k}</div><div className="howto-d">{v}</div></div>))}
               <div className="howto-item"><div className="howto-t">{u.free}</div><div className="howto-d">{u.where} · {u.hours}</div></div>
             </div>
             {s.extra && (<p style={{ marginTop: '1.2rem', fontSize: '.84rem' }}><a href={s.extra.href} style={{ color: '#C9A96E', fontWeight: 700 }}>{s.extra.label[lang]} →</a></p>)}

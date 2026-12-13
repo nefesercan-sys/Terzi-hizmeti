@@ -7,7 +7,6 @@ import Ilustrasyon, { type IlustrasyonTur } from '@/components/Ilustrasyon';
 import { businessNode } from '@/lib/business';
 import { DISTRICTS as SEO_DISTRICTS, SERVICES as SEO_SERVICES, SERVICE_BASE, districtUrl, serviceUrl, isTrNear, isFreeService, byPriority } from '@/lib/seo-data';
 
-import { resimFiyat } from '@/lib/meta-fit';
 // ─── CONSTANTS ────────────────────────────────────────────────────────────────
 const SITE      = 'https://terzihizmeti.com.tr';
 const PHONE     = '+90 531 898 64 18';
@@ -31,7 +30,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   title: { absolute: "Terzi Can Antalya · Elbise Dikim, Tamir, Tadilat" },
   description:
-    resimFiyat("Konyaaltı Hurma'da 2006'dan beri terzi: tamir, tadilat, özel dikim. Paça ₺200'den, fermuar ₺300'den (KDV dahil), aynı gün. Her gün 08:00–23:00."),
+    "Antalya Konyaaltı'nda terzi hizmeti bay bayan elbise dikimi tamir ve tadilatı paça kısaltma, fermuar tamiri, pantolon, ceket, etek, mont tamiri ve tadilatı, kısaltma, daraltma her gün açık. Fotoğraf gönderin, fiyat alın.",
   keywords: ['Antalya terzi', 'Konyaaltı terzi', 'otele gelen terzi Antalya', 'acil terzi Antalya', 'paça kısaltma Konyaaltı', 'fermuar değişimi Antalya', 'gelinlik tadilatı Antalya', 'özel dikim Antalya'],
   authors: [{ name: BIZ, url: SITE }],
   creator: BIZ,
@@ -346,7 +345,7 @@ export default function TerziHizmetiPage() {
             <p className="sub-line" aria-hidden="true">Tailor · Alterations · Ателье · Schneider</p>
 
             <p className="hero-desc" id="hero-desc">
-              <strong>Terzi Can</strong>, Antalya Konyaaltı Hurma'daki atölyesiyle paça kısaltma, daraltma, fermuar değişimi, özel dikim, abiye dikimi, gelinlik/abiye tadilatı ve perde dikimi yapar; WhatsApp ve telefondan +90 531 898 64 18 numarasıyla her gün 08:00–23:00 ulaşılır. {DELIVERY.tr.urgent} {DELIVERY.tr.normal} Otellere alım-teslim yapılır.
+              <strong>Terzi Can</strong>, Antalya Konyaaltı Hurma'daki atölyesiyle paça kısaltma, daraltma, fermuar değişimi, özel dikim, abiye dikimi, gelinlik/abiye tadilatı ve perde dikimi yapar. Bay bayan elbise dikimi, tamiri ve tadilatı; pantolon, ceket, etek, gömlek, şort, yelek, palto ve mont tamiri ve tadilatı, kısaltma ve daraltma her gün açık olarak yapılır. WhatsApp ve telefondan +90 531 898 64 18 numarasıyla her gün 08:00–23:00 ulaşılır. {DELIVERY.tr.urgent} {DELIVERY.tr.normal} Otellere alım-teslim yapılır.
             </p>
 
             {/* YABANCI MÜŞTERİ HIZLI ERİŞİM KARTLARI */}

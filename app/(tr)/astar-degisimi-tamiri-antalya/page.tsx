@@ -20,6 +20,7 @@ const FAQ: [string, string][] = [
   ["Astar değişimi ne kadar?", "Fiyat ürüne (ceket, mont, palto, kaban) ve işe göre değişir; sabit fiyat yazmıyoruz. Fotoğrafı WhatsApp'tan gönderirseniz net fiyatı söyleriz."],
   ["Ceket ve mont astarı değişir mi?", "Evet. Ceket, mont, palto ve kaban astarı yenisiyle değiştirilir."],
   ["Yırtık astar tamir edilir mi?", "Evet. Yırtık veya sökülen astar onarılır; kapsamı fotoğraftan değerlendiririz."],
+  ["Yanık, delik veya yırtık olan astar tamir edilir mi?", "Yırtık, sökük, yanık ve delikler çoğu zaman onarılabilir; yapılıp yapılamayacağı kumaşa, astara ve hasarın boyutuna göre fotoğraftan değerlendirilir. Fotoğrafı WhatsApp'tan gönderin, net fiyatı söyleyelim."],
   ["Cep astarı tamiri yapılıyor mu?", "Evet. Delinen veya yırtılan cep astarı onarılır."],
   ["Astar değişimi ne kadar sürer?", "Süre işin durumuna göre değişir; fotoğrafı görünce söyleriz."],
   ["Eve veya otele gelip alıyor musunuz?", "Evet. Antalya'da eve ve otele alım-teslim yapılır; Antalya içi ve yurt dışı kargoyla da çalışılır (kargo ücreti müşteriye aittir)."],
@@ -96,7 +97,7 @@ export default function Page() {
           <div className="hero-content">
             <span className="hero-tag">🧥 Astar · Ceket · Mont · Palto</span>
             <h1 id="hero-h">Astar Değişimi ve Astar Tamiri <span className="accent">Antalya</span></h1>
-            <p className="hero-desc">Ceket, mont, palto ve kaban astar değişimi ve onarımı; yırtık astar tamiri. Antalya'da eve ve otele alım-teslim.</p>
+            <p className="hero-desc">Ceket, mont, palto ve kaban astar değişimi ve onarımı; yırtık astar tamiri. Antalya'da eve ve otele alım-teslim. Yanık ve delik onarımı da yapılır.</p>
             <p className="hero-desc"><strong>Kısa cevap:</strong> Astar değişimi ve astar tamiri yapılır; fiyat ürüne ve işe göre fotoğrafla söylenir.</p>
             <div className="hero-btns">
               <a href={WA_DEF} target="_blank" rel="noopener noreferrer" className="btn-primary">💬 Fotoğraf Gönderin →</a>
@@ -121,6 +122,7 @@ export default function Page() {
                 <table className="price-table"><tbody>
                   <tr><td>Astar Değişimi</td><td>Fotoğrafa göre</td></tr>
                   <tr><td>Yırtık Astar Onarımı</td><td>Fotoğrafa göre</td></tr>
+                  <tr><td>Yanık / Delik / Yırtık Onarımı</td><td>Fotoğrafa göre</td></tr>
                   <tr><td>Cep Astarı Onarımı</td><td>Fotoğrafa göre</td></tr>
                 </tbody></table>
               </div>

@@ -347,10 +347,10 @@ export const SERVICES: Service[] = [
   },
   {
     id: 'pantolon', icon: '👖', time: 'same', priceText: {
-    damage: true,
-    rows: { tr: [['Paça kısaltma ve paça daraltma', '₺200\'den'], ['Bel daraltma ve genişletme, pens', 'Fotoğrafa göre'], ['Pantolon boyu kısaltma', 'Fotoğrafa göre'], ['Fermuar değişimi', '₺300\'den'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
       tr: 'Paça kısaltma ve bel daraltma ₺200\'den başlar.', en: 'Price by photo on WhatsApp.', ru: 'Цена по фото в WhatsApp.', de: 'Preis per Foto über WhatsApp.',
     },
+    damage: true,
+    rows: { tr: [['Paça kısaltma ve paça daraltma', '₺200\'den'], ['Bel daraltma ve genişletme, pens', 'Fotoğrafa göre'], ['Pantolon boyu kısaltma', 'Fotoğrafa göre'], ['Fermuar değişimi', '₺300\'den'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'pantolon-tadilati', en: 'trouser-alteration', ru: 'podgonka-bryuk', de: 'hose-aendern' },
     name: { tr: 'Pantolon Tadilatı', en: 'Trouser Alteration', ru: 'Подгонка брюк', de: 'Hosen ändern' },
     q: { tr: 'pantolon tadilatı', en: 'trouser alteration', ru: 'подгонка брюк', de: 'Hose ändern' },

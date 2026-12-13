@@ -21,6 +21,7 @@ const FAQ: [string, string][] = [
   ["Abiye tadilatı ne kadar?", "Abiye tadilatı işe göre değişir (daraltma, boy, fermuar, askı, model değişimi); sabit fiyat yazmıyoruz. Elbisenin fotoğrafını WhatsApp'tan gönderirseniz net fiyatı söyleriz."],
   ["Abiye elbise daraltılır mı, beden ayarlanır mı?", "Evet. Abiye beden ayarlama ve daraltma yapılır; kumaş, astar ve kesime göre fotoğraftan değerlendirilir. Büyütme payı varsa elbise bir beden büyütülebilir."],
   ["Abiye elbise kısaltma yapıyor musunuz?", "Evet. Abiye boyu kısaltılır; şifon, saten, tül ve payetli kumaşlarda kumaşa uygun teknikle yapılır."],
+  ["Yanık, delik veya yırtık olan abiye elbise tamir edilir mi?", "Yırtık, sökük, yanık ve delikler çoğu zaman onarılabilir; yapılıp yapılamayacağı kumaşa, astara ve hasarın boyutuna göre fotoğraftan değerlendirilir. Fotoğrafı WhatsApp'tan gönderin, net fiyatı söyleyelim."],
   ["Abiye fermuarı tamir edilir mi, değiştirilir mi?", "Evet. Bozulan abiye fermuarı tamir edilir ya da yenisiyle değiştirilir; gizli fermuar da değişir."],
   ["Askılı abiyenin askısını ayarlayabilir misiniz?", "Evet. Askı boyu ayarlanır, askı yenilenir ya da elbiseye göre eklenir veya çıkarılır."],
   ["Abiyenin sırtını bağcıklı yapıyor musunuz?", "Evet. Sırt bağcıklı (korse bağlamalı) hâle getirme yapılır; böylece beden ayarlanabilir ve model değişir. Elbiseye uygunluğunu fotoğraftan söyleriz."],
@@ -100,7 +101,7 @@ export default function Page() {
           <div className="hero-content">
             <span className="hero-tag">👗 Abiye · Daraltma · Fermuar · Model Değişimi</span>
             <h1 id="hero-h">Abiye Dikimi ve Tadilatı <span className="accent">Antalya</span></h1>
-            <p className="hero-desc">Ölçüye göre abiye dikimi; hazır abiyede beden ayarlama, daraltma, kısaltma, fermuar tamiri, askı ayarı, sırtı bağcıklı yapma ve model değiştirme. Antalya'da eve ve otele alım-teslim.</p>
+            <p className="hero-desc">Ölçüye göre abiye dikimi; hazır abiyede beden ayarlama, daraltma, kısaltma, fermuar tamiri, askı ayarı, sırtı bağcıklı yapma ve model değiştirme. Antalya'da eve ve otele alım-teslim. Yanık, delik ve yırtık onarımı da yapılır.</p>
             <p className="hero-desc"><strong>Kısa cevap:</strong> Ölçüye göre abiye dikimi ile abiye tadilatı ve tamiri yapılır. Dikimde fiyat model ve kumaşa göre, tadilatta elbisenin kumaşına ve yapılacak işe göre fotoğrafla söylenir; süre işin durumuna göre belirlenir.</p>
             <div className="hero-btns">
               <a href={WA_DEF} target="_blank" rel="noopener noreferrer" className="btn-primary">💬 Elbisenin Fotoğrafını Gönderin →</a>
@@ -128,6 +129,7 @@ export default function Page() {
                   <tr><td>Abiye Fermuar Tamiri / Değişimi</td><td>Fotoğrafa göre</td></tr>
                   <tr><td>Askı Ayarı</td><td>Fotoğrafa göre</td></tr>
                   <tr><td>Bağcıklı Yapma / Model Değiştirme</td><td>Fotoğrafa göre</td></tr>
+                  <tr><td>Yanık / Delik / Yırtık Onarımı</td><td>Fotoğrafa göre</td></tr>
                 </tbody></table>
               </div>
             </div>

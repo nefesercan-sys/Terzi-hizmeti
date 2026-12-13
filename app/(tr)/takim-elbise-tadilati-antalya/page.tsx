@@ -20,6 +20,7 @@ const FAQ: [string, string][] = [
   ["Takım elbise tadilatı ne kadar?", "Fiyat işe göre değişir (ceket daraltma, kol kısaltma, pantolon bel ayarı vb.); sabit fiyat yazmıyoruz. Pantolon paça kısaltma 200 TL'den başlar. Fotoğrafı WhatsApp'tan gönderirseniz net fiyatı söyleriz."],
   ["Takım elbise satıyor musunuz?", "Hayır, hazır takım elbise satmıyoruz. Sizin takımınızın tadilatını ve isterseniz özel dikimini yapıyoruz."],
   ["Takım elbise ceketi daraltılır mı?", "Evet. Ceket gövdesi ve kolu kumaş, astar ve kesime göre fotoğraftan değerlendirilir; yapılabilecek ayar ölçünüzle netleşir."],
+  ["Yanık, delik veya yırtık olan takım elbise tamir edilir mi?", "Yırtık, sökük, yanık ve delikler çoğu zaman onarılabilir; yapılıp yapılamayacağı kumaşa, astara ve hasarın boyutuna göre fotoğraftan değerlendirilir. Fotoğrafı WhatsApp'tan gönderin, net fiyatı söyleyelim."],
   ["Ceket kolu kısaltılır mı?", "Evet. Ceket kolu ölçünüze göre kısaltılır; kol düğmeli modellerde uygunluğu fotoğraftan söyleriz."],
   ["Takım elbise pantolonunun paçası ve beli ayarlanır mı?", "Evet. Paça kısaltma 200 TL'den başlar; bel daraltma ve genişletme fotoğrafa göre fiyatlandırılır."],
   ["Takım elbise tadilatı ne kadar sürer?", "Normal işler aynı gün, acil işler 1–2 saatte teslim edilir; kapsamlı ceket işlerinde süreyi fotoğrafı görünce söyleriz."],
@@ -97,7 +98,7 @@ export default function Page() {
           <div className="hero-content">
             <span className="hero-tag">🤵 Takım Elbise · Ceket · Pantolon · Yelek</span>
             <h1 id="hero-h">Takım Elbise Tadilatı ve Tamiri <span className="accent">Antalya</span></h1>
-            <p className="hero-desc">Takım elbise ceket, pantolon ve yelek tadilatı: daraltma, kol ve paça kısaltma, bel ayarı, astar onarımı. Takım elbise satmıyoruz; sizin takımınızın tadilatını ve özel dikim yapıyoruz.</p>
+            <p className="hero-desc">Takım elbise ceket, pantolon ve yelek tadilatı: daraltma, kol ve paça kısaltma, bel ayarı, astar onarımı. Takım elbise satmıyoruz; sizin takımınızın tadilatını ve özel dikim yapıyoruz. Yanık, delik ve yırtık onarımı da yapılır.</p>
             <p className="hero-desc"><strong>Kısa cevap:</strong> Takım elbise tadilatı yapılır; fiyat işe göre fotoğrafla söylenir. Paça kısaltma 200 TL'den başlar. Takım satışı yapmıyoruz, tadilat ve özel dikim yapıyoruz.</p>
             <div className="hero-btns">
               <a href={WA_DEF} target="_blank" rel="noopener noreferrer" className="btn-primary">💬 Fotoğraf Gönderin →</a>
@@ -126,6 +127,7 @@ export default function Page() {
                   <tr><td>Pantolon Bel Daraltma / Genişletme</td><td>Fotoğrafa göre</td></tr>
                   <tr><td>Yelek Daraltma</td><td>Fotoğrafa göre</td></tr>
                   <tr><td>Astar ve Sökük Onarımı</td><td>Fotoğrafa göre</td></tr>
+                  <tr><td>Yanık / Delik / Yırtık Onarımı</td><td>Fotoğrafa göre</td></tr>
                 </tbody></table>
               </div>
             </div>

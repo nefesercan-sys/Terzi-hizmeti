@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   title: { absolute: "Kot Ceket ve Mont Tadilatı · Kol, Boy, Beden · Antalya" },
   description:
-    resimFiyat("Kot ceket ve kot mont kol, boy kısaltma ve daraltma ₺200'den; orijinal görünümde dikiş. Normal iş aynı gün, acil 1–2 saat."),
+    resimFiyat("Kot ceket ve kot mont kol, boy kısaltma ve daraltma ₺400'den; orijinal görünümde dikiş. Normal iş aynı gün, acil 1–2 saat."),
   keywords: fitKeywords([
     'kot ceket kısaltma', 'kot ceket daraltma', 'kot mont kısaltma', 'kot mont daraltma', 'kot ceket kol kısaltma', 'kot ceket tadilatı', 'kot mont tadilatı', 'kot ceket orijinal dikiş', 'Antalya kot ceket terzi',
   ]),
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   alternates: withTwin({ canonical: PAGE_URL }),
   openGraph: {
     title: "Kot Ceket ve Kot Mont Tadilatı Antalya",
-    description: "Kot ceket ve mont kısaltma, daraltma, orijinal görünümde dikiş. ₺200'den.",
+    description: "Kot ceket ve mont kısaltma, daraltma, orijinal görünümde dikiş. ₺400'den.",
     url: PAGE_URL, siteName: 'Terzi Hizmeti', locale: 'tr_TR', type: 'website',
     images: [{ url: `${SITE}/antalya-terzi-can-dikim-tamir-tadilat.jpg`, width: 1024, height: 1024, alt: "Kot Ceket ve Kot Mont Tadilatı Antalya" }],
   },
@@ -37,8 +37,8 @@ export const metadata: Metadata = {
 
 // Görünen SSS ve FAQPage şeması tek diziden üretilir (tutarlılık).
 const FAQ: [string, string][] = [
-  ['Kot ceket kısaltma ve daraltma fiyatı ne kadar?', 'Kot ceket ve kot mont kol/boy kısaltma ve daraltma ₺200\'den başlar. Net fiyat fotoğrafla WhatsApp\'tan söylenir.'],
-  ['Kot ceketin kolu kısaltılır mı?', 'Evet. Kol boyu ceket üzerinizdeyken işaretlenir; kot ceket ve kot mont kol kısaltma ₺200\'den başlar.'],
+  ['Kot ceket kısaltma ve daraltma fiyatı ne kadar?', 'Kot ceket ve kot mont kol/boy kısaltma ve daraltma ₺400\'den başlar. Net fiyat fotoğrafla WhatsApp\'tan söylenir.'],
+  ['Kot ceketin kolu kısaltılır mı?', 'Evet. Kol boyu ceket üzerinizdeyken işaretlenir; kot ceket ve kot mont kol kısaltma ₺400\'den başlar.'],
   ['Kot ceket veya mont daraltılır mı?', 'Evet. Beden ve kol daraltma yapıyoruz; kumaş payına göre yapılabilecek işlem fotoğraftan değerlendirilir.'],
   ['Orijinal dikiş görünümü korunur mu?', 'Kot ceket ve mont tadilatında orijinal dikiş görünümünü koruyacak şekilde çalışıyoruz. Fotoğraf gönderirseniz yapılabilecek işlemi söyleriz.'],
   ['Kot mont tadilatı ne kadar sürer?', 'Kot ceket işleri çoğunlukla aynı gün biter; acil işlerde 1–2 saat.'],
@@ -55,7 +55,7 @@ const GUIDE: [string, string][] = [
   ["Boy kısaltma ve cep hizası", "Ceket boyunu kısaltırken etek ucundaki kalın dikiş ve bel hizasındaki cepler birlikte düşünülür. Boy çok kısalırsa cep ağızları ceketin ucuna fazla yaklaşır; bu yüzden en uygun boyu fotoğrafa bakarak söyleriz. Kot montta bu kural daha da önemlidir, çünkü mont ceketten daha uzundur ve kaban gibi kullanılır."],
   ["Beden daraltmada sınırlar", "Yan dikişlerden yapılan beden daraltma çoğu kot ceket ve montta mümkündür. Omuz çizgisi ise büyük ölçüde değiştirilemez; omuza oturmayan bir ceketi tadilatla kurtarmak zor olur. Bu nedenle satın alırken omza uyan bedeni seçip bolluğu tadilatla almak en sağlıklı yoldur."],
   ["Düğme ve fermuar", "Kot ceketlerde düşen ya da bozulan düğmeler ve kot montlarda bozulan fermuarlar tadilatla birlikte yenilenebilir. Mont fermuar değişimi ₺300'den başlar. Düğme ve çıtçıt işi için fotoğraf göndermeniz ve yenisinin neye benzemesi gerektiğini yazmanız yeterlidir."],
-  ["Fiyat ve teslim", "Kot ceket ve mont kol, boy kısaltma ve daraltma ₺200'den başlar; net fiyat fotoğrafa göre söylenir. Fiyatlara KDV dahildir. Normal işler aynı gün, acil işler 1–2 saatte teslim edilir; eve ve otele alım-teslim yapılır."],
+  ["Fiyat ve teslim", "Kot ceket ve mont kol, boy kısaltma ve daraltma ₺400'den başlar; net fiyat fotoğrafa göre söylenir. Fiyatlara KDV dahildir. Normal işler aynı gün, acil işler 1–2 saatte teslim edilir; eve ve otele alım-teslim yapılır."],
 ];
 
 const jsonLd = {
@@ -67,7 +67,7 @@ const jsonLd = {
       '@id': `${PAGE_URL}#webpage`,
       url: PAGE_URL,
       name: "Kot Ceket ve Kot Mont Tadilatı Antalya",
-      description: "Kot ceket ve kot mont kol kısaltma, boy kısaltma, daraltma ve orijinal görünümde dikiş ₺200'den.",
+      description: "Kot ceket ve kot mont kol kısaltma, boy kısaltma, daraltma ve orijinal görünümde dikiş ₺400'den.",
       inLanguage: 'tr',
       isPartOf: { '@id': `${SITE}#website` },
       about: { '@id': `${SITE}#business` },
@@ -92,12 +92,12 @@ const jsonLd = {
       offers: {
         '@type': 'AggregateOffer',
         priceCurrency: 'TRY',
-        lowPrice: '200',
+        lowPrice: '400',
         offerCount: 3,
         offers: [
-          { '@type': 'Offer', name: 'Kot Ceket Kol Kısaltma', price: '200', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
-          { '@type': 'Offer', name: 'Kot Ceket Daraltma', price: '200', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
-          { '@type': 'Offer', name: 'Kot Mont Kısaltma / Daraltma', price: '200', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
+          { '@type': 'Offer', name: 'Kot Ceket Kol Kısaltma', price: '400', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
+          { '@type': 'Offer', name: 'Kot Ceket Daraltma', price: '400', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
+          { '@type': 'Offer', name: 'Kot Mont Kısaltma / Daraltma', price: '400', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
         ],
       },
     },
@@ -146,11 +146,11 @@ export default function Page() {
           <div className="hero-content">
             <span className="hero-tag">🧥 🧥 Kot Ceket · Kot Mont Tadilatı</span>
             <h1 id="hero-h">
-              Kot Ceket ve Mont Tadilatı <span className="accent">Antalya</span><br />₺200'den, Aynı Gün Teslim</h1>
+              Kot Ceket ve Mont Tadilatı <span className="accent">Antalya</span><br />₺400'den, Aynı Gün Teslim</h1>
             <p className="hero-desc">
               Kot ceket ve kot mont kol kısaltma, boy kısaltma ve daraltma; orijinal dikiş görünümünü koruyacak şekilde. Eve ve otele servis.
             </p>
-            <p className="hero-desc"><strong>Kısa cevap:</strong> Kot ceket ve kot mont kısaltma ve daraltma ₺200'den başlar; normal işler aynı gün, acil işler 1–2 saatte teslim edilir.</p>
+            <p className="hero-desc"><strong>Kısa cevap:</strong> Kot ceket ve kot mont kısaltma ve daraltma ₺400'den başlar; normal işler aynı gün, acil işler 1–2 saatte teslim edilir.</p>
             <div className="hero-btns">
               <a href={WA_DEF} target="_blank" rel="noopener noreferrer" className="btn-primary">💬 Fotoğraf Gönderin →</a>
               <a href={`tel:${PHONE_TEL}`} className="btn-secondary"><span className="ico-tel" aria-hidden="true" /> {PHONE}</a>
@@ -173,9 +173,9 @@ export default function Page() {
                 </div>
                 <p className="price-desc">Kol ağzı, etek ucu ve beden dikişleri ayrı ayrı değerlendirilir.</p>
                 <table className="price-table"><tbody>
-                  <tr><td>Kol Kısaltma</td><td>₺200+</td></tr>
-                  <tr><td>Boy Kısaltma</td><td>₺200+</td></tr>
-                  <tr><td>Beden / Kol Daraltma</td><td>₺200+</td></tr>
+                  <tr><td>Kol Kısaltma</td><td>₺400+</td></tr>
+                  <tr><td>Boy Kısaltma</td><td>₺400+</td></tr>
+                  <tr><td>Beden / Kol Daraltma</td><td>₺400+</td></tr>
                 </tbody></table>
               </div>
             </div>

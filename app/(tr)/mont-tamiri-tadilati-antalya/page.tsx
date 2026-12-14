@@ -19,9 +19,9 @@ const TODAY     = lastMod('/mont-tamiri-tadilati-antalya', '2026-11-03');
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: { absolute: "Mont Tamiri ve Daraltma Ücreti 2026 Antalya · ₺200'den" },
+  title: { absolute: "Mont Tamiri ve Daraltma Ücreti 2026 Antalya · ₺400'den" },
   description:
-    resimFiyat("Mont boy ve kol kısaltma, daraltma ₺200'den; fermuar değişimi ₺300'den. Normal iş aynı gün, acil 1–2 saat. Eve ve otele servis."),
+    resimFiyat("Mont boy ve kol kısaltma, daraltma ₺400'den; fermuar değişimi ₺300'den. Normal iş aynı gün, acil 1–2 saat. Eve ve otele servis."),
   keywords: fitKeywords([
     'mont tamiri', 'mont tadilatı', 'mont kısaltma', 'mont daraltma', 'mont kol kısaltma', 'mont tamiri Antalya', 'mont tadilatı fiyat', 'mont fermuarı değişimi', 'kaban tadilatı',
   ]),
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   alternates: withTwin({ canonical: PAGE_URL }),
   openGraph: {
     title: "Mont Tamiri ve Tadilatı Antalya — Aynı Gün",
-    description: "Mont kısaltma, daraltma, tamir ve fermuar değişimi. ₺200'den. Normal iş aynı gün.",
+    description: "Mont kısaltma, daraltma, tamir ve fermuar değişimi. ₺400'den. Normal iş aynı gün.",
     url: PAGE_URL, siteName: 'Terzi Hizmeti', locale: 'tr_TR', type: 'website',
     images: [{ url: `${SITE}/antalya-terzi-can-dikim-tamir-tadilat.jpg`, width: 1024, height: 1024, alt: "Mont Tamiri ve Tadilatı Antalya — Aynı Gün" }],
   },
@@ -44,7 +44,7 @@ const jsonLd = {
       '@id': `${PAGE_URL}#webpage`,
       url: PAGE_URL,
       name: "Mont Tamiri ve Tadilatı Antalya — Aynı Gün",
-      description: "Mont tamiri ve tadilatı: boy ve kol kısaltma, daraltma ₺200'den, fermuar değişimi ₺300'den.",
+      description: "Mont tamiri ve tadilatı: boy ve kol kısaltma, daraltma ₺400'den, fermuar değişimi ₺300'den.",
       inLanguage: 'tr',
       isPartOf: { '@id': `${SITE}#website` },
       about: { '@id': `${SITE}#business` },
@@ -69,11 +69,11 @@ const jsonLd = {
       offers: {
         '@type': 'AggregateOffer',
         priceCurrency: 'TRY',
-        lowPrice: '200',
+        lowPrice: '300',
         offerCount: 3,
         offers: [
-          { '@type': 'Offer', name: 'Mont Kısaltma / Daraltma', price: '200', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
-          { '@type': 'Offer', name: 'Mont Tamiri', price: '200', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
+          { '@type': 'Offer', name: 'Mont Kısaltma / Daraltma', price: '400', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
+          { '@type': 'Offer', name: 'Mont Tamiri', price: '400', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
           { '@type': 'Offer', name: 'Mont Fermuarı Değişimi', price: '300', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
         ],
       },
@@ -94,8 +94,8 @@ const jsonLd = {
       '@type': 'FAQPage',
       '@id': `${PAGE_URL}#faq`,
       mainEntity: [
-        { '@type': 'Question', name: 'Mont tamiri ve tadilatı ne kadar?', acceptedAnswer: { '@type': 'Answer', text: 'Mont boy/kol kısaltma ve daraltma ₺200\'den, mont fermuarı değişimi ₺300\'den başlar. Net fiyat işin kapsamına göre, fotoğrafla WhatsApp\'tan söylenir.' } },
-        { '@type': 'Question', name: 'Mont kısaltma ve kol kısaltma yapıyor musunuz?', acceptedAnswer: { '@type': 'Answer', text: 'Evet. Mont boyu ve kol boyu ölçünüze göre kısaltılır; ölçü montun üzerinizdeyken işaretlenir. Başlangıç fiyatı ₺200\'dir.' } },
+        { '@type': 'Question', name: 'Mont tamiri ve tadilatı ne kadar?', acceptedAnswer: { '@type': 'Answer', text: 'Mont boy/kol kısaltma ve daraltma ₺400\'den, mont fermuarı değişimi ₺300\'den başlar. Net fiyat işin kapsamına göre, fotoğrafla WhatsApp\'tan söylenir.' } },
+        { '@type': 'Question', name: 'Mont kısaltma ve kol kısaltma yapıyor musunuz?', acceptedAnswer: { '@type': 'Answer', text: 'Evet. Mont boyu ve kol boyu ölçünüze göre kısaltılır; ölçü montun üzerinizdeyken işaretlenir. Başlangıç fiyatı ₺400\'dir.' } },
         { '@type': 'Question', name: 'Mont daraltma yapılıyor mu?', acceptedAnswer: { '@type': 'Answer', text: 'Evet. Beden ve kol daraltma yapıyoruz; yapılabilecek işlem montun kumaşına ve astarına göre fotoğraftan değerlendirilir.' } },
         { '@type': 'Question', name: 'Mont fermuarı değişiyor mu?', acceptedAnswer: { '@type': 'Answer', text: 'Evet. Mont, kaban ve ceket fermuarı değişimi ₺300\'den başlar. Ayrıntı için mont fermuarı değişimi sayfamıza bakabilirsiniz.' } },
         { '@type': 'Question', name: 'Mont tamiri ve tadilatı ne kadar sürer?', acceptedAnswer: { '@type': 'Answer', text: 'Normal işler aynı gün teslim edilir; acil işler 1–2 saatte tamamlanır. Kapsamlı işlerde süreyi fotoğrafı görünce söyleriz.' } },
@@ -132,11 +132,11 @@ export default function Page() {
           <div className="hero-content">
             <span className="hero-tag">🧥 🧥 Mont Tamiri · Tadilatı · Fermuar</span>
             <h1 id="hero-h">
-              Mont Tamiri ve Tadilatı <span className="accent">Antalya</span><br />₺200'den, Aynı Gün Teslim</h1>
+              Mont Tamiri ve Tadilatı <span className="accent">Antalya</span><br />₺400'den, Aynı Gün Teslim</h1>
             <p className="hero-desc">
               Mont boy ve kol kısaltma, daraltma, tamir ve fermuar değişimi. Eve ve otele servis; her gün 08:00–23:00. Yırtık, sökük, yanık ve delik onarımı da yapılır.
             </p>
-            <p className="hero-desc"><strong>Kısa cevap:</strong> Mont kısaltma ve daraltma ₺200'den, mont fermuarı değişimi ₺300'den başlar; normal işler aynı gün, acil işler 1–2 saatte teslim edilir.</p>
+            <p className="hero-desc"><strong>Kısa cevap:</strong> Mont kısaltma ve daraltma ₺400'den, mont fermuarı değişimi ₺300'den başlar; normal işler aynı gün, acil işler 1–2 saatte teslim edilir.</p>
             <div className="hero-btns">
               <a href={WA_DEF} target="_blank" rel="noopener noreferrer" className="btn-primary">💬 Fotoğraf Gönderin →</a>
               <a href={`tel:${PHONE_TEL}`} className="btn-secondary"><span className="ico-tel" aria-hidden="true" /> {PHONE}</a>
@@ -159,9 +159,9 @@ export default function Page() {
                 </div>
                 <p className="price-desc">Fiyatlar başlangıç fiyatıdır; net fiyat fotoğrafa göre söylenir.</p>
                 <table className="price-table"><tbody>
-                  <tr><td>Mont Boy Kısaltma</td><td>₺200+</td></tr>
-                  <tr><td>Mont Kol Kısaltma</td><td>₺200+</td></tr>
-                  <tr><td>Mont Daraltma</td><td>₺200+</td></tr>
+                  <tr><td>Mont Boy Kısaltma</td><td>₺400+</td></tr>
+                  <tr><td>Mont Kol Kısaltma</td><td>₺400+</td></tr>
+                  <tr><td>Mont Daraltma</td><td>₺400+</td></tr>
                   <tr><td>Mont Fermuarı Değişimi</td><td>₺300+</td></tr>
                   <tr><td>Yırtık / Sökük Onarımı</td><td>Fotoğrafa göre</td></tr>
                   <tr><td>Yanık / Delik Onarımı</td><td>Fotoğrafa göre</td></tr>
@@ -198,8 +198,8 @@ export default function Page() {
               <h2 className="sec-h ff" id="faq-h">Mont Tamiri ve Tadilatı Hakkında Sık Sorulan Sorular</h2>
             </div>
             {[
-              ['Mont tamiri ve tadilatı ne kadar?', 'Mont boy/kol kısaltma ve daraltma ₺200\'den, mont fermuarı değişimi ₺300\'den başlar. Net fiyat işin kapsamına göre, fotoğrafla WhatsApp\'tan söylenir.'],
-              ['Mont kısaltma ve kol kısaltma yapıyor musunuz?', 'Evet. Mont boyu ve kol boyu ölçünüze göre kısaltılır; ölçü montun üzerinizdeyken işaretlenir. Başlangıç fiyatı ₺200\'dir.'],
+              ['Mont tamiri ve tadilatı ne kadar?', 'Mont boy/kol kısaltma ve daraltma ₺400\'den, mont fermuarı değişimi ₺300\'den başlar. Net fiyat işin kapsamına göre, fotoğrafla WhatsApp\'tan söylenir.'],
+              ['Mont kısaltma ve kol kısaltma yapıyor musunuz?', 'Evet. Mont boyu ve kol boyu ölçünüze göre kısaltılır; ölçü montun üzerinizdeyken işaretlenir. Başlangıç fiyatı ₺400\'dir.'],
               ['Mont daraltma yapılıyor mu?', 'Evet. Beden ve kol daraltma yapıyoruz; yapılabilecek işlem montun kumaşına ve astarına göre fotoğraftan değerlendirilir.'],
               ['Mont fermuarı değişiyor mu?', 'Evet. Mont, kaban ve ceket fermuarı değişimi ₺300\'den başlar. Ayrıntı için mont fermuarı değişimi sayfamıza bakabilirsiniz.'],
               ['Mont tamiri ve tadilatı ne kadar sürer?', 'Normal işler aynı gün teslim edilir; acil işler 1–2 saatte tamamlanır. Kapsamlı işlerde süreyi fotoğrafı görünce söyleriz.'],

@@ -392,7 +392,7 @@ export const SERVICES: Service[] = [
   {
     id: 'ceket', icon: '🧥', time: 'next',
     damage: true,
-    rows: { tr: [['Ceket kol kısaltma', '₺400\'den'], ['Ceket boy kısaltma', '₺400\'den'], ['Ceket daraltma', '₺200\'den'], ['Astar değişimi ve onarımı', 'Fotoğrafa göre'], ['Fermuar değişimi', '₺300\'den'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
+    rows: { tr: [['Ceket kol kısaltma', '₺400\'den'], ['Ceket boy kısaltma', '₺400\'den'], ['Ceket daraltma', '₺400\'den'], ['Astar değişimi ve onarımı', 'Fotoğrafa göre'], ['Fermuar değişimi', '₺300\'den'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'ceket-tamiri-tadilati', en: 'jacket-repair-alteration', ru: 'remont-i-podgonka-kurtki', de: 'jacke-reparieren-aendern' },
     name: { tr: 'Ceket Tamiri ve Tadilatı', en: 'Jacket Repair & Alteration', ru: 'Ремонт и подгонка пиджака и куртки', de: 'Jacke reparieren und ändern' },
     q: { tr: 'ceket tamiri ve tadilatı', en: 'jacket repair and alteration', ru: 'ремонт и подгонка пиджака', de: 'Jacke reparieren und ändern' },
@@ -412,7 +412,7 @@ export const SERVICES: Service[] = [
   {
     id: 'takim', icon: '🤵', time: 'next',
     damage: true,
-    rows: { tr: [['Ceket kol kısaltma', '₺400\'den'], ['Ceket boy kısaltma', '₺400\'den'], ['Ceket daraltma', '₺200\'den'], ['Pantolon paça kısaltma', '₺200\'den'], ['Astar ve sökük onarımı', 'Fotoğrafa göre'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
+    rows: { tr: [['Ceket kol kısaltma', '₺400\'den'], ['Ceket boy kısaltma', '₺400\'den'], ['Ceket daraltma', '₺400\'den'], ['Pantolon paça kısaltma', '₺200\'den'], ['Astar ve sökük onarımı', 'Fotoğrafa göre'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'takim-elbise-ceket-tadilati', en: 'suit-jacket-alteration', ru: 'podgonka-kostyuma-pidzhaka', de: 'anzug-sakko-aendern' },
     name: { tr: 'Takım Elbise ve Ceket Tadilatı', en: 'Suit & Jacket Alteration', ru: 'Подгонка костюма и пиджака', de: 'Anzug und Sakko ändern' },
     q: { tr: 'takım elbise tadilatı', en: 'suit alteration', ru: 'подгонка костюма', de: 'Anzug ändern' },
@@ -432,7 +432,7 @@ export const SERVICES: Service[] = [
   {
     id: 'mont', icon: '🧥', time: 'next',
     damage: true,
-    rows: { tr: [['Mont, kaban, palto kısaltma', '₺200\'den'], ['Mont, kaban, palto daraltma', '₺200\'den'], ['Fermuar değişimi', '₺300\'den'], ['Yanık onarımı', '₺400\'den'], ['Yırtık, sökük, delik onarımı', 'Fotoğrafa göre']]},
+    rows: { tr: [['Mont kısaltma ve daraltma', '₺400\'den'], ['Palto ve kaban kısaltma, daraltma', '₺200\'den'], ['Fermuar değişimi', '₺300\'den'], ['Yanık onarımı', '₺400\'den'], ['Yırtık, sökük, delik onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'mont-palto-tadilati', en: 'coat-jacket-alteration', ru: 'podgonka-kurtki-palto', de: 'mantel-jacke-aendern' },
     name: { tr: 'Mont ve Palto Tadilatı', en: 'Coat & Jacket Alteration', ru: 'Подгонка курток и пальто', de: 'Mantel und Jacke ändern' },
     q: { tr: 'mont tadilatı', en: 'coat alteration', ru: 'подгонка куртки', de: 'Mantel ändern' },

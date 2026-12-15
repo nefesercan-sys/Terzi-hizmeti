@@ -42,7 +42,7 @@ export const KARGO: Record<KLang, KargoCopy> = {
       "Paça, bel, kol ve boy kısaltma-daraltma: ₺200'den (yaklaşık €4)",
       "Fermuar değişimi: ₺300'den (yaklaşık €5; mont, kaban, palto ve deri €5)",
       "Deri ceket, pantolon ve yelek tadilatı: ₺400'den (yaklaşık €7)",
-      "Kot işleri: yaklaşık ₺200'den",
+      "Kot işleri: yaklaşık ₺200'den (kot ceket ve mont ₺400'den)",
       "Gelinlik ve abiye tadilatı: fotoğrafa veya işin detayına göre",
       'Dikim, özel dikim ve abiye tadilatı: fotoğrafa veya işin detayına, istenilen modele göre; ölçünün nasıl alınacağı WhatsApp\'tan netleştirilir',
     ],

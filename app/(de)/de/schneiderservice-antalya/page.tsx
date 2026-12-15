@@ -51,7 +51,7 @@ export const metadata: Metadata = {
 
 const SERVICES: { title: string; desc: string; rows: [string, string][] }[] = [
   { title: 'Änderungen', desc: 'Passform-Anpassungen, damit Kleidung genau sitzt.',
-    rows: [['Hose kürzen', 'ab ₺200 (~€4)'], ['Taille enger machen', 'ab ₺200 (~€4)'], ['Ärmel kürzen', 'ab ₺200 (~€4)'], ['Kleid / Jacke anpassen', 'nach Foto'], ['Brautkleid und Abendkleid (nur Änderung)', 'nach Foto']] },
+    rows: [['Hose kürzen', 'ab ₺200 (~€4)'], ['Taille enger machen', 'ab ₺200 (~€4)'], ['Ärmel kürzen', 'ab ₺200 (~€4)'], ['Kleid anpassen', 'nach Foto'], ['Jacke / Mantel: Ärmel, Saum, enger machen', 'ab ₺400 (~7 €)'], ['Brautkleid und Abendkleid (nur Änderung)', 'nach Foto']] },
   { title: 'Reparatur', desc: 'Reißverschluss und Risse.',
     rows: [['Reißverschluss (Hose)', 'ab ₺300 (~€5)'], ['Reißverschluss (Mantel, Jacke, Leder)', 'ab ₺300 (~€5)']] },
   { title: 'Maßanfertigung', desc: 'Kleidung nach Ihren Maßen, auch aus Leinen und Baumwolle.',

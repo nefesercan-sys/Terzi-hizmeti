@@ -4,6 +4,7 @@ import { withTwin } from '@/lib/twin';
 import { notFound } from 'next/navigation';
 import { fitDesc } from '@/lib/meta-fit';
 import { BLOG_YAZILARI, blogYazisi } from '@/lib/blog-yazilari';
+import { BLOG_INTL } from '@/lib/blog-intl';
 
 const SITE = 'https://terzihizmeti.com.tr';
 const PHONE = '+90 531 898 64 18';
@@ -23,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     metadataBase: new URL(SITE),
     title: { absolute: `${y.baslik} | Terzi Can Antalya`.length > 60 ? y.baslik : `${y.baslik} | Terzi Can Antalya` },
     description: fitDesc(y.ozet),
-    alternates: withTwin({ canonical: url }),
+    alternates: withTwin(BLOG_INTL.some((x) => x.trSlug === y.slug) ? { canonical: url, languages: Object.fromEntries([['tr', url], ['x-default', url], ...BLOG_INTL.filter((x) => x.trSlug === y.slug).map((x) => [x.lang, `${SITE}/${x.lang}/blog/${x.slug}`])]) } : { canonical: url }),
     robots: { index: true, follow: true },
     openGraph: {
       title: y.baslik, description: y.ozet, url, siteName: 'Terzi Hizmeti', locale: 'tr_TR', type: 'article',

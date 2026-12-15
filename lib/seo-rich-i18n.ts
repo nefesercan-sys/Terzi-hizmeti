@@ -15,11 +15,14 @@ const CTA: Record<L3, string> = {
   ru: ' Пришлите фото в WhatsApp — сразу назовём цену.',
   de: ' Foto per WhatsApp senden und sofort den Preis erfahren.',
 };
-const STEPS = (l: L3, timing: string): [string, string][] => ({
+const STEPS = (l: L3, timing: string): [string, string][] => {
+  const S: Record<L3, [string, string][]> = {
   en: [['Send a photo', 'Send a photo of the garment and the spot to be altered on WhatsApp and get a price.'], ['Bring it in', 'Bring it to the workshop or ask for pick-up from your home or hotel.'], ['Measure and sew', timing], ['Collect it', 'It is checked and handed over.']],
   ru: [['Отправьте фото', 'Пришлите в WhatsApp фото вещи и места, которое нужно переделать, и получите цену.'], ['Принесите вещь', 'Принесите в мастерскую или закажите забор из дома или отеля.'], ['Мерки и пошив', timing], ['Заберите вещь', 'Проверяем и отдаём.']],
   de: [['Foto senden', 'Senden Sie ein Foto des Kleidungsstücks und der Stelle per WhatsApp und erhalten Sie einen Preis.'], ['Abgeben', 'In der Werkstatt abgeben oder Abholung von Zuhause oder Hotel anfragen.'], ['Maß nehmen und nähen', timing], ['Abholen', 'Nach der Kontrolle wird es übergeben.']],
-}[l]);
+};
+  return S[l];
+};
 const TIMING_SAME: Record<L3, string> = {
   en: 'We mark the measurement while you wear the garment; normal jobs are ready the same day, urgent ones in 1–2 hours.',
   ru: 'Мерки снимаем, пока вещь на вас; обычные работы готовы в тот же день, срочные — за 1–2 часа.',

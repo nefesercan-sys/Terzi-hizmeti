@@ -39,6 +39,7 @@ export const metadata: Metadata = {
 const FAQ: [string, string][] = [
   ['Kot pantolon paça kısaltma fiyatı ne kadar?', 'Kot pantolon paça kısaltma ₺200\'den başlar. Net fiyat fotoğrafla WhatsApp\'tan söylenir.'],
   ['Kot paçası orijinal paça gibi yapılır mı?', 'Evet, kot paçasının orijinal paça görünümünü koruyacak şekilde kısaltma yapıyoruz. Fotoğraf gönderirseniz yapılabilecek işlemi ve fiyatı söyleriz.'],
+  ["Yırtık veya sökük kot pantolon tamir edilir mi?", "Evet. Kotta sökük dikiş, yırtık, diz ve paça aşınması onarılır; yapılıp yapılamayacağı hasarın boyutuna göre fotoğraftan değerlendirilir. Fotoğrafı WhatsApp'tan gönderin, net fiyatı söyleyelim."],
   ['Kot pantolon daraltma yapıyor musunuz?', 'Evet. Kot pantolonda bacak ve bel daraltma ₺200\'den başlar; net fiyat fotoğrafa göre söylenir.'],
   ['Kot pantolon paça kısaltma ne kadar sürer?', 'Genelde aynı gün; acil işlerde 1–2 saat içinde teslim ederiz.'],
   ['Kot paçası uzatılır mı veya genişletilir mi?', 'Fotoğraf gönderirseniz kumaş payına bakıp yapılıp yapılamayacağını söyleriz.'],

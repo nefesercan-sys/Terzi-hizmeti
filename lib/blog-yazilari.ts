@@ -52,13 +52,13 @@ export const BLOG_YAZILARI: BlogYazi[] = [
       {
         h: 'Fiyat ve süre',
         p: [
-          "Kısaltma ve daraltma işleri ₺200'den, fermuar değişimi ₺300'den başlar; fiyatlara KDV dahildir. Verilen fiyatlar başlangıç fiyatlarıdır; kesin fiyat kumaş ve işçilik detayına göre netleşir. Normal işler aynı gün, acil işler 1–2 saatte hazırlanır; kalın ve astarlı kabanlarda süre işin durumuna göre değişebilir.",
+          "Kısaltma ve daraltma işleri ₺400'den, fermuar değişimi ₺300'den başlar; fiyatlara KDV dahildir. Verilen fiyatlar başlangıç fiyatlarıdır; kesin fiyat kumaş ve işçilik detayına göre netleşir. Normal işler aynı gün, acil işler 1–2 saatte hazırlanır; kalın ve astarlı kabanlarda süre işin durumuna göre değişebilir.",
           "Kesin fiyatı öğrenmenin en hızlı yolu giysinin fotoğrafını WhatsApp'tan göndermektir. Eve ve otele alım-teslim yapıyoruz.",
         ],
       },
     ],
     sss: [
-      { q: 'Kaban daraltma ne kadar?', a: "Kısaltma ve daraltma işleri ₺200'den başlar (KDV dahil). Kalın ve astarlı kabanlarda kesin fiyat kumaş ve işçilik detayına göre netleşir; fotoğrafı WhatsApp'tan gönderin." },
+      { q: 'Kaban daraltma ne kadar?', a: "Kısaltma ve daraltma işleri ₺400'den başlar (KDV dahil). Kalın ve astarlı kabanlarda kesin fiyat kumaş ve işçilik detayına göre netleşir; fotoğrafı WhatsApp'tan gönderin." },
       { q: 'Mont fermuarı değişimi ne kadar sürer?', a: 'Normal işler aynı gün, acil işler 1–2 saatte hazırlanır; süre işin durumuna göre değişebilir.' },
       { q: 'Palto boyu kısaltılabilir mi?', a: 'Evet. Etek ucundan kısaltılır; yırtmaç ve astar da yeni boya göre ayarlanır.' },
     ],
@@ -444,6 +444,127 @@ export const BLOG_YAZILARI: BlogYazi[] = [
       { href: '/anavera-tekstil', metin: 'Anavera Tekstil' },
     ],
     waMesaj: 'Merhaba, işletmemiz için üniforma teklifi almak istiyorum.',
+  },
+  {
+    slug: 'ceket-kol-boy-kisaltma-daraltma',
+    baslik: 'Ceket Kolu, Boyu ve Daraltma: Nasıl Yapılır, Ne Kadar? (2026)',
+    ozet: 'Ceket kol kısaltma, boy kısaltma ve daraltma nasıl yapılır? Ölçü nasıl alınır, astar ve fermuar ne olur, fiyat ve süre.',
+    tarih: '2026-12-15',
+    gorsel: '/gorseller/antalya-terzi-palto-ceket-tamiri.webp',
+    gorselAlt: 'Terzi atölyesinde ceket tamiri ve tadilatı (örnek görsel)',
+    giris: 'Ceket kolu uzun, beden bol ya da boy fazla geliyorsa çoğu zaman tadilatla düzelir. Bu yazıda ceket kol kısaltma, boy kısaltma ve daraltmanın nasıl yapıldığını, nelere dikkat edildiğini ve fiyatın nasıl belirlendiğini anlatıyoruz.',
+    bolumler: [
+      {
+        h: 'Ceket kolu nasıl kısaltılır?',
+        p: ['Kol boyu, ceket üzerinizdeyken ve kolunuz doğal duruşundayken işaretlenir. Kol ucunda düğme ve yırtmaç varsa kol kısaltma yapılırken bunlar da yeni boya göre yeniden yerleştirilir.'],
+        liste: [
+          'Kol boyu ceket üzerinizdeyken işaretlenir.',
+          'Düğme ve yırtmaçlı kollarda düğmeler yeni boya göre taşınır.',
+          'Astar kol ucunda birlikte düzeltilir.',
+        ],
+      },
+      {
+        h: 'Ceket daraltma ve boy kısaltma',
+        p: ['Ceket daraltmada beden ve kol, yan ve arka dikişlerden ayarlanır. Boy kısaltmada etek ucu ve astar birlikte kısaltılır. Yapılabilecek miktar dikiş payına, kumaşa ve astara bağlıdır; bunu kıyafeti görünce söyleriz.'],
+      },
+      {
+        h: 'Yırtık, sökük, yanık ve delik',
+        p: ['Ceketlerde yırtık, sökük, yanık ve delik onarımı da yapılır. Onarımın mümkün olup olmadığı kumaşa, astara ve hasarın boyutuna göre fotoğraftan değerlendirilir.'],
+      },
+      {
+        h: 'Fiyat ve süre',
+        p: ["Ceket kol kısaltma ₺400'den, ceket boy kısaltma ₺400'den, ceket daraltma ₺400'den başlar; ceket fermuarı değişimi ₺300'den başlar. Fiyatlar başlangıç fiyatıdır; kesin fiyat kumaşa ve işin kapsamına göre fotoğrafla söylenir. Eve ve otele alım-teslim yapıyoruz."],
+      },
+    ],
+    sss: [
+      { q: 'Ceket kol kısaltma ne kadar?', a: "Ceket kol kısaltma ₺400'den başlar. Kesin fiyat kumaşa ve işin kapsamına göre, fotoğrafla WhatsApp'tan söylenir." },
+      { q: 'Ceket daraltma ne kadar?', a: "Ceket daraltma ₺400'den başlar; yapılabilecek miktar dikiş payına ve astara göre belirlenir." },
+      { q: 'Ceket boyu kısaltılır mı?', a: "Evet. Ceket boy kısaltma ₺400'den başlar; etek ucu ve astar birlikte kısaltılır." },
+      { q: 'Ceketin kolu uzarsa uzatılabilir mi?', a: 'Kol içinde kumaş payı kaldıysa bir miktar uzatılabilir; bunu kıyafeti inceleyerek söyleriz.' },
+      { q: 'Yırtık veya yanık ceket tamir edilir mi?', a: "Çoğu zaman evet. Yapılıp yapılamayacağı kumaşa, astara ve hasarın boyutuna göre fotoğraftan değerlendirilir." },
+    ],
+    linkler: [
+      { href: '/terzi-hizmetleri/ceket-tamiri-tadilati', metin: 'Ceket tamiri ve tadilatı' },
+      { href: '/kot-ceket-mont-tadilati-antalya', metin: 'Kot ceket ve mont tadilatı' },
+      { href: '/antalya-terzi-fiyatlari', metin: 'Antalya terzi fiyatları' },
+    ],
+    waMesaj: 'Merhaba, ceket kol/boy kısaltma veya daraltma için fiyat öğrenmek istiyorum.',
+  },
+  {
+    slug: 'yirtik-sokuk-yanik-delik-tamiri',
+    baslik: 'Yırtık, Sökük, Yanık ve Delik Tamiri: Hangi Kıyafette Yapılır?',
+    ozet: 'Mont, ceket, pantolon, gömlek ve etekte yırtık, sökük, yanık ve delik onarımı: ne zaman mümkün, fiyat nasıl belirlenir?',
+    tarih: '2026-12-15',
+    gorsel: '/gorseller/antalya-terzi-dikim-tamir-elbise-tadilati.webp',
+    gorselAlt: 'Terzi atölyesinde kıyafet tamiri (örnek görsel)',
+    giris: 'Montta yanık, pantolonda yırtık, gömlekte sökük… Çoğu zaman atılmadan önce terziye göstermeye değer. Bu yazıda hangi hasarın nasıl onarıldığını ve fiyatın nasıl söylendiğini anlatıyoruz.',
+    bolumler: [
+      {
+        h: 'Hangi hasarlar onarılır?',
+        p: ['Dikiş sökükleri, yırtıklar, yanıklar ve küçük deliklerin çoğu onarılabilir. Yapılıp yapılamayacağını kumaş, astar ve hasarın boyutu belirler.'],
+        liste: [
+          'Sökük: dikiş yerinden açılmışsa yeniden dikilir.',
+          'Yırtık: kumaşa ve yırtığın yerine göre dikilir veya yamayla onarılır.',
+          'Yanık ve delik: boyutuna ve kumaşa göre onarım değerlendirilir.',
+        ],
+      },
+      {
+        h: 'Fotoğrafla ön fiyat',
+        p: ["Hasarın fotoğrafını WhatsApp'tan gönderirseniz ön fiyatı ve onarımın mümkün olup olmadığını söyleriz. Mont yanık tamiri ₺400'den başlar; diğer kıyafetlerde fiyat işe göre fotoğrafla belirlenir."],
+      },
+      {
+        h: 'Hangi kıyafetlerde yapılır?',
+        p: ['Mont, ceket, takım elbise, pantolon, gömlek, etek, elbise ve abiyede onarım yapılır. Eve ve otele alım-teslim hizmetimiz de vardır.'],
+      },
+    ],
+    sss: [
+      { q: 'Yanık mont tamir edilir mi?', a: "Küçük yanıklar çoğu zaman onarılabilir; mont yanık tamiri ₺400'den başlar. Kesin sonuç kumaşa, astara ve yanığın boyutuna göre fotoğraftan değerlendirilir." },
+      { q: 'Pantolondaki yırtık dikilir mi?', a: 'Evet. Yırtığın yerine ve kumaşa göre dikilir ya da onarılır; fiyat fotoğrafa göre söylenir.' },
+      { q: 'Sökük dikiş ne kadar tutar?', a: 'Küçük sökükler hızlı ve düşük maliyetle dikilir; fiyat için fotoğrafı WhatsApp\'tan gönderin.' },
+      { q: 'Yırtık gömlek tamir edilir mi?', a: 'Evet. Yırtık ve sökükler dikilir, düğme dikimi de yapılır.' },
+    ],
+    linkler: [
+      { href: '/mont-tamiri-tadilati-antalya', metin: 'Mont tamiri ve tadilatı' },
+      { href: '/terzi-hizmetleri/ceket-tamiri-tadilati', metin: 'Ceket tamiri ve tadilatı' },
+      { href: '/terzi-hizmetleri/pantolon-tadilati', metin: 'Pantolon tadilatı' },
+    ],
+    waMesaj: 'Merhaba, yırtık/yanık/delik tamiri için fotoğraf göndermek ve fiyat öğrenmek istiyorum.',
+  },
+  {
+    slug: 'gomlek-etek-kisaltma-daraltma',
+    baslik: 'Gömlek ve Etek Kısaltma, Daraltma: Neler Yapılır, Fiyatı Nedir?',
+    ozet: 'Gömlek ve etek kısaltma ve daraltma nasıl yapılır? Kol, boy ve yan daraltma, fiyat ve süre.',
+    tarih: '2026-12-15',
+    gorsel: '/gorseller/antalya-terzi-gomlek-daraltma-kisaltma.webp',
+    gorselAlt: 'Gömlek daraltma ve kısaltma (örnek görsel)',
+    giris: 'Bol gelen gömlek ve boyu uzun etek çoğu zaman küçük bir tadilatla yeniden giyilebilir hale gelir. Bu yazıda gömlek ve etek kısaltma ile daraltmanın nasıl yapıldığını anlatıyoruz.',
+    bolumler: [
+      {
+        h: 'Gömlek daraltma ve kısaltma',
+        p: ['Gömlekte yan daraltma, kol boyu ve etek boyu kısaltma yapılır. Ölçü gömlek üzerinizdeyken işaretlenir; manşet ve düğmeler yeni boya göre yeniden düzenlenir.'],
+      },
+      {
+        h: 'Etek kısaltma ve daraltma',
+        p: ['Etek boyu ve bel ölçüsü ayarlanır. Astarlı ve pilili eteklerde astar ve pliler birlikte düşünülür; kot etekte de kısaltma ve daraltma yapılır.'],
+      },
+      {
+        h: 'Fiyat ve süre',
+        p: ["Gömlek kısaltma ve daraltma ₺200'den, etek kısaltma ve daraltma ₺200'den başlar. Fiyatlar başlangıç fiyatıdır; kesin fiyat kumaşa ve işin kapsamına göre fotoğrafla söylenir. Eve ve otele alım-teslim yapıyoruz."],
+      },
+    ],
+    sss: [
+      { q: 'Gömlek daraltma ne kadar?', a: "Gömlek kısaltma ve daraltma ₺200'den başlar. Kesin fiyat fotoğrafla WhatsApp'tan söylenir." },
+      { q: 'Etek kısaltma ne kadar?', a: "Etek kısaltma ve daraltma ₺200'den başlar." },
+      { q: 'Gömlek kolu kısaltılır mı?', a: 'Evet. Kol boyu gömlek üzerinizdeyken işaretlenir; manşet ve düğmeler yeni boya göre ayarlanır.' },
+      { q: 'Pilili etek kısaltılır mı?', a: 'Evet. Plilerin düzeni korunarak kısaltılır; kesin sonuç eteği görünce söylenir.' },
+      { q: 'Yırtık veya sökük gömlek ve etek tamir edilir mi?', a: 'Evet. Yırtık, sökük ve düğme dikimi yapılır; fiyat fotoğrafa göre söylenir.' },
+    ],
+    linkler: [
+      { href: '/terzi-hizmetleri/gomlek-daraltma-kisaltma', metin: 'Gömlek daraltma ve kısaltma' },
+      { href: '/terzi-hizmetleri/etek-kisaltma-daraltma', metin: 'Etek kısaltma ve daraltma' },
+      { href: '/antalya-terzi-fiyatlari', metin: 'Antalya terzi fiyatları' },
+    ],
+    waMesaj: 'Merhaba, gömlek veya etek kısaltma/daraltma için fiyat öğrenmek istiyorum.',
   },
 ];
 

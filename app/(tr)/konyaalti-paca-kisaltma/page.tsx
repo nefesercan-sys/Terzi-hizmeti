@@ -37,6 +37,7 @@ export const metadata: Metadata = {
 const FAQ: [string, string][] = [
     ['Paça kısaltma ne kadar sürer?', 'Paça kısaltma aynı gün teslim edilir; acil işlerde 1–2 saat.'],
     ['Paça kısaltma fiyatı ne kadar?', 'Kumaş pantolon ₺200\'den, kot pantolon ₺200\'den, etek kısaltma ₺200\'den başlar.'],
+  ["Yırtık, sökük veya yanık pantolon, etek tamir edilir mi?", "Evet. Paçada ve dikişlerde sökük, yırtık ve küçük delikler onarılır; yapılıp yapılamayacağı kumaşa ve hasarın boyutuna göre fotoğraftan değerlendirilir. Fotoğrafı WhatsApp'tan gönderin, net fiyatı söyleyelim."],
     ['Orijinal dikişi bozmadan kısaltma yapıyor musunuz?', 'Evet, görünmez dikiş tekniğiyle çalışıyoruz — orijinal paça görünümü korunur, kot pantolonlarda orijinal dikiş izi bile taklit edilebilir.'],
     ['Prova gerekiyor mu?', 'En doğru sonuç için prova önerilir ama net ölçü verirseniz provasız da yapabiliriz. Adrese gelen servisimizle yerinde ölçü de alabiliriz.'],
     ['Pantolon paçası kısaltma kaç TL?', 'Pantolon paçası kısaltma ₺200\'den başlar. Kumaş pantolon, kot ve etek aynı başlangıç fiyatıyla yapılır; net fiyat işin fotoğrafına göre WhatsApp\'tan söylenir.'],

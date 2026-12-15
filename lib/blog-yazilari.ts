@@ -593,15 +593,15 @@ export const BLOG_YAZILARI: BlogYazi[] = [
       },
       {
         h: 'Fiyat ve süre',
-        p: ["Abiye tamir ve tadilatı (daraltma, boy kısaltma, askı ayarı) ₺600'den, fermuar değişimi ₺300'den başlar. Fiyatlar başlangıç fiyatıdır; kesin fiyat kumaşa ve işin kapsamına göre fotoğrafla söylenir. Özel gününüz yakınsa tarihi yazın, ona göre planlarız. Eve ve otele alım-teslim yapıyoruz."],
+        p: ["Abiye tamir ve tadilatı (daraltma, boy kısaltma, askı ayarı) ₺600'den, fermuar değişimi ₺600'den başlar. Fiyatlar başlangıç fiyatıdır; kesin fiyat kumaşa ve işin kapsamına göre fotoğrafla söylenir. Özel gününüz yakınsa tarihi yazın, ona göre planlarız. Eve ve otele alım-teslim yapıyoruz."],
       },
     ],
     sss: [
-      { q: 'Abiye tadilatı ne kadar?', a: "Abiye tamir ve tadilatı ₺600'den, fermuar değişimi ₺300'den başlar. Net fiyat fotoğrafla WhatsApp'tan söylenir." },
+      { q: 'Abiye tadilatı ne kadar?', a: "Abiye tamir ve tadilatı ₺600'den, fermuar değişimi ₺600'den başlar. Net fiyat fotoğrafla WhatsApp'tan söylenir." },
       { q: 'Abiye daraltma ne kadar?', a: "Abiye daraltma ₺600'den başlar; kumaşa ve astara göre kesin fiyat fotoğrafla söylenir." },
       { q: 'Abiye boyu kısaltılır mı?', a: "Evet. Abiye boy kısaltma ₺600'den başlar; şifon, saten, tül ve payetli kumaşlarda kumaşa uygun teknikle yapılır." },
       { q: 'Abiye askı boyu ayarlanır mı?', a: "Evet. Askı boyu ayarlama ₺600'den başlar; askı yenileme ve ekleme için net fiyat fotoğrafa göre söylenir." },
-      { q: 'Abiye fermuarı değişir mi?', a: "Evet. Bozulan abiye fermuarı yenisiyle değiştirilir; fermuar değişimi ₺300'den başlar." },
+      { q: 'Abiye fermuarı değişir mi?', a: "Evet. Bozulan abiye fermuarı yenisiyle değiştirilir; fermuar değişimi ₺600'den başlar." },
       { q: 'Yanık veya yırtık abiye tamir edilir mi?', a: 'Çoğu zaman evet. Yapılıp yapılamayacağı kumaşa, astara ve hasarın boyutuna göre fotoğraftan değerlendirilir.' },
     ],
     linkler: [

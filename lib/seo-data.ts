@@ -275,7 +275,7 @@ export const SERVICES: Service[] = [
   {
     id: 'elbise-tamir', icon: '🧵', time: 'next',
     damage: true,
-    rows: { tr: [['Elbise daraltma', 'Fotoğrafa göre'], ['Elbise boy kısaltma', 'Fotoğrafa göre'], ['Askı ve kol ayarı', 'Fotoğrafa göre'], ['Sökük dikimi ve onarım', 'Fotoğrafa göre'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
+    rows: { tr: [['Elbise kısaltma', '₺200\'den'], ['Elbise daraltma', '₺200\'den'], ['Askı ve kol ayarı', 'Fotoğrafa göre'], ['Sökük dikimi ve onarım', 'Fotoğrafa göre'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'elbise-tamiri-tadilati', en: 'dress-repair-alteration', ru: 'remont-i-pereshiv-platya', de: 'kleid-aendern-reparieren' },
     name: { tr: 'Elbise Tamiri ve Tadilatı', en: 'Dress Repair & Alteration', ru: 'Ремонт и переделка платьев', de: 'Kleider ändern und reparieren' },
     q: { tr: 'elbise tamiri ve tadilatı', en: 'clothing repair and alterations', ru: 'ремонт и переделка одежды', de: 'Kleidung ändern und reparieren' },
@@ -325,7 +325,7 @@ export const SERVICES: Service[] = [
   },
   {
     id: 'abiye', icon: '👗', time: 'next', priceText: {
-      tr: 'Abiye tadilatı fotoğrafa veya işin detayına göre fiyatlanır.', en: 'Evening dress alterations; the price is confirmed on WhatsApp from a photo.',
+      tr: 'Abiye tamir ve tadilatı ₺600\'den başlar; net fiyat fotoğrafa göre söylenir.', en: 'Evening dress alterations; the price is confirmed on WhatsApp from a photo.',
       ru: 'Подгонка вечерних платьев; цена уточняется в WhatsApp по фото.', de: 'Abendkleid-Änderung; der Preis wird per WhatsApp anhand eines Fotos bestätigt.',
     },
     slug: { tr: 'abiye-tadilati-gece-kiyafetleri', en: 'evening-dress-alteration-formal-wear', ru: 'podgonka-vechernih-platev-narjadov', de: 'abendkleid-festmode-aendern' },
@@ -350,7 +350,7 @@ export const SERVICES: Service[] = [
       tr: 'Paça kısaltma ve bel daraltma ₺200\'den başlar.', en: 'Price by photo on WhatsApp.', ru: 'Цена по фото в WhatsApp.', de: 'Preis per Foto über WhatsApp.',
     },
     damage: true,
-    rows: { tr: [['Paça kısaltma ve paça daraltma', '₺200\'den'], ['Bel daraltma ve genişletme, pens', 'Fotoğrafa göre'], ['Pantolon boyu kısaltma', 'Fotoğrafa göre'], ['Fermuar değişimi', '₺300\'den'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
+    rows: { tr: [['Pantolon paça kısaltma', '₺200\'den'], ['Kot paça kısaltma', '₺200\'den'], ['Pantolon daraltma, bel daraltma', '₺200\'den'], ['Pantolon boyu kısaltma', '₺200\'den'], ['Fermuar değişimi', '₺300\'den'], ['Yırtık, sökük, yanık, delik onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'pantolon-tadilati', en: 'trouser-alteration', ru: 'podgonka-bryuk', de: 'hose-aendern' },
     name: { tr: 'Pantolon Tadilatı', en: 'Trouser Alteration', ru: 'Подгонка брюк', de: 'Hosen ändern' },
     q: { tr: 'pantolon tadilatı', en: 'trouser alteration', ru: 'подгонка брюк', de: 'Hose ändern' },
@@ -370,13 +370,13 @@ export const SERVICES: Service[] = [
   },
   {
     id: 'kol', icon: '🧥', time: 'next', priceText: {
-      tr: 'Kol boyu kısaltma ₺200’den, deri ceket tadilatı ₺400’den başlar; net fiyat fotoğrafa göre netleşir.', en: 'Price by photo on WhatsApp.', ru: 'Цена по фото в WhatsApp.', de: 'Preis per Foto über WhatsApp.',
+      tr: 'Ceket ve montta kol boyu kısaltma ₺400’den, diğer giysilerde ₺200’den; deri ceket tadilatı ₺400’den başlar; net fiyat fotoğrafa göre netleşir.', en: 'Price by photo on WhatsApp.', ru: 'Цена по фото в WhatsApp.', de: 'Preis per Foto über WhatsApp.',
     },
     slug: { tr: 'kol-boyu-kisaltma', en: 'sleeve-shortening', ru: 'ukorochenie-rukavov', de: 'aermel-kuerzen' },
     name: { tr: 'Kol Boyu Kısaltma', en: 'Sleeve Shortening', ru: 'Укорочение рукавов', de: 'Ärmel kürzen' },
     q: { tr: 'kol boyu kısaltma', en: 'sleeve shortening', ru: 'укорочение рукавов', de: 'Ärmel kürzen' },
     intro: {
-      tr: 'Ceket, mont, palto, gömlek, kazak ve elbisede kol boyu kısaltma yapılır. Kol boyu, giysi üzerinizdeyken ve kolunuz doğal duruşundayken işaretlenir. Kol boyu kısaltma ₺200’den, deri ceket tadilatı ₺400’den başlar; net fiyat fotoğrafa göre söylenir. Normal işte aynı gün, acil işte 1–2 saatte teslim edilir.',
+      tr: 'Ceket, mont, palto, gömlek, kazak ve elbisede kol boyu kısaltma yapılır. Kol boyu, giysi üzerinizdeyken ve kolunuz doğal duruşundayken işaretlenir. Ceket ve montta kol boyu kısaltma ₺400’den, diğer giysilerde ₺200’den; deri ceket tadilatı ₺400’den başlar; net fiyat fotoğrafa göre söylenir. Normal işte aynı gün, acil işte 1–2 saatte teslim edilir.',
       en: 'Sleeves are shortened on jackets, coats, shirts, sweaters and dresses. The length is marked while you wear the garment with your arm in a natural position. Normal jobs are ready the same day, urgent ones in 1–2 hours.',
       ru: 'Рукава укорачиваем у пиджаков, курток, пальто, рубашек, свитеров и платьев. Длину отмечают, пока вещь на вас и рука в естественном положении. Обычные работы готовы в тот же день, срочные — за 1–2 часа.',
       de: 'Ärmel werden bei Sakkos, Jacken, Mänteln, Hemden, Pullovern und Kleidern gekürzt. Die Länge wird am getragenen Kleidungsstück bei natürlicher Armhaltung markiert. Normale Arbeiten sind am selben Tag fertig, eilige in 1–2 Stunden.',
@@ -392,7 +392,7 @@ export const SERVICES: Service[] = [
   {
     id: 'ceket', icon: '🧥', time: 'next',
     damage: true,
-    rows: { tr: [['Ceket daraltma', 'Fotoğrafa göre'], ['Ceket kol kısaltma', 'Fotoğrafa göre'], ['Ceket boy kısaltma', 'Fotoğrafa göre'], ['Astar değişimi ve onarımı', 'Fotoğrafa göre'], ['Fermuar değişimi', '₺300\'den'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']] },
+    rows: { tr: [['Ceket kol kısaltma', '₺400\'den'], ['Ceket boy kısaltma', '₺400\'den'], ['Ceket daraltma', '₺400\'den'], ['Astar değişimi ve onarımı', 'Fotoğrafa göre'], ['Fermuar değişimi', '₺300\'den'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'ceket-tamiri-tadilati', en: 'jacket-repair-alteration', ru: 'remont-i-podgonka-kurtki', de: 'jacke-reparieren-aendern' },
     name: { tr: 'Ceket Tamiri ve Tadilatı', en: 'Jacket Repair & Alteration', ru: 'Ремонт и подгонка пиджака и куртки', de: 'Jacke reparieren und ändern' },
     q: { tr: 'ceket tamiri ve tadilatı', en: 'jacket repair and alteration', ru: 'ремонт и подгонка пиджака', de: 'Jacke reparieren und ändern' },
@@ -412,7 +412,7 @@ export const SERVICES: Service[] = [
   {
     id: 'takim', icon: '🤵', time: 'next',
     damage: true,
-    rows: { tr: [['Ceket daraltma, beden ayarı', 'Fotoğrafa göre'], ['Ceket kol ve boy kısaltma', 'Fotoğrafa göre'], ['Pantolon paça kısaltma', '₺200\'den'], ['Astar ve sökük onarımı', 'Fotoğrafa göre'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
+    rows: { tr: [['Ceket kol kısaltma', '₺400\'den'], ['Ceket boy kısaltma', '₺400\'den'], ['Ceket daraltma', '₺400\'den'], ['Pantolon paça kısaltma', '₺200\'den'], ['Astar ve sökük onarımı', 'Fotoğrafa göre'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'takim-elbise-ceket-tadilati', en: 'suit-jacket-alteration', ru: 'podgonka-kostyuma-pidzhaka', de: 'anzug-sakko-aendern' },
     name: { tr: 'Takım Elbise ve Ceket Tadilatı', en: 'Suit & Jacket Alteration', ru: 'Подгонка костюма и пиджака', de: 'Anzug und Sakko ändern' },
     q: { tr: 'takım elbise tadilatı', en: 'suit alteration', ru: 'подгонка костюма', de: 'Anzug ändern' },
@@ -432,7 +432,7 @@ export const SERVICES: Service[] = [
   {
     id: 'mont', icon: '🧥', time: 'next',
     damage: true,
-    rows: { tr: [['Mont, kaban ve palto daraltma', 'Fotoğrafa göre'], ['Boy ve kol kısaltma', 'Fotoğrafa göre'], ['Fermuar değişimi', '₺300\'den'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
+    rows: { tr: [['Mont kısaltma ve daraltma', '₺400\'den'], ['Palto ve kaban kısaltma, daraltma', '₺400\'den'], ['Fermuar değişimi', '₺300\'den'], ['Yanık onarımı', '₺400\'den'], ['Yırtık, sökük, delik onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'mont-palto-tadilati', en: 'coat-jacket-alteration', ru: 'podgonka-kurtki-palto', de: 'mantel-jacke-aendern' },
     name: { tr: 'Mont ve Palto Tadilatı', en: 'Coat & Jacket Alteration', ru: 'Подгонка курток и пальто', de: 'Mantel und Jacke ändern' },
     q: { tr: 'mont tadilatı', en: 'coat alteration', ru: 'подгонка куртки', de: 'Mantel ändern' },
@@ -452,7 +452,7 @@ export const SERVICES: Service[] = [
   {
     id: 'gomlek', icon: '👔', time: 'next',
     damage: true,
-    rows: { tr: [['Yan daraltma', 'Fotoğrafa göre'], ['Kol boyu ve etek boyu kısaltma', 'Fotoğrafa göre'], ['Düğme dikme, söküklerin tamiri', 'Fotoğrafa göre'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
+    rows: { tr: [['Gömlek kısaltma (kol, boy)', '₺200\'den'], ['Gömlek daraltma', '₺200\'den'], ['Düğme dikme, söküklerin tamiri', 'Fotoğrafa göre'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'gomlek-daraltma-kisaltma', en: 'shirt-alteration', ru: 'podgonka-rubashki', de: 'hemd-aendern' },
     name: { tr: 'Gömlek Daraltma ve Kısaltma', en: 'Shirt Alteration', ru: 'Подгонка рубашек', de: 'Hemd ändern' },
     q: { tr: 'gömlek daraltma', en: 'shirt alteration', ru: 'подгонка рубашки', de: 'Hemd enger machen' },
@@ -490,7 +490,7 @@ export const SERVICES: Service[] = [
   {
     id: 'tisort', icon: '👕', time: 'next',
     damage: true,
-    rows: { tr: [['Şort ve tişört kısaltma', 'Fotoğrafa göre'], ['Şort ve tişört daraltma', 'Fotoğrafa göre'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
+    rows: { tr: [['Şort kısaltma', '₺200\'den'], ['Şort daraltma', '₺200\'den'], ['Tişört kısaltma ve daraltma', '₺200\'den'], ['Yırtık, sökük, yanık, delik onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'tisort-sort-tadilati', en: 'tshirt-shorts-alteration', ru: 'podgonka-futbolok-shortov', de: 'tshirt-shorts-aendern' },
     name: { tr: 'Tişört ve Şort Tadilatı', en: 'T-shirt & Shorts Alteration', ru: 'Подгонка футболок и шортов', de: 'T-Shirt und Shorts ändern' },
     q: { tr: 'tişört şort tadilatı', en: 'shorts alteration', ru: 'подгонка шортов', de: 'Shorts ändern' },
@@ -510,7 +510,7 @@ export const SERVICES: Service[] = [
   {
     id: 'etek', icon: '👗', time: 'next',
     damage: true,
-    rows: { tr: [['Etek kısaltma', 'Fotoğrafa göre'], ['Etek daraltma', 'Fotoğrafa göre'], ['Yanık, delik, yırtık onarımı', 'Fotoğrafa göre']]},
+    rows: { tr: [['Etek kısaltma', '₺200\'den'], ['Etek daraltma', '₺200\'den'], ['Yırtık, sökük, yanık, delik onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'etek-kisaltma-daraltma', en: 'skirt-hemming-alteration', ru: 'podgonka-yubki', de: 'rock-kuerzen-aendern' },
     name: { tr: 'Etek Kısaltma ve Daraltma', en: 'Skirt Hemming & Alteration', ru: 'Подгонка и укорачивание юбок', de: 'Rock kürzen und ändern' },
     q: { tr: 'etek kısaltma', en: 'skirt hemming', ru: 'подшить юбку', de: 'Rock kürzen' },

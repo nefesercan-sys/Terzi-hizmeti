@@ -16,12 +16,12 @@ const WA        = (m: string) => `https://wa.me/${WA_NUM}?text=${encodeURICompon
 const WA_DEF    = WA("Merhaba, kaban veya palto tadilatı için fiyat almak istiyorum. Fotoğrafı gönderiyorum.");
 const MAPS      = 'https://www.google.com/maps?cid=6436895271281342624';
 const TODAY     = lastMod('/kaban-palto-tadilati-antalya', '2026-11-03');
-const FAQ: [string, string][] = [["Kaban ve palto tadilatı ne kadar?", "Kaban ve palto boy/kol kısaltma ve daraltma ₺200'den, fermuar değişimi ₺300'den başlar. Astar, düğme ve onarım işleri kapsama göre fotoğrafla fiyatlanır."], ["Paltonun boyu kısaltılır mı?", "Evet. Palto boyu üzerinizdeyken işaretlenir; astar ve kumaş boyuna göre kısaltılır. Başlangıç fiyatı ₺200'dür."], ["Kaban kolu kısaltma ve daraltma yapılıyor mu?", "Evet. Kol boyu kısaltılır, kol ve beden daraltılır; kumaş ve astara göre yapılabilecek işlem fotoğraftan değerlendirilir."], ["Palto astarı değişir mi?", "Evet. Yırtılan veya eskiyen astar onarılır ya da değiştirilir; fiyat işin kapsamına göre fotoğrafla söylenir."], ["Kaban fermuarı veya düğmesi değişiyor mu?", "Evet. Kaban fermuarı değişimi ₺300'den başlar; düğme takma ve değiştirme yapılır."], ["Kaban ve palto tadilatı ne kadar sürer?", "Normal işler aynı gün, acil işler 1–2 saatte teslim edilir. Kapsamlı işlerde süreyi fotoğrafı görünce söyleriz."], ["Kaban ve paltoyu eve veya otele gelip alıyor musunuz?", "Evet. Konyaaltı, Muratpaşa ve çevresinde eve ve otele alım-teslim yapılır."]];
+const FAQ: [string, string][] = [["Kaban ve palto tadilatı ne kadar?", "Kaban ve palto boy/kol kısaltma ve daraltma ₺400'den, fermuar değişimi ₺300'den başlar. Astar, düğme ve onarım işleri kapsama göre fotoğrafla fiyatlanır."], ["Paltonun boyu kısaltılır mı?", "Evet. Palto boyu üzerinizdeyken işaretlenir; astar ve kumaş boyuna göre kısaltılır. Başlangıç fiyatı ₺400'dür."], ["Kaban kolu kısaltma ve daraltma yapılıyor mu?", "Evet. Kol boyu kısaltılır, kol ve beden daraltılır; kumaş ve astara göre yapılabilecek işlem fotoğraftan değerlendirilir."], ["Palto astarı değişir mi?", "Evet. Yırtılan veya eskiyen astar onarılır ya da değiştirilir; fiyat işin kapsamına göre fotoğrafla söylenir."], ["Kaban fermuarı veya düğmesi değişiyor mu?", "Evet. Kaban fermuarı değişimi ₺300'den başlar; düğme takma ve değiştirme yapılır."], ["Kaban ve palto tadilatı ne kadar sürer?", "Normal işler aynı gün, acil işler 1–2 saatte teslim edilir. Kapsamlı işlerde süreyi fotoğrafı görünce söyleriz."], ["Kaban ve paltoyu eve veya otele gelip alıyor musunuz?", "Evet. Konyaaltı, Muratpaşa ve çevresinde eve ve otele alım-teslim yapılır."]];
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   title: { absolute: "Kaban, Palto Tadilatı Antalya · Daraltma, Kısaltma" },
-  description: resimFiyat("Kaban ve palto boy, kol kısaltma ve daraltma ₺200'den; fermuar değişimi ₺300'den. Astar ve düğme onarımı. Eve ve otele servis."),
+  description: resimFiyat("Kaban ve palto boy, kol kısaltma ve daraltma ₺400'den; fermuar değişimi ₺300'den. Astar ve düğme onarımı. Eve ve otele servis."),
   keywords: fitKeywords(["kaban tadilatı", "palto tadilatı", "kaban kısaltma", "palto kısaltma", "palto daraltma", "kaban kol kısaltma", "palto astar değişimi", "kaban düğme değişimi", "palto tamiri Antalya"]),
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
   alternates: withTwin({ canonical: PAGE_URL }),
@@ -59,9 +59,9 @@ const jsonLd = {
       offers: {
         '@type': 'AggregateOffer',
         priceCurrency: 'TRY',
-        lowPrice: '200',
+        lowPrice: '300',
         offerCount: 3,
-        offers: [{"@type": "Offer", "name": "Kaban / Palto Kısaltma", "price": "200", "priceCurrency": "TRY", "priceValidUntil": "2027-12-31"}, {"@type": "Offer", "name": "Kaban / Palto Daraltma", "price": "200", "priceCurrency": "TRY", "priceValidUntil": "2027-12-31"}, {"@type": "Offer", "name": "Kaban / Palto Fermuarı Değişimi", "price": "300", "priceCurrency": "TRY", "priceValidUntil": "2027-12-31"}],
+        offers: [{"@type": "Offer", "name": "Kaban / Palto Kısaltma", "price": "400", "priceCurrency": "TRY", "priceValidUntil": "2027-12-31"}, {"@type": "Offer", "name": "Kaban / Palto Daraltma", "price": "400", "priceCurrency": "TRY", "priceValidUntil": "2027-12-31"}, {"@type": "Offer", "name": "Kaban / Palto Fermuarı Değişimi", "price": "300", "priceCurrency": "TRY", "priceValidUntil": "2027-12-31"}],
       }
     },
     {
@@ -97,7 +97,7 @@ export default function Page() {
             <span className="hero-tag">🧥 Kaban · Palto · Astar · Düğme</span>
             <h1 id="hero-h">Kaban ve Palto Tadilatı <span className="accent">Antalya</span></h1>
             <p className="hero-desc">Kaban ve palto boyu, kol boyu, bel ve beden daraltma; astar, düğme, cep ve yaka onarımı. Eve ve otele servis. Her gün 08:00–23:00.</p>
-            <p className="hero-desc"><strong>Kısa cevap:</strong> Kaban ve palto boy-kol kısaltma ve daraltma ₺200'den, fermuar değişimi ₺300'den başlar; astar, düğme ve söküklerin onarımı fotoğrafa göre fiyatlanır. Normal işler aynı gün teslim edilir.</p>
+            <p className="hero-desc"><strong>Kısa cevap:</strong> Kaban ve palto boy-kol kısaltma ve daraltma ₺400'den, fermuar değişimi ₺300'den başlar; astar, düğme ve söküklerin onarımı fotoğrafa göre fiyatlanır. Normal işler aynı gün teslim edilir.</p>
             <div className="hero-btns">
               <a href={WA_DEF} target="_blank" rel="noopener noreferrer" className="btn-primary">💬 Fotoğraf Gönderin →</a>
               <a href={`tel:${PHONE_TEL}`} className="btn-secondary"><span className="ico-tel" aria-hidden="true" /> {PHONE}</a>
@@ -119,9 +119,9 @@ export default function Page() {
                   <div><div className="price-tr">Kaban ve Palto Tadilatı</div></div>
                 </div>
                 <table className="price-table"><tbody>
-                  <tr><td>Kaban / Palto Boy Kısaltma</td><td>₺200+</td></tr>
-                  <tr><td>Kaban / Palto Kol Kısaltma</td><td>₺200+</td></tr>
-                  <tr><td>Kaban / Palto Daraltma</td><td>₺200+</td></tr>
+                  <tr><td>Kaban / Palto Boy Kısaltma</td><td>₺400+</td></tr>
+                  <tr><td>Kaban / Palto Kol Kısaltma</td><td>₺400+</td></tr>
+                  <tr><td>Kaban / Palto Daraltma</td><td>₺400+</td></tr>
                   <tr><td>Kaban / Palto Fermuarı</td><td>₺300+</td></tr>
                   <tr><td>Astar, Düğme, Cep, Yaka Onarımı</td><td>Fotoğrafa göre</td></tr>
                 </tbody></table>

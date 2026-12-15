@@ -75,7 +75,7 @@ const TR: SssItem[] = [
   { q: 'Mont, kaban veya palto fermuarı değişir mi?', a: "Evet. Mont, kaban, palto, ceket ve çanta fermuarları değiştirilir (₺300'den).", href: '/mont-fermuar-degisimi-antalya' },
   { q: 'Kot paçası orijinal paça görünümüyle kısaltılır mı?', a: "Evet, orijinal paça görünümü korunarak kısaltılır. Kot işleri yaklaşık ₺200'den başlar.", href: '/orijinal-kot-paca-yapimi-antalya' },
   { q: 'Deri ceket veya deri pantolon tadilatı yapılıyor mu?', a: "Evet. Deri ceket, pantolon ve yelek tadilatı ₺400'den başlar (yaklaşık €7).", href: '/deri-ceket-tadilati-antalya' },
-  { q: 'Kaban ve palto kısaltma/daraltma yapılıyor mu?', a: "Evet. Kaban ve paltoda kısaltma ve daraltma ₺200'den, fermuar değişimi ₺300'den başlar.", href: '/kaban-palto-tadilati-antalya' },
+  { q: 'Kaban ve palto kısaltma/daraltma yapılıyor mu?', a: "Evet. Kaban ve paltoda kısaltma ve daraltma ₺400'den, fermuar değişimi ₺300'den başlar.", href: '/kaban-palto-tadilati-antalya' },
   { q: 'Takım elbise tadilatı yapıyor musunuz?', a: 'Evet. Takım elbise ceket, pantolon ve yelek tadilatı yapılır; paça kısaltma 200 TL\'den başlar, diğer işlerde fiyat fotoğrafa göre verilir. Hazır takım elbise satışı yapılmaz.', href: '/takim-elbise-tadilati-antalya' },
   { q: 'Mayo tadilatı yapıyor musunuz?', a: 'Evet. Mayo ve bikini tadilatı yapılır; yapılıp yapılamayacağı kumaşa ve modele göre fotoğraftan söylenir, fiyat fotoğrafa göre verilir.', href: '/mayo-tadilati-antalya' },
   { q: 'Düğme dikiyor musunuz?', a: 'Evet. Düğme dikme, düğme iliği ve çıtçıt tamiri yapılır; fiyat fotoğrafa göre verilir.', href: '/dugme-dikme-tamiri-antalya' },

@@ -445,6 +445,51 @@ export const BLOG_YAZILARI: BlogYazi[] = [
     ],
     waMesaj: 'Merhaba, işletmemiz için üniforma teklifi almak istiyorum.',
   },
+  {
+    slug: 'abiye-daraltma-kisaltma-aski-ayari',
+    baslik: 'Abiye Daraltma, Kısaltma ve Askı Ayarı: Nasıl Yapılır, Ne Kadar? (2026)',
+    ozet: 'Abiye elbise daraltma, boy kısaltma, askı boyu ayarlama, fermuar değişimi ve onarım: neler yapılır, fiyat ve süre.',
+    tarih: '2026-12-15',
+    gorsel: '/gorseller/antalya-terzi-abiye-tamiri-tadilati.webp',
+    gorselAlt: 'Askıda abiye elbise, tadilat öncesi (örnek görsel)',
+    giris: 'Abiyeniz bol, uzun ya da askıları uygun değilse çoğu zaman tadilatla düzelir. Bu yazıda abiye daraltma, kısaltma, askı boyu ayarlama ve fermuar işlerinin nasıl yapıldığını ve fiyatın nasıl belirlendiğini anlatıyoruz.',
+    bolumler: [
+      {
+        h: 'Abiye daraltma ve beden ayarlama',
+        p: ['Abiye, bel, göğüs, kalça ve yan dikişlerden ölçünüze göre daraltılır. Yapılabilecek miktar dikiş payına, kumaşa ve astara bağlıdır. Büyütme payı varsa elbise bir beden büyütülebilir.'],
+      },
+      {
+        h: 'Abiye boy kısaltma',
+        p: ['Abiye boyu kumaşa uygun teknikle kısaltılır. Şifon, saten, tül ve payetli kumaşlarda dikiş yöntemi kumaşa göre seçilir; kesin sonuç elbiseyi görünce söylenir.'],
+      },
+      {
+        h: 'Askı boyu ayarlama ve fermuar',
+        p: ['Askılı abiyede askı boyu ayarlanır, askı yenilenir ya da elbiseye göre eklenir veya çıkarılır. Bozulan ya da takılan abiye fermuarı yenisiyle değiştirilir; gizli fermuar da değişir.'],
+      },
+      {
+        h: 'Yırtık, sökük, yanık ve delik',
+        p: ['Abiyede yırtık, sökük, yanık ve delik onarımı da yapılır. Onarımın mümkün olup olmadığı kumaşa, astara ve hasarın boyutuna göre fotoğraftan değerlendirilir.'],
+      },
+      {
+        h: 'Fiyat ve süre',
+        p: ["Abiye tamir ve tadilatı (daraltma, boy kısaltma, askı ayarı) ₺600'den, fermuar değişimi ₺300'den başlar. Fiyatlar başlangıç fiyatıdır; kesin fiyat kumaşa ve işin kapsamına göre fotoğrafla söylenir. Özel gününüz yakınsa tarihi yazın, ona göre planlarız. Eve ve otele alım-teslim yapıyoruz."],
+      },
+    ],
+    sss: [
+      { q: 'Abiye tadilatı ne kadar?', a: "Abiye tamir ve tadilatı ₺600'den, fermuar değişimi ₺300'den başlar. Net fiyat fotoğrafla WhatsApp'tan söylenir." },
+      { q: 'Abiye daraltma ne kadar?', a: "Abiye daraltma ₺600'den başlar; kumaşa ve astara göre kesin fiyat fotoğrafla söylenir." },
+      { q: 'Abiye boyu kısaltılır mı?', a: "Evet. Abiye boy kısaltma ₺600'den başlar; şifon, saten, tül ve payetli kumaşlarda kumaşa uygun teknikle yapılır." },
+      { q: 'Abiye askı boyu ayarlanır mı?', a: "Evet. Askı boyu ayarlama ₺600'den başlar; askı yenileme ve ekleme için net fiyat fotoğrafa göre söylenir." },
+      { q: 'Abiye fermuarı değişir mi?', a: "Evet. Bozulan abiye fermuarı yenisiyle değiştirilir; fermuar değişimi ₺300'den başlar." },
+      { q: 'Yanık veya yırtık abiye tamir edilir mi?', a: 'Çoğu zaman evet. Yapılıp yapılamayacağı kumaşa, astara ve hasarın boyutuna göre fotoğraftan değerlendirilir.' },
+    ],
+    linkler: [
+      { href: '/abiye-tadilati-antalya', metin: 'Abiye tadilatı ve tamiri' },
+      { href: '/blog/yilbasi-abiye-tadilati-ne-zaman-getirilmeli', metin: 'Yılbaşı abiye tadilatı: ne zaman getirilmeli?' },
+      { href: '/antalya-terzi-fiyatlari', metin: 'Antalya terzi fiyatları' },
+    ],
+    waMesaj: 'Merhaba, abiye daraltma/kısaltma/askı ayarı için fotoğraf göndermek ve fiyat öğrenmek istiyorum.',
+  },
 ];
 
 export const blogYazisi = (slug: string) => BLOG_YAZILARI.find((y) => y.slug === slug);

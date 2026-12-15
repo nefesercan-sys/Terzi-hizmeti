@@ -325,7 +325,7 @@ export const SERVICES: Service[] = [
   },
   {
     id: 'abiye', icon: '👗', time: 'next', priceText: {
-      tr: 'Abiye tadilatı fotoğrafa veya işin detayına göre fiyatlanır.', en: 'Evening dress alterations; the price is confirmed on WhatsApp from a photo.',
+      tr: 'Abiye tamir ve tadilatı ₺600\'den başlar; net fiyat fotoğrafa göre söylenir.', en: 'Evening dress alterations; the price is confirmed on WhatsApp from a photo.',
       ru: 'Подгонка вечерних платьев; цена уточняется в WhatsApp по фото.', de: 'Abendkleid-Änderung; der Preis wird per WhatsApp anhand eines Fotos bestätigt.',
     },
     slug: { tr: 'abiye-tadilati-gece-kiyafetleri', en: 'evening-dress-alteration-formal-wear', ru: 'podgonka-vechernih-platev-narjadov', de: 'abendkleid-festmode-aendern' },

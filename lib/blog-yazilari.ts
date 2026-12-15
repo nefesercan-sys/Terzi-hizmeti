@@ -565,6 +565,8 @@ export const BLOG_YAZILARI: BlogYazi[] = [
       { href: '/antalya-terzi-fiyatlari', metin: 'Antalya terzi fiyatları' },
     ],
     waMesaj: 'Merhaba, gömlek veya etek kısaltma/daraltma için fiyat öğrenmek istiyorum.',
+  },
+  {
     slug: 'abiye-daraltma-kisaltma-aski-ayari',
     baslik: 'Abiye Daraltma, Kısaltma ve Askı Ayarı: Nasıl Yapılır, Ne Kadar? (2026)',
     ozet: 'Abiye elbise daraltma, boy kısaltma, askı boyu ayarlama, fermuar değişimi ve onarım: neler yapılır, fiyat ve süre.',

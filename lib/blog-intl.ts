@@ -1,0 +1,241 @@
+// EN/DE/RU blog yazıları (TR yazıların çevirisi; lib/blog-yazilari.ts ile aynı gerçekler).
+// Fiyatlar: TL + € karşılığı (56 TL = €1). Yeni çeviri eklemek için diziye bir nesne eklemek yeterli.
+export type BLang = 'en' | 'de' | 'ru';
+export interface BlogIntl {
+  lang: BLang; trSlug: string; slug: string; title: string; summary: string; image: string; imageAlt: string; date: string;
+  intro: string; sections: { h: string; p: string[]; list?: string[] }[]; faq: { q: string; a: string }[]; links: { href: string; text: string }[]; wa: string;
+}
+const IMG = {
+  ceket: '/gorseller/antalya-terzi-palto-ceket-tamiri.webp', tamir: '/gorseller/antalya-terzi-dikim-tamir-elbise-tadilati.webp',
+  gomlek: '/gorseller/antalya-terzi-gomlek-daraltma-kisaltma.webp', abiye: '/gorseller/antalya-terzi-abiye-tamiri-tadilati.webp',
+};
+const D = '2026-12-15';
+
+export const BLOG_INTL: BlogIntl[] = [
+  // ───────── CEKET / JACKET ─────────
+  { lang: 'en', trSlug: 'ceket-kol-boy-kisaltma-daraltma', slug: 'jacket-sleeve-hem-taking-in', date: D, image: IMG.ceket, imageAlt: 'Jacket repair and alteration in a tailor workshop (sample image)',
+    title: 'Jacket Sleeves, Length and Taking-In in Antalya: How It Works and What It Costs (2026)',
+    summary: 'Jacket sleeve shortening, hem shortening and taking-in in Antalya: how the measurement is taken, what happens to the lining and zipper, price and pick-up.',
+    intro: 'If your jacket sleeves are too long, the body too loose or the hem too low, a tailor can usually fix it. This guide explains how jacket sleeve shortening, hem shortening and taking-in are done in Antalya and how the price is set.',
+    sections: [
+      { h: 'How are jacket sleeves shortened?', p: ['The sleeve length is marked while you wear the jacket, with your arm in a natural position. If the cuff has buttons or a vent, they are repositioned to the new length.'], list: ['The length is marked on you while you wear the jacket.', 'Cuff buttons and vents are moved to the new length.', 'The lining at the cuff is adjusted together with the sleeve.'] },
+      { h: 'Taking in a jacket and shortening the hem', p: ['When a jacket is taken in, the body and sleeves are adjusted through the side and back seams. When the hem is shortened, the lining is shortened with it. How much can be done depends on the seam allowance, the fabric and the lining; we tell you after seeing the jacket.'] },
+      { h: 'Tears, open seams, burns and holes', p: ['Tears, open seams, burns and holes in jackets are repaired too. Whether a repair is possible depends on the fabric, the lining and the size of the damage, which we assess from a photo.'] },
+      { h: 'Price', p: ['Jacket sleeve shortening starts from ₺400 (≈ €7), hem shortening from ₺400 (≈ €7) and taking-in from ₺400 (≈ €7); jacket zipper replacement starts from ₺300 (≈ €5). These are starting prices; the final price depends on the fabric and the scope of work and is confirmed from a photo. We pick up from and deliver to homes and hotels.'] },
+    ],
+    faq: [
+      { q: 'How much does jacket sleeve shortening cost?', a: 'From ₺400 (≈ €7). The final price is confirmed from a photo on WhatsApp.' },
+      { q: 'How much does taking in a jacket cost?', a: 'From ₺400 (≈ €7); what is possible depends on the seam allowance and the lining.' },
+      { q: 'Can you shorten the jacket hem?', a: 'Yes. Hem shortening starts from ₺400 (≈ €7); the lining is shortened with it.' },
+      { q: 'Can you repair a burned or torn jacket?', a: 'Often yes. We assess it from a photo, depending on the fabric, lining and size of the damage.' },
+    ],
+    links: [{ href: '/en/tailor-services/jacket-repair-alteration', text: 'Jacket repair and alteration' }, { href: '/en/tailor-prices-antalya', text: 'Tailor prices in Antalya' }],
+    wa: 'Hello, I would like a price for jacket sleeve/hem shortening or taking in. I will send a photo.' },
+  { lang: 'de', trSlug: 'ceket-kol-boy-kisaltma-daraltma', slug: 'jacke-aermel-saum-enger-machen', date: D, image: IMG.ceket, imageAlt: 'Jackenreparatur und -änderung in der Schneiderwerkstatt (Beispielbild)',
+    title: 'Jacke in Antalya ändern: Ärmel kürzen, Saum kürzen, enger machen – Ablauf und Preis (2026)',
+    summary: 'Jacke Ärmel kürzen, Saum kürzen und enger machen in Antalya: Maßnahme, Futter und Reißverschluss, Preis und Abholung.',
+    intro: 'Sind die Jackenärmel zu lang, die Jacke zu weit oder der Saum zu tief, lässt sich das meist ändern. Hier erfahren Sie, wie Ärmel kürzen, Saum kürzen und enger machen in Antalya ablaufen und wie der Preis zustande kommt.',
+    sections: [
+      { h: 'Wie werden Jackenärmel gekürzt?', p: ['Die Ärmellänge wird am getragenen Stück abgesteckt, der Arm hängt dabei natürlich. Sind am Ärmelabschluss Knöpfe oder ein Schlitz, werden sie auf die neue Länge versetzt.'], list: ['Die Länge wird an Ihnen abgesteckt.', 'Knöpfe und Schlitze am Ärmel werden versetzt.', 'Das Futter am Ärmelabschluss wird mit angepasst.'] },
+      { h: 'Jacke enger machen und Saum kürzen', p: ['Beim Enger machen werden Körper und Ärmel über Seiten- und Rückennähte angepasst. Beim Saum kürzen wird das Futter mitgekürzt. Wie viel möglich ist, hängt von Nahtzugabe, Stoff und Futter ab; das sagen wir, sobald wir die Jacke sehen.'] },
+      { h: 'Risse, offene Nähte, Brandlöcher und Löcher', p: ['Auch Risse, offene Nähte, Brandlöcher und Löcher in Jacken werden repariert. Ob das möglich ist, hängt von Stoff, Futter und Größe des Schadens ab; wir beurteilen es per Foto.'] },
+      { h: 'Preis', p: ['Jackenärmel kürzen ab ₺400 (≈ 7 €), Saum kürzen ab ₺400 (≈ 7 €), enger machen ab ₺400 (≈ 7 €); Reißverschluss wechseln ab ₺300 (≈ 5 €). Das sind Startpreise; der endgültige Preis hängt von Stoff und Aufwand ab und wird per Foto bestätigt. Abholung und Lieferung zu Hause und im Hotel.'] },
+    ],
+    faq: [
+      { q: 'Was kostet Jackenärmel kürzen?', a: 'Ab ₺400 (≈ 7 €). Der endgültige Preis wird per Foto auf WhatsApp bestätigt.' },
+      { q: 'Was kostet eine Jacke enger machen?', a: 'Ab ₺400 (≈ 7 €); was möglich ist, hängt von Nahtzugabe und Futter ab.' },
+      { q: 'Können Sie den Saum der Jacke kürzen?', a: 'Ja. Saum kürzen ab ₺400 (≈ 7 €); das Futter wird mitgekürzt.' },
+      { q: 'Reparieren Sie Jacken mit Brandlöchern oder Rissen?', a: 'Oft ja. Wir beurteilen es per Foto nach Stoff, Futter und Größe des Schadens.' },
+    ],
+    links: [{ href: '/de/schneider-leistungen/jacke-reparieren-aendern', text: 'Jacke reparieren und ändern' }, { href: '/de/schneider-preise-antalya', text: 'Schneiderpreise in Antalya' }],
+    wa: 'Hallo, ich möchte den Preis für Ärmel/Saum kürzen oder enger machen erfahren. Foto folgt.' },
+  { lang: 'ru', trSlug: 'ceket-kol-boy-kisaltma-daraltma', slug: 'ukorochenie-rukavov-pidzhaka-kurtki', date: D, image: IMG.ceket, imageAlt: 'Ремонт и подгонка пиджака в ателье (пример)',
+    title: 'Пиджак и куртка в Анталье: укорочение рукавов, длины и ушивание — как это делается и сколько стоит (2026)',
+    summary: 'Укорочение рукавов, длины и ушивание пиджака или куртки в Анталье: как снимаются мерки, что с подкладкой и молнией, цена и забор вещи.',
+    intro: 'Если рукава пиджака длинны, он велик в талии или слишком длинный, портной обычно может это исправить. В статье — как делается укорочение рукавов, длины и ушивание в Анталье и как формируется цена.',
+    sections: [
+      { h: 'Как укорачивают рукава пиджака?', p: ['Длину рукава отмечают, пока пиджак на вас и рука опущена естественно. Если на манжете есть пуговицы или шлица, их переносят под новую длину.'], list: ['Длину отмечают на вас.', 'Пуговицы и шлицы на манжете переносят.', 'Подкладку рукава подгоняют вместе с рукавом.'] },
+      { h: 'Ушивание и укорочение по длине', p: ['При ушивании корпус и рукава подгоняют по боковым и задним швам. При укорочении по длине подкладку укорачивают вместе с изделием. Сколько можно убрать — зависит от припуска шва, ткани и подкладки; скажем, когда увидим вещь.'] },
+      { h: 'Разрывы, распоротые швы, прожоги и дыры', p: ['Разрывы, распоротые швы, прожоги и дыры тоже ремонтируем. Возможность ремонта зависит от ткани, подкладки и размера повреждения — оцениваем по фото.'] },
+      { h: 'Цена', p: ['Укорочение рукавов — от ₺400 (≈ €7), укорочение по длине — от ₺400 (≈ €7), ушивание — от ₺400 (≈ €7); замена молнии на куртке — от ₺300 (≈ €5). Это начальные цены; окончательная зависит от ткани и объёма работы и подтверждается по фото. Забор и доставка на дом и в отель.'] },
+    ],
+    faq: [
+      { q: 'Сколько стоит укоротить рукава пиджака?', a: 'От ₺400 (≈ €7). Окончательную цену подтверждаем по фото в WhatsApp.' },
+      { q: 'Сколько стоит ушить пиджак?', a: 'От ₺400 (≈ €7); возможность зависит от припуска шва и подкладки.' },
+      { q: 'Можно ли укоротить пиджак по длине?', a: 'Да. Укорочение по длине — от ₺400 (≈ €7); подкладку укорачиваем вместе с изделием.' },
+      { q: 'Чините ли вы пиджаки с прожогами или разрывами?', a: 'Часто да. Оцениваем по фото: зависит от ткани, подкладки и размера повреждения.' },
+    ],
+    links: [{ href: '/ru/uslugi-portnogo/remont-i-podgonka-kurtki', text: 'Ремонт и подгонка пиджака и куртки' }, { href: '/ru/ceny-portnoy-antalya', text: 'Цены портного в Анталье' }],
+    wa: 'Здравствуйте, хочу узнать цену на укорочение рукавов/длины или ушивание пиджака. Пришлю фото.' },
+
+  // ───────── YIRTIK / TEARS ─────────
+  { lang: 'en', trSlug: 'yirtik-sokuk-yanik-delik-tamiri', slug: 'repair-tears-burns-holes-clothes', date: D, image: IMG.tamir, imageAlt: 'Clothing repair in a tailor workshop (sample image)',
+    title: 'Repairing Tears, Open Seams, Burns and Holes in Clothes in Antalya',
+    summary: 'Tears, open seams, burns and holes in coats, jackets, trousers, shirts and skirts: when repair is possible and how the price is set.',
+    intro: 'A burn on a coat, a tear in trousers, an open seam on a shirt… it is often worth showing it to a tailor before throwing the garment away. This guide explains which damage can be repaired and how we quote the price.',
+    sections: [
+      { h: 'Which damage can be repaired?', p: ['Most open seams, tears, burns and small holes can be repaired. The fabric, the lining and the size of the damage decide whether it is possible.'], list: ['Open seam: re-stitched along the seam.', 'Tear: sewn or patched depending on fabric and location.', 'Burn and hole: repair is assessed by size and fabric.'] },
+      { h: 'Price from a photo', p: ['Send a photo of the damage on WhatsApp and we tell you whether it can be repaired and give a first price. Repairing a burn on a coat or jacket starts from ₺400 (≈ €7); for other garments the price is set from the photo.'] },
+      { h: 'Which garments?', p: ['Coats, jackets, suits, trousers, shirts, skirts, dresses and evening dresses can be repaired. We also pick up from and deliver to homes and hotels.'] },
+    ],
+    faq: [
+      { q: 'Can a burned coat be repaired?', a: 'Small burns can often be repaired; a coat burn repair starts from ₺400 (≈ €7). We assess the fabric, lining and size from a photo.' },
+      { q: 'Can torn trousers be sewn?', a: 'Yes. Depending on the location and fabric, the tear is sewn or repaired; the price is set from a photo.' },
+      { q: 'How much does an open seam cost to fix?', a: 'Small open seams are quick and cheap to fix; send a photo on WhatsApp for the price.' },
+      { q: 'Can you repair a torn shirt?', a: 'Yes. Tears and open seams are sewn, and buttons are sewn on too.' },
+    ],
+    links: [{ href: '/en/tailor-services/coat-jacket-alteration', text: 'Coat and jacket alteration' }, { href: '/en/tailor-services/jacket-repair-alteration', text: 'Jacket repair and alteration' }, { href: '/en/tailor-prices-antalya', text: 'Tailor prices in Antalya' }],
+    wa: 'Hello, I would like a price for repairing a tear/burn/hole. I will send a photo.' },
+  { lang: 'de', trSlug: 'yirtik-sokuk-yanik-delik-tamiri', slug: 'risse-braende-loecher-kleidung-reparieren', date: D, image: IMG.tamir, imageAlt: 'Kleidungsreparatur in der Schneiderwerkstatt (Beispielbild)',
+    title: 'Risse, offene Nähte, Brandlöcher und Löcher in Kleidung reparieren lassen – Antalya',
+    summary: 'Risse, offene Nähte, Brandlöcher und Löcher in Mantel, Jacke, Hose, Hemd und Rock: wann eine Reparatur möglich ist und wie der Preis entsteht.',
+    intro: 'Ein Brandloch im Mantel, ein Riss in der Hose, eine offene Naht am Hemd … oft lohnt es sich, das Stück vor dem Wegwerfen einem Schneider zu zeigen. Hier erfahren Sie, welche Schäden repariert werden und wie wir den Preis nennen.',
+    sections: [
+      { h: 'Welche Schäden lassen sich reparieren?', p: ['Die meisten offenen Nähte, Risse, Brandlöcher und kleinen Löcher lassen sich reparieren. Stoff, Futter und Größe des Schadens entscheiden, ob es möglich ist.'], list: ['Offene Naht: wird entlang der Naht neu genäht.', 'Riss: je nach Stoff und Stelle genäht oder gestopft.', 'Brandloch und Loch: Reparatur nach Größe und Stoff beurteilt.'] },
+      { h: 'Preis per Foto', p: ['Senden Sie ein Foto des Schadens per WhatsApp; wir sagen, ob die Reparatur möglich ist, und nennen einen ersten Preis. Ein Brandloch in Mantel oder Jacke zu reparieren kostet ab ₺400 (≈ 7 €); bei anderer Kleidung wird der Preis per Foto festgelegt.'] },
+      { h: 'Welche Kleidung?', p: ['Mäntel, Jacken, Anzüge, Hosen, Hemden, Röcke, Kleider und Abendkleider werden repariert. Abholung und Lieferung zu Hause und im Hotel sind möglich.'] },
+    ],
+    faq: [
+      { q: 'Kann ein Mantel mit Brandloch repariert werden?', a: 'Kleine Brandlöcher lassen sich oft reparieren; ab ₺400 (≈ 7 €). Stoff, Futter und Größe beurteilen wir per Foto.' },
+      { q: 'Kann eine zerrissene Hose genäht werden?', a: 'Ja. Je nach Stelle und Stoff wird der Riss genäht oder repariert; der Preis wird per Foto festgelegt.' },
+      { q: 'Was kostet eine offene Naht?', a: 'Kleine offene Nähte sind schnell und günstig erledigt; Foto per WhatsApp senden, dann nennen wir den Preis.' },
+      { q: 'Reparieren Sie zerrissene Hemden?', a: 'Ja. Risse und offene Nähte werden genäht, Knöpfe werden ebenfalls angenäht.' },
+    ],
+    links: [{ href: '/de/schneider-leistungen/mantel-jacke-aendern', text: 'Mantel und Jacke ändern' }, { href: '/de/schneider-leistungen/jacke-reparieren-aendern', text: 'Jacke reparieren und ändern' }, { href: '/de/schneider-preise-antalya', text: 'Schneiderpreise in Antalya' }],
+    wa: 'Hallo, ich möchte den Preis für die Reparatur eines Risses/Brandlochs erfahren. Foto folgt.' },
+  { lang: 'ru', trSlug: 'yirtik-sokuk-yanik-delik-tamiri', slug: 'remont-razryvov-prozhogov-dyr-odezhdy', date: D, image: IMG.tamir, imageAlt: 'Ремонт одежды в ателье (пример)',
+    title: 'Ремонт разрывов, распоротых швов, прожогов и дыр на одежде в Анталье',
+    summary: 'Разрывы, распоротые швы, прожоги и дыры на пальто, куртках, брюках, рубашках и юбках: когда ремонт возможен и как формируется цена.',
+    intro: 'Прожог на пальто, разрыв на брюках, распоровшийся шов на рубашке… Часто перед тем как выбросить вещь, её стоит показать портному. В статье — какие повреждения чиним и как называем цену.',
+    sections: [
+      { h: 'Какие повреждения можно починить?', p: ['Большинство распоротых швов, разрывов, прожогов и небольших дыр можно починить. Возможность определяют ткань, подкладка и размер повреждения.'], list: ['Распоротый шов: заново прошиваем по шву.', 'Разрыв: зашиваем или ставим заплатку — по ткани и месту.', 'Прожог и дыра: оцениваем по размеру и ткани.'] },
+      { h: 'Цена по фото', p: ['Пришлите фото повреждения в WhatsApp — скажем, возможен ли ремонт, и назовём первую цену. Ремонт прожога на пальто или куртке — от ₺400 (≈ €7); для другой одежды цену называем по фото.'] },
+      { h: 'Какие вещи чиним?', p: ['Пальто, куртки, костюмы, брюки, рубашки, юбки, платья и вечерние платья. Забор и доставка на дом и в отель.'] },
+    ],
+    faq: [
+      { q: 'Можно ли починить прожог на пальто?', a: 'Небольшие прожоги часто можно починить; ремонт прожога на пальто — от ₺400 (≈ €7). Ткань, подкладку и размер оцениваем по фото.' },
+      { q: 'Можно ли зашить порванные брюки?', a: 'Да. По месту и ткани разрыв зашиваем или ремонтируем; цену называем по фото.' },
+      { q: 'Сколько стоит зашить распоротый шов?', a: 'Небольшие распоротые швы зашиваются быстро и недорого; пришлите фото в WhatsApp, назовём цену.' },
+      { q: 'Чините ли вы порванные рубашки?', a: 'Да. Разрывы и распоротые швы зашиваем, пуговицы тоже пришиваем.' },
+    ],
+    links: [{ href: '/ru/uslugi-portnogo/podgonka-kurtki-palto', text: 'Подгонка курток и пальто' }, { href: '/ru/uslugi-portnogo/remont-i-podgonka-kurtki', text: 'Ремонт и подгонка пиджака и куртки' }, { href: '/ru/ceny-portnoy-antalya', text: 'Цены портного в Анталье' }],
+    wa: 'Здравствуйте, хочу узнать цену ремонта разрыва/прожога/дыры. Пришлю фото.' },
+
+  // ───────── GÖMLEK / ETEK ─────────
+  { lang: 'en', trSlug: 'gomlek-etek-kisaltma-daraltma', slug: 'shirt-skirt-shortening-taking-in', date: D, image: IMG.gomlek, imageAlt: 'Shirt taking-in and shortening (sample image)',
+    title: 'Shortening and Taking In Shirts and Skirts in Antalya: What We Do and What It Costs',
+    summary: 'How shirt and skirt shortening and taking-in work: sleeves, hem and side seams, price and timing.',
+    intro: 'A loose shirt or a skirt that is too long can often be worn again after a small alteration. Here is how shirt and skirt shortening and taking-in are done.',
+    sections: [
+      { h: 'Shirt taking-in and shortening', p: ['For shirts we take in the sides and shorten the sleeves and hem. The measurement is marked while you wear the shirt; cuffs and buttons are rearranged to the new length.'] },
+      { h: 'Skirt shortening and taking-in', p: ['Skirt length and waist are adjusted. On lined and pleated skirts the lining and pleats are considered together; denim skirts can be shortened and taken in as well.'] },
+      { h: 'Price', p: ['Shirt shortening and taking-in start from ₺200 (≈ €4); skirt shortening and taking-in start from ₺200 (≈ €4). These are starting prices; the final price depends on the fabric and the work and is confirmed from a photo. We pick up from and deliver to homes and hotels.'] },
+    ],
+    faq: [
+      { q: 'How much does shirt taking-in cost?', a: 'Shirt shortening and taking-in start from ₺200 (≈ €4). The final price is confirmed from a photo on WhatsApp.' },
+      { q: 'How much does skirt shortening cost?', a: 'Skirt shortening and taking-in start from ₺200 (≈ €4).' },
+      { q: 'Can you shorten shirt sleeves?', a: 'Yes. The length is marked while you wear the shirt; cuffs and buttons are adjusted to the new length.' },
+      { q: 'Can a pleated skirt be shortened?', a: 'Yes, keeping the pleats in order; we confirm after seeing the skirt.' },
+    ],
+    links: [{ href: '/en/tailor-services/shirt-alteration', text: 'Shirt alteration' }, { href: '/en/tailor-services/skirt-hemming-alteration', text: 'Skirt hemming and alteration' }, { href: '/en/tailor-prices-antalya', text: 'Tailor prices in Antalya' }],
+    wa: 'Hello, I would like a price for shortening or taking in a shirt or skirt.' },
+  { lang: 'de', trSlug: 'gomlek-etek-kisaltma-daraltma', slug: 'hemd-rock-kuerzen-enger-machen', date: D, image: IMG.gomlek, imageAlt: 'Hemd enger machen und kürzen (Beispielbild)',
+    title: 'Hemd und Rock in Antalya kürzen und enger machen: Leistungen und Preis',
+    summary: 'So funktionieren Hemd und Rock kürzen und enger machen: Ärmel, Saum und Seitennähte, Preis und Dauer.',
+    intro: 'Ein zu weites Hemd oder ein zu langer Rock ist nach einer kleinen Änderung oft wieder tragbar. Hier steht, wie Hemd und Rock gekürzt und enger gemacht werden.',
+    sections: [
+      { h: 'Hemd enger machen und kürzen', p: ['Beim Hemd machen wir die Seiten enger und kürzen Ärmel und Saum. Das Maß wird am getragenen Hemd abgesteckt; Manschetten und Knöpfe werden auf die neue Länge angepasst.'] },
+      { h: 'Rock kürzen und enger machen', p: ['Rocklänge und Taille werden angepasst. Bei gefütterten und plissierten Röcken werden Futter und Falten mitbedacht; auch Jeansröcke lassen sich kürzen und enger machen.'] },
+      { h: 'Preis', p: ['Hemd kürzen und enger machen ab ₺200 (≈ 4 €); Rock kürzen und enger machen ab ₺200 (≈ 4 €). Das sind Startpreise; der endgültige Preis hängt von Stoff und Aufwand ab und wird per Foto bestätigt. Abholung und Lieferung zu Hause und im Hotel.'] },
+    ],
+    faq: [
+      { q: 'Was kostet Hemd enger machen?', a: 'Hemd kürzen und enger machen ab ₺200 (≈ 4 €). Den endgültigen Preis bestätigen wir per Foto auf WhatsApp.' },
+      { q: 'Was kostet Rock kürzen?', a: 'Rock kürzen und enger machen ab ₺200 (≈ 4 €).' },
+      { q: 'Können Sie Hemdärmel kürzen?', a: 'Ja. Die Länge wird am getragenen Hemd abgesteckt; Manschetten und Knöpfe werden angepasst.' },
+      { q: 'Kann ein Plisseerock gekürzt werden?', a: 'Ja, unter Erhalt der Falten; wir bestätigen es, sobald wir den Rock sehen.' },
+    ],
+    links: [{ href: '/de/schneider-leistungen/hemd-aendern', text: 'Hemd ändern' }, { href: '/de/schneider-leistungen/rock-kuerzen-aendern', text: 'Rock kürzen und ändern' }, { href: '/de/schneider-preise-antalya', text: 'Schneiderpreise in Antalya' }],
+    wa: 'Hallo, ich möchte den Preis für Hemd/Rock kürzen oder enger machen erfahren.' },
+  { lang: 'ru', trSlug: 'gomlek-etek-kisaltma-daraltma', slug: 'ukorochenie-ushivanie-rubashki-yubki', date: D, image: IMG.gomlek, imageAlt: 'Ушивание и укорочение рубашки (пример)',
+    title: 'Укорочение и ушивание рубашек и юбок в Анталье: что делаем и сколько стоит',
+    summary: 'Как делается укорочение и ушивание рубашек и юбок: рукава, низ и боковые швы, цена и сроки.',
+    intro: 'Свободная рубашка или длинная юбка после небольшой подгонки часто снова становятся носибельными. Рассказываем, как делается укорочение и ушивание рубашек и юбок.',
+    sections: [
+      { h: 'Ушивание и укорочение рубашки', p: ['В рубашке ушиваем бока, укорачиваем рукава и низ. Мерки снимаем, пока рубашка на вас; манжеты и пуговицы переносим под новую длину.'] },
+      { h: 'Укорочение и ушивание юбки', p: ['Подгоняем длину юбки и талию. В юбках на подкладке и плиссированных учитываем подкладку и складки; джинсовые юбки тоже укорачиваем и ушиваем.'] },
+      { h: 'Цена', p: ['Укорочение и ушивание рубашки — от ₺200 (≈ €4); укорочение и ушивание юбки — от ₺200 (≈ €4). Это начальные цены; окончательная зависит от ткани и работы и подтверждается по фото. Забор и доставка на дом и в отель.'] },
+    ],
+    faq: [
+      { q: 'Сколько стоит ушить рубашку?', a: 'Укорочение и ушивание рубашки — от ₺200 (≈ €4). Окончательную цену подтверждаем по фото в WhatsApp.' },
+      { q: 'Сколько стоит укоротить юбку?', a: 'Укорочение и ушивание юбки — от ₺200 (≈ €4).' },
+      { q: 'Можно ли укоротить рукава рубашки?', a: 'Да. Длину отмечаем, пока рубашка на вас; манжеты и пуговицы подгоняем под новую длину.' },
+      { q: 'Можно ли укоротить плиссированную юбку?', a: 'Да, с сохранением складок; подтверждаем, когда увидим юбку.' },
+    ],
+    links: [{ href: '/ru/uslugi-portnogo/podgonka-rubashki', text: 'Подгонка рубашек' }, { href: '/ru/uslugi-portnogo/podgonka-yubki', text: 'Подгонка юбок' }, { href: '/ru/ceny-portnoy-antalya', text: 'Цены портного в Анталье' }],
+    wa: 'Здравствуйте, хочу узнать цену укорочения или ушивания рубашки/юбки.' },
+
+  // ───────── ABİYE / EVENING DRESS ─────────
+  { lang: 'en', trSlug: 'abiye-daraltma-kisaltma-aski-ayari', slug: 'evening-dress-taking-in-shortening-straps', date: D, image: IMG.abiye, imageAlt: 'Evening dress on a hanger before alteration (sample image)',
+    title: 'Evening Dress Taking-In, Shortening and Strap Adjustment in Antalya: Process and Price (2026)',
+    summary: 'Evening dress taking-in, hem shortening, strap adjustment, zipper replacement and repair: what is done, price and timing.',
+    intro: 'If your evening dress is loose, too long or the straps do not fit, an alteration usually solves it. This guide explains how taking-in, shortening, strap adjustment and zipper work are done and how the price is set.',
+    sections: [
+      { h: 'Taking in an evening dress', p: ['The dress is taken in at the waist, bust, hips and side seams to your measurements. How much is possible depends on the seam allowance, the fabric and the lining. If there is spare allowance, a dress can also be let out by a size.'] },
+      { h: 'Shortening the hem', p: ['The hem is shortened with a technique suited to the fabric. Chiffon, satin, tulle and sequins are each handled differently; we confirm after seeing the dress.'] },
+      { h: 'Straps and zipper', p: ['On dresses with straps, the strap length is adjusted, straps are renewed, or added or removed depending on the dress. A broken or stuck zipper is replaced; hidden zippers can be replaced too.'] },
+      { h: 'Tears, burns and holes', p: ['Tears, open seams, burns and holes in evening dresses can often be repaired; we assess it from a photo according to the fabric, lining and size of the damage.'] },
+      { h: 'Price and timing', p: ['Evening dress repair and alteration (taking-in, shortening, strap adjustment) starts from ₺600 (≈ €11); zipper replacement starts from ₺300 (≈ €5). The final price depends on the fabric and the work and is confirmed from a photo. If your event date is near, tell us the date and we plan around it. Pick-up and delivery to homes and hotels.'] },
+    ],
+    faq: [
+      { q: 'How much does evening dress alteration cost?', a: 'Repair and alteration (taking-in, shortening, strap adjustment) starts from ₺600 (≈ €11); zipper replacement from ₺300 (≈ €5).' },
+      { q: 'Can you take in an evening dress?', a: 'Yes. Taking-in starts from ₺600 (≈ €11); the final price is confirmed from a photo.' },
+      { q: 'Can you shorten an evening dress?', a: 'Yes. Shortening starts from ₺600 (≈ €11); chiffon, satin, tulle and sequins are handled with suitable techniques.' },
+      { q: 'Can you adjust the straps?', a: 'Yes. Strap adjustment starts from ₺600 (≈ €11).' },
+      { q: 'Can the zipper be replaced?', a: 'Yes. Evening dress zipper replacement starts from ₺300 (≈ €5).' },
+    ],
+    links: [{ href: '/en/tailor-services/evening-dress-alteration-formal-wear', text: 'Evening dress alteration' }, { href: '/en/tailor-prices-antalya', text: 'Tailor prices in Antalya' }],
+    wa: 'Hello, I would like a price for evening dress taking-in/shortening/strap adjustment. I will send a photo.' },
+  { lang: 'de', trSlug: 'abiye-daraltma-kisaltma-aski-ayari', slug: 'abendkleid-enger-kuerzen-traeger', date: D, image: IMG.abiye, imageAlt: 'Abendkleid auf dem Bügel vor der Änderung (Beispielbild)',
+    title: 'Abendkleid enger machen, kürzen und Träger anpassen in Antalya: Ablauf und Preis (2026)',
+    summary: 'Abendkleid enger machen, Saum kürzen, Träger anpassen, Reißverschluss wechseln und reparieren: Leistungen, Preis und Dauer.',
+    intro: 'Ist Ihr Abendkleid zu weit, zu lang oder passen die Träger nicht, löst eine Änderung das meist. Hier erfahren Sie, wie Enger machen, Kürzen, Träger anpassen und Reißverschluss-Arbeiten ablaufen und wie der Preis entsteht.',
+    sections: [
+      { h: 'Abendkleid enger machen', p: ['Das Kleid wird an Taille, Brust, Hüfte und Seitennähten nach Ihren Maßen enger gemacht. Wie viel möglich ist, hängt von Nahtzugabe, Stoff und Futter ab. Bei genug Zugabe kann ein Kleid auch eine Größe weiter gemacht werden.'] },
+      { h: 'Saum kürzen', p: ['Der Saum wird mit einer zum Stoff passenden Technik gekürzt. Chiffon, Satin, Tüll und Pailletten werden jeweils anders behandelt; wir bestätigen es, sobald wir das Kleid sehen.'] },
+      { h: 'Träger und Reißverschluss', p: ['Bei Kleidern mit Trägern wird die Trägerlänge angepasst, Träger werden erneuert oder je nach Kleid ergänzt oder entfernt. Ein defekter oder klemmender Reißverschluss wird ersetzt; auch verdeckte Reißverschlüsse lassen sich wechseln.'] },
+      { h: 'Risse, Brandlöcher und Löcher', p: ['Risse, offene Nähte, Brandlöcher und Löcher in Abendkleidern lassen sich oft reparieren; wir beurteilen es per Foto nach Stoff, Futter und Größe des Schadens.'] },
+      { h: 'Preis und Dauer', p: ['Abendkleid reparieren und ändern (enger machen, kürzen, Träger anpassen) ab ₺600 (≈ 11 €); Reißverschluss wechseln ab ₺300 (≈ 5 €). Der endgültige Preis hängt von Stoff und Aufwand ab und wird per Foto bestätigt. Ist der Termin nah, nennen Sie uns das Datum, wir planen danach. Abholung und Lieferung zu Hause und im Hotel.'] },
+    ],
+    faq: [
+      { q: 'Was kostet eine Abendkleid-Änderung?', a: 'Reparieren und ändern (enger machen, kürzen, Träger anpassen) ab ₺600 (≈ 11 €); Reißverschluss wechseln ab ₺300 (≈ 5 €).' },
+      { q: 'Können Sie ein Abendkleid enger machen?', a: 'Ja. Enger machen ab ₺600 (≈ 11 €); den endgültigen Preis bestätigen wir per Foto.' },
+      { q: 'Können Sie ein Abendkleid kürzen?', a: 'Ja. Kürzen ab ₺600 (≈ 11 €); Chiffon, Satin, Tüll und Pailletten werden mit passenden Techniken bearbeitet.' },
+      { q: 'Können Sie die Träger anpassen?', a: 'Ja. Träger anpassen ab ₺600 (≈ 11 €).' },
+      { q: 'Kann der Reißverschluss gewechselt werden?', a: 'Ja. Reißverschluss am Abendkleid wechseln ab ₺300 (≈ 5 €).' },
+    ],
+    links: [{ href: '/de/schneider-leistungen/abendkleid-festmode-aendern', text: 'Abendkleid ändern' }, { href: '/de/schneider-preise-antalya', text: 'Schneiderpreise in Antalya' }],
+    wa: 'Hallo, ich möchte den Preis für Abendkleid enger machen/kürzen/Träger anpassen erfahren. Foto folgt.' },
+  { lang: 'ru', trSlug: 'abiye-daraltma-kisaltma-aski-ayari', slug: 'vechernee-plate-ushivanie-ukorochenie-bretelei', date: D, image: IMG.abiye, imageAlt: 'Вечернее платье на вешалке до подгонки (пример)',
+    title: 'Вечернее платье в Анталье: ушивание, укорочение и регулировка бретелей — процесс и цена (2026)',
+    summary: 'Ушивание вечернего платья, укорочение, регулировка бретелей, замена молнии и ремонт: что делаем, цена и сроки.',
+    intro: 'Если вечернее платье велико, длинновато или бретели не подходят, подгонка обычно решает вопрос. В статье — как делаются ушивание, укорочение, регулировка бретелей и работы с молнией и как формируется цена.',
+    sections: [
+      { h: 'Ушивание вечернего платья', p: ['Платье ушивают по талии, груди, бёдрам и боковым швам по вашим меркам. Сколько можно убрать — зависит от припуска шва, ткани и подкладки. При запасе припуска платье можно и увеличить на размер.'] },
+      { h: 'Укорочение подола', p: ['Подол укорачивают методом, подходящим для ткани. Шифон, атлас, тюль и пайетки обрабатываются по-разному; подтверждаем, когда увидим платье.'] },
+      { h: 'Бретели и молния', p: ['В платьях с бретелями регулируем длину бретелей, обновляем их, добавляем или убираем — в зависимости от платья. Сломанную или заедающую молнию заменяем; скрытую молнию тоже можно заменить.'] },
+      { h: 'Разрывы, прожоги и дыры', p: ['Разрывы, распоротые швы, прожоги и дыры на вечерних платьях часто можно починить; оцениваем по фото в зависимости от ткани, подкладки и размера повреждения.'] },
+      { h: 'Цена и сроки', p: ['Ремонт и подгонка вечернего платья (ушивание, укорочение, регулировка бретелей) — от ₺600 (≈ €11); замена молнии — от ₺300 (≈ €5). Окончательная цена зависит от ткани и работы и подтверждается по фото. Если событие скоро, напишите дату — спланируем. Забор и доставка на дом и в отель.'] },
+    ],
+    faq: [
+      { q: 'Сколько стоит подгонка вечернего платья?', a: 'Ремонт и подгонка (ушивание, укорочение, регулировка бретелей) — от ₺600 (≈ €11); замена молнии — от ₺300 (≈ €5).' },
+      { q: 'Можно ли ушить вечернее платье?', a: 'Да. Ушивание — от ₺600 (≈ €11); окончательную цену подтверждаем по фото.' },
+      { q: 'Можно ли укоротить вечернее платье?', a: 'Да. Укорочение — от ₺600 (≈ €11); шифон, атлас, тюль и пайетки обрабатываем подходящими методами.' },
+      { q: 'Можно ли отрегулировать бретели?', a: 'Да. Регулировка бретелей — от ₺600 (≈ €11).' },
+      { q: 'Можно ли заменить молнию?', a: 'Да. Замена молнии на вечернем платье — от ₺300 (≈ €5).' },
+    ],
+    links: [{ href: '/ru/uslugi-portnogo/podgonka-vechernih-platev-narjadov', text: 'Подгонка вечерних платьев' }, { href: '/ru/ceny-portnoy-antalya', text: 'Цены портного в Анталье' }],
+    wa: 'Здравствуйте, хочу узнать цену ушивания/укорочения вечернего платья или регулировки бретелей. Пришлю фото.' },
+];
+
+export const blogIntl = (lang: BLang, slug: string) => BLOG_INTL.find((b) => b.lang === lang && b.slug === slug);
+export const blogIntlFor = (lang: BLang) => BLOG_INTL.filter((b) => b.lang === lang);

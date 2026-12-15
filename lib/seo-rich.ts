@@ -14,7 +14,7 @@ const HOME: [string, string] = ['Eve veya otele gelip alıyor musunuz?', 'Evet. 
 
 export const RICH: Record<string, Rich> = {
   paca: {
-    short: "Pantolon ve kot paça kısaltma ₺200'den, pantolon daraltma ₺200'den, fermuar değişimi ₺300'den başlar; normal işler aynı gün, acil işler 1–2 saatte teslim edilir.",
+    short: "Pantolon ve kot paça kısaltma ₺200'den, pantolon daraltma ₺200'den, fermuar değişimi ₺300'den başlar; normal işler aynı gün, acil işler 1–2 saatte teslim edilir. Fotoğrafını WhatsApp'tan gönderin, fiyatı hemen alın.",
     offers: [['Pantolon Paça Kısaltma', 200], ['Kot Paça Kısaltma', 200], ['Pantolon Daraltma', 200], ['Pantolon Fermuarı Değişimi', 300]],
     steps: [STEP_PHOTO, STEP_BRING, ['Boy İşaretlenir ve Dikilir', 'Boy, giyeceğiniz ayakkabıyla ve ayakta işaretlenir; paça kısaltılır. Normal işte aynı gün, acilde 1–2 saat.'], STEP_DONE],
     faq: [
@@ -27,7 +27,7 @@ export const RICH: Record<string, Rich> = {
     ],
   },
   ceket: {
-    short: "Ceket kol kısaltma ₺400'den, boy kısaltma ₺400'den, daraltma ₺400'den; fermuar değişimi ₺300'den başlar. Net fiyat fotoğrafa göre söylenir.",
+    short: "Ceket kol kısaltma ₺400'den, boy kısaltma ₺400'den, daraltma ₺400'den; fermuar değişimi ₺300'den başlar. Net fiyat fotoğrafa göre söylenir. Fotoğrafını WhatsApp'tan gönderin, fiyatı hemen alın.",
     offers: [['Ceket Kol Kısaltma', 400], ['Ceket Boy Kısaltma', 400], ['Ceket Daraltma', 400], ['Ceket Fermuarı Değişimi', 300]],
     steps: [STEP_PHOTO, STEP_BRING, ['Ölçü ve Dikiş', 'Ölçü ceket üzerinizdeyken işaretlenir; işlem yapılır. Teslim süresini fotoğrafı görünce söyleriz.'], STEP_DONE],
     faq: [
@@ -39,7 +39,7 @@ export const RICH: Record<string, Rich> = {
     ],
   },
   pantolon: {
-    short: "Pantolon paça kısaltma ₺200'den, pantolon daraltma ve bel daraltma ₺200'den, fermuar değişimi ₺300'den başlar; normal işler aynı gün, acil işler 1–2 saatte teslim edilir.",
+    short: "Pantolon paça kısaltma ₺200'den, pantolon daraltma ve bel daraltma ₺200'den, fermuar değişimi ₺300'den başlar; normal işler aynı gün, acil işler 1–2 saatte teslim edilir. Fotoğrafını WhatsApp'tan gönderin, fiyatı hemen alın.",
     offers: [['Pantolon Paça Kısaltma', 200], ['Pantolon Daraltma', 200], ['Pantolon Bel Daraltma', 200], ['Pantolon Fermuarı Değişimi', 300]],
     steps: [STEP_PHOTO, STEP_BRING, ['Ölçü ve Dikiş', 'Pantolon ayakta, giyeceğiniz ayakkabıyla denenir ve işaretlenir. Normal işte aynı gün, acilde 1–2 saat.'], STEP_DONE],
     faq: [

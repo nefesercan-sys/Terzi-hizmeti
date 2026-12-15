@@ -91,6 +91,12 @@ export default async function BlogYazisiSayfasi({ params }: { params: Promise<{ 
 
         <p>{y.giris}</p>
 
+        <div style={{ background: '#f6f4ee', borderRadius: 12, padding: '1rem 1.2rem', margin: '1.2rem 0' }}>
+          <strong style={{ color: '#2C4A3E' }}>Fotoğraf gönderin, fiyat alın.</strong>{' '}
+          <a href={wa} style={{ color: '#2C4A3E', fontWeight: 700 }}>WhatsApp&apos;tan fotoğrafı yollayın →</a>
+          <span style={{ marginLeft: 8, fontSize: '.9rem', color: '#555' }}>☎ {PHONE}</span>
+        </div>
+
         {y.bolumler.map((b) => (
           <section key={b.h}>
             <h2 style={h2}>{b.h}</h2>

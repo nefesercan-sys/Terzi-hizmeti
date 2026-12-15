@@ -5,6 +5,12 @@
 // Veri: lib/seo-data.ts. Sadece doğrulanmış bilgi kullanılır (bkz. dosya başlığı).
 // ============================================================
 import { RICH } from '@/lib/seo-rich';
+import { RICH_I18N, RICH_TR_ABIYE, type RichL } from '@/lib/seo-rich-i18n';
+
+const richFor = (lang: Lang, id: string): RichL | undefined => {
+  if (lang === 'tr') { const r = RICH[id] ?? (id === 'abiye' ? RICH_TR_ABIYE : undefined); return r && { ...r, label: 'Kısa cevap:', eyebrow: 'Süreç', stepsH: `${'{NAME}'} Nasıl İlerler?`, cur: 'TRY' }; }
+  return RICH_I18N[lang as 'en' | 'ru' | 'de']?.[id];
+};
 import { sixForService } from '@/lib/intl-hizmet';
 import { lastMod } from '@/lib/lastmod';
 import { withTwin } from '@/lib/twin';
@@ -274,7 +280,7 @@ function serviceCopy(lang: Lang, s: Service) {
 }
 
 function serviceFaq(lang: Lang, s: Service): [string, string][] {
-  const rich = lang === 'tr' ? RICH[s.id] : undefined;
+  const rich = richFor(lang, s.id);
   const base = rich ? [...serviceFaqBase(lang, s), ...rich.faq] : serviceFaqBase(lang, s);
   if (!s.damage) return base;
   const nm0 = s.name[lang];
@@ -762,7 +768,8 @@ export function ServicePage({ lang, s }: { lang: Lang; s: Service }) {
     de: `Hallo, ich möchte Preis und Dauer erfahren: ${s.name.de}.`,
   }[lang];
   const related = SERVICES.filter((x) => x.id !== s.id).slice(0, 6);
-  const rich = lang === 'tr' ? RICH[s.id] : undefined;
+  const rich = richFor(lang, s.id);
+  const stepsHead = rich ? rich.stepsH.replace('{NAME}', s.name[lang]) : '';
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -789,7 +796,7 @@ export function ServicePage({ lang, s }: { lang: Lang; s: Service }) {
         ...(lang === 'tr' ? (s.priceFrom ? { offers: { '@type': 'Offer', priceCurrency: 'TRY', price: String(s.priceFrom), priceSpecification: { '@type': 'PriceSpecification', priceCurrency: 'TRY', minPrice: String(s.priceFrom) } } } : {}) : (EUR_FROM[s.id] ? { offers: { '@type': 'Offer', priceCurrency: 'EUR', price: String(EUR_FROM[s.id]), priceSpecification: { '@type': 'PriceSpecification', priceCurrency: 'EUR', minPrice: String(EUR_FROM[s.id]) } } } : {})),
       },
       ...(rich ? [{
-        '@type': 'HowTo', '@id': `${url}#howto`, name: `${s.name.tr} Nasıl İlerler?`,
+        '@type': 'HowTo', '@id': `${url}#howto`, name: stepsHead,
         step: rich.steps.map(([n, t]) => ({ '@type': 'HowToStep', name: n, text: t })),
       }] : []),
       {
@@ -801,8 +808,8 @@ export function ServicePage({ lang, s }: { lang: Lang; s: Service }) {
   if (rich) {
     const svc = (jsonLd['@graph'] as Record<string, unknown>[]).find((n) => n['@type'] === 'Service');
     if (svc) svc.offers = {
-      '@type': 'AggregateOffer', priceCurrency: 'TRY', lowPrice: String(Math.min(...rich.offers.map((o) => o[1]))), offerCount: rich.offers.length,
-      offers: rich.offers.map(([n, p]) => ({ '@type': 'Offer', name: n, price: String(p), priceCurrency: 'TRY', priceValidUntil: '2027-12-31' })),
+      '@type': 'AggregateOffer', priceCurrency: rich.cur, lowPrice: String(Math.min(...rich.offers.map((o) => o[1]))), offerCount: rich.offers.length,
+      offers: rich.offers.map(([n, p]) => ({ '@type': 'Offer', name: n, price: String(p), priceCurrency: rich.cur, priceValidUntil: '2027-12-31' })),
     };
   }
 
@@ -820,7 +827,7 @@ export function ServicePage({ lang, s }: { lang: Lang; s: Service }) {
         <section className="sec" aria-labelledby="det-h">
           <div className="ctr" style={{ maxWidth: 720 }}>
             <div className="sec-head"><span className="eyebrow">{u.since}</span><h2 className="sec-h ff" id="det-h">{s.name[lang]}</h2></div>
-            {rich && (<p className="hero-desc kisa-cevap" style={{ marginBottom: '1.2rem' }}><strong>Kısa cevap:</strong> {rich.short}</p>)}
+            {rich && (<p className="hero-desc kisa-cevap" style={{ marginBottom: '1.2rem' }}><strong>{rich.label}</strong> {rich.short}</p>)}
             <div className="howto-list">
               <div className="howto-item"><div className="howto-t">{u.time}</div><div className="howto-d">{timeOf(lang, s)}</div></div>
               {price && (<div className="howto-item"><div className="howto-t">{u.price}</div><div className="howto-d">{price}</div></div>)}
@@ -834,7 +841,7 @@ export function ServicePage({ lang, s }: { lang: Lang; s: Service }) {
         {rich && (
           <section className="sec" aria-labelledby="steps-h">
             <div className="ctr" style={{ maxWidth: 680 }}>
-              <div className="sec-head"><span className="eyebrow">Süreç</span><h2 className="sec-h ff" id="steps-h">{s.name.tr} Nasıl İlerler?</h2></div>
+              <div className="sec-head"><span className="eyebrow">{rich.eyebrow}</span><h2 className="sec-h ff" id="steps-h">{stepsHead}</h2></div>
               <div className="howto-list">
                 {rich.steps.map(([k, v]) => (<div className="howto-item" key={k}><div className="howto-t">{k}</div><div className="howto-d">{v}</div></div>))}
               </div>

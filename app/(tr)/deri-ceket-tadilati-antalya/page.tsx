@@ -96,6 +96,8 @@ const jsonLd = {
       mainEntity: [
         { '@type': 'Question', name: 'Deri ceket tadilatı fiyatı ne kadar?', acceptedAnswer: { '@type': 'Answer', text: 'Deri ceket, deri pantolon ve deri yelek tamir ve tadilatı ₺400\'den başlar. Net fiyat işin kapsamına ve deri cinsine göre, fotoğrafla WhatsApp\'tan söylenir.' } },
         { '@type': 'Question', name: 'Deri yelek ve deri pantolon tamiri yapıyor musunuz?', acceptedAnswer: { '@type': 'Answer', text: 'Evet. Deri ceket, deri pantolon ve deri yelekte tamir ve tadilat yapıyoruz; fiyatlar ₺400\'den başlar.' } },
+        { '@type': 'Question', name: 'Deri etek tamiri ve tadilatı yapılıyor mu?', acceptedAnswer: { '@type': 'Answer', text: "Evet. Deri etekte kısaltma, daraltma ve onarım yapılır; tamir ve tadilat ₺400'den başlar. Yapılabilecek işlem derinin cinsine göre fotoğraftan değerlendirilir." } },
+        { '@type': 'Question', name: 'Yırtık, delik veya yanık deri ceket ve pantolon tamir edilir mi?', acceptedAnswer: { '@type': 'Answer', text: "Çoğu zaman onarım mümkündür; yapılıp yapılamayacağı derinin cinsine ve hasarın boyutuna göre fotoğraftan değerlendirilir. Deri tamir ve tadilatı ₺400'den başlar; fotoğrafı WhatsApp'tan gönderin, net fiyatı söyleyelim." } },
         { '@type': 'Question', name: 'Deri ceket daraltılabilir mi?', acceptedAnswer: { '@type': 'Answer', text: 'Yapılabilirlik derinin cinsine ve dikiş yapısına bağlıdır. Fotoğraf gönderirseniz değerlendirip bilgi veririz.' } },
         { '@type': 'Question', name: 'Deri ceketin kolu kısaltılır mı?', acceptedAnswer: { '@type': 'Answer', text: 'Kol boyu ceket üzerinizdeyken işaretlenir. Yapılabilecek işlem fotoğraftan değerlendirilir.' } },
         { '@type': 'Question', name: 'Deri ceket tadilatı ne kadar sürer?', acceptedAnswer: { '@type': 'Answer', text: 'Süre işin kapsamına göre değişir; fotoğrafı gönderince net süreyi WhatsApp\'tan söyleriz.' } },
@@ -160,6 +162,8 @@ export default function Page() {
                   <tr><td>Deri Ceket</td><td>₺400+</td></tr>
                   <tr><td>Deri Pantolon</td><td>₺400+</td></tr>
                   <tr><td>Deri Yelek</td><td>₺400+</td></tr>
+                  <tr><td>Deri Etek</td><td>₺400+</td></tr>
+                  <tr><td>Yırtık / Delik / Yanık Onarımı</td><td>Fotoğrafa göre</td></tr>
                 </tbody></table>
               </div>
             </div>
@@ -195,6 +199,8 @@ export default function Page() {
             {[
               ['Deri ceket tadilatı fiyatı ne kadar?', 'Deri ceket, deri pantolon ve deri yelek tamir ve tadilatı ₺400\'den başlar. Net fiyat işin kapsamına ve deri cinsine göre, fotoğrafla WhatsApp\'tan söylenir.'],
               ['Deri yelek ve deri pantolon tamiri yapıyor musunuz?', 'Evet. Deri ceket, deri pantolon ve deri yelekte tamir ve tadilat yapıyoruz; fiyatlar ₺400\'den başlar.'],
+              ['Deri etek tamiri ve tadilatı yapılıyor mu?', "Evet. Deri etekte kısaltma, daraltma ve onarım yapılır; tamir ve tadilat ₺400'den başlar. Yapılabilecek işlem derinin cinsine göre fotoğraftan değerlendirilir."],
+              ['Yırtık, delik veya yanık deri ceket ve pantolon tamir edilir mi?', "Çoğu zaman onarım mümkündür; yapılıp yapılamayacağı derinin cinsine ve hasarın boyutuna göre fotoğraftan değerlendirilir. Deri tamir ve tadilatı ₺400'den başlar; fotoğrafı WhatsApp'tan gönderin, net fiyatı söyleyelim."],
               ['Deri ceket daraltılabilir mi?', 'Yapılabilirlik derinin cinsine ve dikiş yapısına bağlıdır. Fotoğraf gönderirseniz değerlendirip bilgi veririz.'],
               ['Deri ceketin kolu kısaltılır mı?', 'Kol boyu ceket üzerinizdeyken işaretlenir. Yapılabilecek işlem fotoğraftan değerlendirilir.'],
               ['Deri ceket tadilatı ne kadar sürer?', 'Süre işin kapsamına göre değişir; fotoğrafı gönderince net süreyi WhatsApp\'tan söyleriz.'],

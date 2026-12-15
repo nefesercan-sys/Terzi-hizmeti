@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import FiyatNotu from '@/components/FiyatNotu';
 import FotoCagri from '@/components/FotoCagri';
+import IlgiliYazilar from '@/components/IlgiliYazilar';
 import SonGuncelleme from '@/components/SonGuncelleme';
 import type { ReactNode } from 'react';
 import { Analytics } from '@vercel/analytics/next';
@@ -64,6 +65,7 @@ export default function RootShell({ lang, dir = 'ltr', children }: { lang: strin
       <body>
         <HizliEylemBandi />
         {children}
+        <IlgiliYazilar />
         <FotoCagri />
         <FiyatNotu />
         <SonGuncelleme />

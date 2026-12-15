@@ -198,7 +198,7 @@ const REPAIR_CATEGORIES: Record<Lang, RepairCategory[]> = {
       rows: [['Zipper Replacement (Trousers/Jeans)', '₺300+ (≈€5)'], ['Zipper Replacement (Coat/Jacket)', '₺300+ (≈€5)']] },
     { icon: '📏', title: 'Alterations', keyword: 'hemming Antalya · waist taking in Konyaaltı',
       desc: 'Precise fit adjustments so your clothing sits exactly right on your body.',
-      rows: [['Hemming (Trousers/Jeans/Skirt)', 'from ₺200 (≈€4)'], ['Waist Taking In', 'from ₺200 (≈€4)'], ['Sleeve Shortening', 'from ₺200 (≈€4)'], ['Dress / Jacket Taking In', 'from ₺200 (≈€4)'], ['Wedding & Evening Dress Alterations', 'By photo']] },
+      rows: [['Hemming (Trousers/Jeans/Skirt)', 'from ₺200 (≈€4)'], ['Waist Taking In', 'from ₺200 (≈€4)'], ['Sleeve Shortening (shirt/dress)', 'from ₺200 (≈€4)'], ['Dress Taking In', 'from ₺200 (≈€4)'], ['Jacket / Coat Sleeve, Hem, Taking In', 'from ₺400 (≈€7)'], ['Wedding & Evening Dress Alterations', 'By photo']] },
   ],
   ru: [
     { icon: '✂️', title: 'Пошив одежды', keyword: 'портной Анталья · пошив по меркам Коньяалты',
@@ -220,7 +220,7 @@ const REPAIR_CATEGORIES: Record<Lang, RepairCategory[]> = {
       rows: [['Reißverschluss (Hose/Jeans)', '₺300+ (≈€5)'], ['Reißverschluss (Jacke/Mantel)', '₺300+ (≈€5)']] },
     { icon: '📏', title: 'Änderungsschneiderei', keyword: 'Hosen kürzen Antalya · Taille Konyaaltı',
       desc: 'Präzise Passformanpassungen, damit Ihre Kleidung genau richtig an Ihrem Körper sitzt.',
-      rows: [['Kürzen (Hose/Jeans/Rock)', 'ab ₺200 (≈€4)'], ['Taille enger machen', 'ab ₺200 (≈€4)'], ['Ärmel kürzen', 'ab ₺200 (≈€4)'], ['Kleid / Jacke enger machen', 'ab ₺200 (≈€4)'], ['Braut- & Abendkleid ändern', 'Per Foto']] },
+      rows: [['Kürzen (Hose/Jeans/Rock)', 'ab ₺200 (≈€4)'], ['Taille enger machen', 'ab ₺200 (≈€4)'], ['Ärmel kürzen (Hemd/Kleid)', 'ab ₺200 (≈€4)'], ['Kleid enger machen', 'ab ₺200 (≈€4)'], ['Jacke / Mantel: Ärmel, Saum, enger machen', 'ab ₺400 (≈7 €)'], ['Braut- & Abendkleid ändern', 'Per Foto']] },
   ],
 };
 

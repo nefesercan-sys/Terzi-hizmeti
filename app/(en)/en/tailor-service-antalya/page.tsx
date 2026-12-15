@@ -122,7 +122,7 @@ const REPAIR_CATEGORIES = [
   { icon: '🔧', title: 'Repair', keyword: 'clothing repair Antalya', desc: 'Zippers and tears — everyday fixes.',
     rows: [['Zipper Replacement (Trousers)', 'from ₺300 (~€5)'], ['Zipper Replacement (Coat, Jacket, Leather)', 'from ₺300 (~€5)']] as [string, string][] },
   { icon: '📏', title: 'Alterations', keyword: 'hemming Antalya', desc: 'Precise fit adjustments to your body.',
-    rows: [['Hemming', 'from ₺200 (~€4)'], ['Waist Taking In', 'from ₺200 (~€4)'], ['Sleeve Shortening', 'from ₺200 (~€4)'], ['Dress / Jacket Resizing', 'by photo'], ['Wedding & Evening Dress (alterations only)', 'by photo']] as [string, string][] },
+    rows: [['Hemming', 'from ₺200 (~€4)'], ['Waist Taking In', 'from ₺200 (~€4)'], ['Sleeve Shortening', 'from ₺200 (~€4)'], ['Dress Resizing', 'by photo'], ['Jacket / Coat Sleeve, Hem, Taking In', 'from ₺400 (~€7)'], ['Wedding & Evening Dress (alterations only)', 'by photo']] as [string, string][] },
 ];
 
 const FAQS: [string, string][] = [

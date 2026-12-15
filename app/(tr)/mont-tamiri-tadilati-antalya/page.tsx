@@ -164,7 +164,8 @@ export default function Page() {
                   <tr><td>Mont Daraltma</td><td>₺200+</td></tr>
                   <tr><td>Mont Fermuarı Değişimi</td><td>₺300+</td></tr>
                   <tr><td>Yırtık / Sökük Onarımı</td><td>Fotoğrafa göre</td></tr>
-                  <tr><td>Yanık / Delik Onarımı</td><td>Fotoğrafa göre</td></tr>
+                  <tr><td>Yanık Onarımı</td><td>₺400'den</td></tr>
+                  <tr><td>Delik Onarımı</td><td>Fotoğrafa göre</td></tr>
                 </tbody></table>
               </div>
             </div>

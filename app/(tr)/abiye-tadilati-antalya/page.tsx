@@ -18,7 +18,9 @@ const MAPS      = 'https://www.google.com/maps?cid=6436895271281342624';
 const TODAY     = lastMod('/abiye-tadilati-antalya', '2026-11-14');
 const FAQ: [string, string][] = [
   ["Abiye dikimi yapıyor musunuz?", "Evet. Ölçüye göre abiye dikimi yapıyoruz. Model ve kumaş birlikte seçilir, ölçü alınır, provayla dikilir. Dikimde sabit fiyat yok; model ve kumaşa göre WhatsApp'tan netleşir. Özel gününüzün tarihini yazın, ona göre planlarız."],
-  ["Abiye tadilatı ne kadar?", "Abiye tadilatı işe göre değişir (daraltma, boy, fermuar, askı, model değişimi); sabit fiyat yazmıyoruz. Elbisenin fotoğrafını WhatsApp'tan gönderirseniz net fiyatı söyleriz."],
+  ["Abiye tadilatı ne kadar?", "Abiye tamir ve tadilatı (daraltma, boy kısaltma, askı ayarı) ₺600'den başlar; fermuar değişimi ₺300'den başlar. Net fiyat kumaşa ve işin kapsamına göre, elbisenin fotoğrafıyla WhatsApp'tan söylenir."],
+  ["Abiye daraltma ve abiye kısaltma ne kadar?", "Abiye daraltma ve abiye boy kısaltma ₺600'den başlar. Şifon, saten, tül ve payetli kumaşlarda kesin fiyat fotoğrafa göre söylenir."],
+  ["Abiye askı boyu ayarlama ne kadar?", "Abiye askı boyu ayarlama ₺600'den başlar; askı yenileme veya ekleme gibi işlerde net fiyat fotoğrafa göre söylenir."],
   ["Abiye elbise daraltılır mı, beden ayarlanır mı?", "Evet. Abiye beden ayarlama ve daraltma yapılır; kumaş, astar ve kesime göre fotoğraftan değerlendirilir. Büyütme payı varsa elbise bir beden büyütülebilir."],
   ["Abiye elbise kısaltma yapıyor musunuz?", "Evet. Abiye boyu kısaltılır; şifon, saten, tül ve payetli kumaşlarda kumaşa uygun teknikle yapılır."],
   ["Yanık, delik veya yırtık olan abiye elbise tamir edilir mi?", "Yırtık, sökük, yanık ve delikler çoğu zaman onarılabilir; yapılıp yapılamayacağı kumaşa, astara ve hasarın boyutuna göre fotoğraftan değerlendirilir. Fotoğrafı WhatsApp'tan gönderin, net fiyatı söyleyelim."],
@@ -33,7 +35,7 @@ const FAQ: [string, string][] = [
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   title: { absolute: "Abiye Dikimi ve Tadilatı Antalya · Boy, Bel, Askı" },
-  description: "Ölçüye göre abiye dikimi; abiyede beden ayarlama, daraltma, kısaltma, fermuar, askı ayarı ve model değiştirme. Fiyat model, kumaş ve fotoğrafa göre.",
+  description: "Abiye tadilatı ₺600'den: daraltma, kısaltma, fermuar, askı ayarı ve model değiştirme. Ölçüye göre abiye dikimi. Fiyat model, kumaş ve fotoğrafa göre.",
   keywords: fitKeywords(["abiye tadilatı", "abiye elbise tamiri", "abiye daraltma", "abiye elbise kısaltma", "abiye beden ayarlama", "abiye fermuar tamiri", "abiye fermuar değişimi", "abiye elbise bağcıklı yapma", "askılı elbise askı ayarlama", "elbise modelini değiştirme", "abiye tadilatı Antalya"]),
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
   alternates: withTwin({ canonical: PAGE_URL }),
@@ -67,7 +69,16 @@ const jsonLd = {
       '@type': 'Service', '@id': `${PAGE_URL}#service`,
       serviceType: "Abiye Tadilatı ve Tamiri",
       provider: { '@id': `${SITE}#business` },
-      areaServed: ['Hurma', 'Liman', 'Sarısu', 'Uncalı', 'Gürsu', 'Konyaaltı', 'Antalya'].map(n => ({ '@type': 'Place', name: n }))
+      areaServed: ['Hurma', 'Liman', 'Sarısu', 'Uncalı', 'Gürsu', 'Konyaaltı', 'Antalya'].map(n => ({ '@type': 'Place', name: n })),
+      offers: {
+        '@type': 'AggregateOffer', priceCurrency: 'TRY', lowPrice: '300', offerCount: 4,
+        offers: [
+          { '@type': 'Offer', name: 'Abiye Daraltma', price: '600', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
+          { '@type': 'Offer', name: 'Abiye Boy Kısaltma', price: '600', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
+          { '@type': 'Offer', name: 'Abiye Askı Boyu Ayarlama', price: '600', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
+          { '@type': 'Offer', name: 'Abiye Fermuarı Değişimi', price: '300', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
+        ],
+      },
     },
     {
       '@type': 'FAQPage', '@id': `${PAGE_URL}#faq`,
@@ -102,7 +113,7 @@ export default function Page() {
             <span className="hero-tag">👗 Abiye · Daraltma · Fermuar · Model Değişimi</span>
             <h1 id="hero-h">Abiye Dikimi ve Tadilatı <span className="accent">Antalya</span></h1>
             <p className="hero-desc">Ölçüye göre abiye dikimi; hazır abiyede beden ayarlama, daraltma, kısaltma, fermuar tamiri, askı ayarı, sırtı bağcıklı yapma ve model değiştirme. Antalya'da eve ve otele alım-teslim. Yanık, delik ve yırtık onarımı da yapılır.</p>
-            <p className="hero-desc"><strong>Kısa cevap:</strong> Ölçüye göre abiye dikimi ile abiye tadilatı ve tamiri yapılır. Dikimde fiyat model ve kumaşa göre, tadilatta elbisenin kumaşına ve yapılacak işe göre fotoğrafla söylenir; süre işin durumuna göre belirlenir.</p>
+            <p className="hero-desc"><strong>Kısa cevap:</strong> Ölçüye göre abiye dikimi ile abiye tadilatı ve tamiri yapılır. Abiye tamir ve tadilatı (daraltma, kısaltma, askı ayarı) ₺600'den, fermuar değişimi ₺300'den başlar; dikimde fiyat model ve kumaşa göre söylenir. Net fiyat fotoğrafla söylenir; süre işin durumuna göre belirlenir.</p>
             <div className="hero-btns">
               <a href={WA_DEF} target="_blank" rel="noopener noreferrer" className="btn-primary">💬 Elbisenin Fotoğrafını Gönderin →</a>
               <a href={`tel:${PHONE_TEL}`} className="btn-secondary"><span className="ico-tel" aria-hidden="true" /> {PHONE}</a>
@@ -115,7 +126,7 @@ export default function Page() {
             <div className="sec-head">
               <span className="eyebrow">₺ Fiyatlar 2026</span>
               <h2 className="sec-h ff" id="price-h">Abiye Tadilatı ve Tamiri Fiyatları</h2>
-              <p className="sec-sub">Abiye tadilatında sabit fiyat yoktur; net fiyat fotoğrafa veya işin detayına göre söylenir.</p>
+              <p className="sec-sub">Abiye tamir ve tadilatı ₺600'den başlar; net fiyat kumaşa ve işin kapsamına göre fotoğrafla söylenir.</p>
             </div>
             <div className="price-grid">
               <div className="price-card">
@@ -124,10 +135,10 @@ export default function Page() {
                   <div><div className="price-tr">Abiye Tadilatı ve Tamiri</div></div>
                 </div>
                 <table className="price-table"><tbody>
-                  <tr><td>Abiye Daraltma / Beden Ayarlama</td><td>Fotoğrafa göre</td></tr>
-                  <tr><td>Abiye Boy Kısaltma</td><td>Fotoğrafa göre</td></tr>
-                  <tr><td>Abiye Fermuar Tamiri / Değişimi</td><td>Fotoğrafa göre</td></tr>
-                  <tr><td>Askı Ayarı</td><td>Fotoğrafa göre</td></tr>
+                  <tr><td>Abiye Daraltma / Beden Ayarlama</td><td>₺600+</td></tr>
+                  <tr><td>Abiye Boy Kısaltma</td><td>₺600+</td></tr>
+                  <tr><td>Abiye Fermuar Değişimi</td><td>₺300+</td></tr>
+                  <tr><td>Askı Boyu Ayarlama</td><td>₺600+</td></tr>
                   <tr><td>Bağcıklı Yapma / Model Değiştirme</td><td>Fotoğrafa göre</td></tr>
                   <tr><td>Yanık / Delik / Yırtık Onarımı</td><td>Fotoğrafa göre</td></tr>
                 </tbody></table>

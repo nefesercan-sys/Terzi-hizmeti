@@ -26,19 +26,6 @@ export const RICH: Record<string, Rich> = {
       HOME,
     ],
   },
-  fermuar: {
-    short: "Fermuar değişimi ₺300'den başlar; pantolon, etek, elbise, mont ve ceket fermuarı değiştirilir. Normal işler aynı gün, acil işler 1–2 saatte teslim edilir.",
-    offers: [['Pantolon Fermuarı Değişimi', 300], ['Mont / Kaban / Ceket Fermuarı Değişimi', 300]],
-    steps: [STEP_PHOTO, STEP_BRING, ['Fermuar Seçilir ve Takılır', 'Yeni fermuar kıyafetin rengine ve kumaş ağırlığına göre seçilir. Normal işte aynı gün, acilde 1–2 saat.'], STEP_DONE],
-    faq: [
-      ['Fermuar değişimi ne kadar?', "Fermuar değişimi ₺300'den başlar. Net fiyat kıyafete ve fermuarın türüne göre, fotoğrafla WhatsApp'tan söylenir."],
-      ['Pantolon fermuarı değişiyor mu?', "Evet. Pantolon fermuarı değişimi ₺300'den başlar."],
-      ['Mont, kaban ve ceket fermuarı değişiyor mu?', "Evet. Mont, kaban ve ceket fermuarı değişimi ₺300'den başlar."],
-      ['Fermuar tamir mi edilir, değişir mi?', 'Fermuarın durumuna göre tamir ya da değişim yapılır; hangisinin gerektiği fotoğraftan değerlendirilir.'],
-      ['Fermuar değişimi ne kadar sürer?', 'Normal işler aynı gün teslim edilir; acil işler 1–2 saatte tamamlanır.'],
-      HOME,
-    ],
-  },
   ceket: {
     short: "Ceket kol kısaltma ₺400'den, boy kısaltma ₺400'den, daraltma ₺400'den; fermuar değişimi ₺300'den başlar. Net fiyat fotoğrafa göre söylenir.",
     offers: [['Ceket Kol Kısaltma', 400], ['Ceket Boy Kısaltma', 400], ['Ceket Daraltma', 400], ['Ceket Fermuarı Değişimi', 300]],

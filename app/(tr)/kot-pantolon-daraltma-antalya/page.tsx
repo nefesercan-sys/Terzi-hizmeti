@@ -39,6 +39,7 @@ export const metadata: Metadata = {
 const FAQ: [string, string][] = [
   ['Kot pantolon daraltma ne kadar?', 'Kot pantolon daraltma ₺200\'den başlar. Net fiyat daraltılacak yere ve işin kapsamına göre, fotoğrafla WhatsApp\'tan söylenir.'],
   ['Bacak mı bel mi daraltılır?', 'İkisi de yapılır. Bacak daraltma pantolonu dar paçalı hale getirir, bel daraltma ise bele oturmasını sağlar. İhtiyacınızı fotoğrafla birlikte yazmanız yeterli.'],
+  ["Yırtık veya sökük kot pantolon tamir edilir mi?", "Evet. Kotta sökük dikiş, yırtık, diz ve paça aşınması onarılır; daraltma ile birlikte yapılabilir. Yapılıp yapılamayacağı hasarın boyutuna göre fotoğraftan değerlendirilir; fotoğrafı WhatsApp'tan gönderin."],
   ['Kot pantolon daraltma için ne göndermeliyim?', 'Pantolonun önden ve arkadan fotoğrafını, hangi yeri daraltmak istediğinizi ve varsa istediğiniz ölçüyü WhatsApp\'tan gönderin.'],
   ['Kot pantolon daraltma ne kadar sürer?', 'Çoğu daraltma aynı gün biter; acil işlerde 1–2 saat içinde teslim ederiz.'],
   ['Daraltırken paçanın orijinal görünümü korunur mu?', 'Evet, paçanın orijinal görünümünü koruyacak şekilde çalışıyoruz. Fotoğraf gönderirseniz yapılabilecek işlemi söyleriz.'],

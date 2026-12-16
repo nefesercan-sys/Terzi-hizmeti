@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   description:
     resimFiyat("Mont boy ve kol kısaltma, daraltma ₺400'den; fermuar değişimi ₺300'den. Normal iş aynı gün, acil 1–2 saat. Eve ve otele servis."),
   keywords: fitKeywords([
-    'mont tamiri', 'mont tadilatı', 'mont kısaltma', 'mont daraltma', 'mont kol kısaltma', 'mont tamiri Antalya', 'mont tadilatı fiyat', 'mont fermuarı değişimi', 'kaban tadilatı',
+    'mont tamiri', 'mont tadilatı', 'mont kısaltma', 'mont daraltma', 'mont kol kısaltma', 'mont tamiri Antalya', 'mont tadilatı fiyat', 'mont fermuarı değişimi', 'kaz tüyü mont tamiri', 'şişme mont tamiri', 'çift taraflı mont tamiri', 'yağmurluk mont tamiri', 'deri mont tamiri', 'mont yanık tamiri', 'mont yırtık tamiri', 'kaban tadilatı',
   ]),
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
   alternates: withTwin({ canonical: PAGE_URL }),
@@ -101,6 +101,10 @@ const jsonLd = {
         { '@type': 'Question', name: 'Mont tamiri ve tadilatı ne kadar sürer?', acceptedAnswer: { '@type': 'Answer', text: 'Normal işler aynı gün teslim edilir; acil işler 1–2 saatte tamamlanır. Kapsamlı işlerde süreyi fotoğrafı görünce söyleriz.' } },
         { '@type': 'Question', name: 'Yırtık veya sökülen mont dikilir mi?', acceptedAnswer: { '@type': 'Answer', text: 'Evet. Söküklerin dikilmesi ve yırtık onarımı yapılır; fiyat işe göre değişir. Fotoğrafı gönderirseniz net fiyatı söyleriz.' } },
         { '@type': 'Question', name: 'Yanık veya delik olan mont tamir edilir mi?', acceptedAnswer: { '@type': 'Answer', text: "Küçük yanık ve delikler çoğu zaman onarılabilir; yapılıp yapılamayacağı kumaşa, astara ve yanığın boyutuna göre fotoğraftan değerlendirilir. Fotoğrafı WhatsApp'tan gönderin, net fiyatı söyleyelim." } },
+        { '@type': 'Question', name: "Çift taraflı mont, kaz tüyü mont ve şişme mont tamir edilir mi?", acceptedAnswer: { '@type': 'Answer', text: "Evet. Çift taraflı, kaz tüyü ve şişme montlarda yırtık, yanık ve delik onarımı, boy ve kol kısaltma, daraltma ve fermuar değişimi yapılır. Yapılabilecek işlem kumaşa, dolguya ve astara göre fotoğraftan değerlendirilir." } },
+        { '@type': 'Question', name: "Yağmurluk mont tamir edilir mi?", acceptedAnswer: { '@type': 'Answer', text: "Evet. Yağmurluk montlarda kısaltma, daraltma, fermuar değişimi ve yırtık/delik onarımı yapılır. Su geçirmez kumaşlarda dikiş deliği oluşabileceği için yapılabilecek işlem fotoğraftan değerlendirilir." } },
+        { '@type': 'Question', name: "Deri mont tamir ve tadilatı yapılıyor mu?", acceptedAnswer: { '@type': 'Answer', text: "Evet. Deri mont tamir ve tadilatı ₺400'den başlar: kısaltma, daraltma, yırtık ve yanık onarımı, fermuar değişimi. Deri montun yeni dikimi yapılmaz; onarım ve tadilat yapılır." } },
+        { '@type': 'Question', name: "Mont beden ayarı ve mont dikimi yapılıyor mu?", acceptedAnswer: { '@type': 'Answer', text: "Evet. Mont beden, kol ve boy ayarı ₺400'den başlar. Ölçüye göre mont dikimi de yapılır; fiyat model ve kumaşa göre fotoğrafla söylenir." } },
         { '@type': 'Question', name: 'Montu eve veya otele gelip alıyor musunuz?', acceptedAnswer: { '@type': 'Answer', text: 'Evet. Konyaaltı, Muratpaşa ve çevresinde eve ve otele alım-teslim yapılır.' } },
       ],
     },
@@ -134,9 +138,9 @@ export default function Page() {
             <h1 id="hero-h">
               Mont Tamiri ve Tadilatı <span className="accent">Antalya</span><br />₺400'den, Aynı Gün Teslim</h1>
             <p className="hero-desc">
-              Mont boy ve kol kısaltma, daraltma, tamir ve fermuar değişimi. Eve ve otele servis; her gün 08:00–23:00. Yırtık, sökük, yanık ve delik onarımı da yapılır.
+              Mont boy ve kol kısaltma, daraltma, tamir ve fermuar değişimi. Eve ve otele servis; her gün 08:00–23:00. Yırtık, sökük, yanık ve delik onarımı da yapılır. Çift taraflı, kaz tüyü, şişme, yağmurluk ve deri mont dahil her mont çeşidinde çalışırız.
             </p>
-            <p className="hero-desc"><strong>Kısa cevap:</strong> Mont kısaltma ve daraltma ₺400'den, mont fermuarı değişimi ₺300'den başlar; normal işler aynı gün, acil işler 1–2 saatte teslim edilir.</p>
+            <p className="hero-desc"><strong>Kısa cevap:</strong> Mont kısaltma ve daraltma ₺400'den, mont fermuarı değişimi ₺300'den başlar; normal işler aynı gün, acil işler 1–2 saatte teslim edilir. Çift taraflı, kaz tüyü, şişme, yağmurluk ve deri mont gibi tüm mont çeşitlerinde yapılır.</p>
             <div className="hero-btns">
               <a href={WA_DEF} target="_blank" rel="noopener noreferrer" className="btn-primary">💬 Fotoğraf Gönderin →</a>
               <a href={`tel:${PHONE_TEL}`} className="btn-secondary"><span className="ico-tel" aria-hidden="true" /> {PHONE}</a>
@@ -162,7 +166,11 @@ export default function Page() {
                   <tr><td>Mont Boy Kısaltma</td><td>₺400+</td></tr>
                   <tr><td>Mont Kol Kısaltma</td><td>₺400+</td></tr>
                   <tr><td>Mont Daraltma</td><td>₺400+</td></tr>
+                  <tr><td>Mont Beden Ayarı</td><td>₺400+</td></tr>
                   <tr><td>Mont Fermuarı Değişimi</td><td>₺300+</td></tr>
+                  <tr><td>Deri Mont Tamir / Tadilat</td><td>₺400'den</td></tr>
+                  <tr><td>Kaz Tüyü / Şişme / Çift Taraflı / Yağmurluk Mont</td><td>Fotoğrafa göre</td></tr>
+                  <tr><td>Mont Dikimi</td><td>Modele göre</td></tr>
                   <tr><td>Yırtık / Sökük Onarımı</td><td>Fotoğrafa göre</td></tr>
                   <tr><td>Yanık Onarımı</td><td>₺400'den</td></tr>
                   <tr><td>Delik Onarımı</td><td>Fotoğrafa göre</td></tr>
@@ -206,6 +214,10 @@ export default function Page() {
               ['Mont tamiri ve tadilatı ne kadar sürer?', 'Normal işler aynı gün teslim edilir; acil işler 1–2 saatte tamamlanır. Kapsamlı işlerde süreyi fotoğrafı görünce söyleriz.'],
               ['Yırtık veya sökülen mont dikilir mi?', 'Evet. Söküklerin dikilmesi ve yırtık onarımı yapılır; fiyat işe göre değişir. Fotoğrafı gönderirseniz net fiyatı söyleriz.'],
               ['Yanık veya delik olan mont tamir edilir mi?', "Küçük yanık ve delikler çoğu zaman onarılabilir; yapılıp yapılamayacağı kumaşa, astara ve yanığın boyutuna göre fotoğraftan değerlendirilir. Fotoğrafı WhatsApp'tan gönderin, net fiyatı söyleyelim."],
+              ["Çift taraflı mont, kaz tüyü mont ve şişme mont tamir edilir mi?", "Evet. Çift taraflı, kaz tüyü ve şişme montlarda yırtık, yanık ve delik onarımı, boy ve kol kısaltma, daraltma ve fermuar değişimi yapılır. Yapılabilecek işlem kumaşa, dolguya ve astara göre fotoğraftan değerlendirilir."],
+              ["Yağmurluk mont tamir edilir mi?", "Evet. Yağmurluk montlarda kısaltma, daraltma, fermuar değişimi ve yırtık/delik onarımı yapılır. Su geçirmez kumaşlarda dikiş deliği oluşabileceği için yapılabilecek işlem fotoğraftan değerlendirilir."],
+              ["Deri mont tamir ve tadilatı yapılıyor mu?", "Evet. Deri mont tamir ve tadilatı ₺400'den başlar: kısaltma, daraltma, yırtık ve yanık onarımı, fermuar değişimi. Deri montun yeni dikimi yapılmaz; onarım ve tadilat yapılır."],
+              ["Mont beden ayarı ve mont dikimi yapılıyor mu?", "Evet. Mont beden, kol ve boy ayarı ₺400'den başlar. Ölçüye göre mont dikimi de yapılır; fiyat model ve kumaşa göre fotoğrafla söylenir."],
               ['Montu eve veya otele gelip alıyor musunuz?', 'Evet. Konyaaltı, Muratpaşa ve çevresinde eve ve otele alım-teslim yapılır.'],
             ].map(([q, a]) => (
               <div key={q} className="faq-item">

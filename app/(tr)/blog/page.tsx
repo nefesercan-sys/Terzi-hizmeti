@@ -55,7 +55,7 @@ export default function BlogIndex() {
     <main style={{ maxWidth: 720, margin: '0 auto', padding: '3rem 1.5rem', fontFamily: 'system-ui, sans-serif' }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <a href="/" style={{ fontSize: '.85rem', color: 'rgba(245,241,232,.8)', textDecoration: 'none' }}>← Ana Sayfa</a>
-      <h1 style={{ fontSize: 'clamp(1.6rem,4vw,2.4rem)', fontWeight: 800, margin: '1rem 0 2rem' }}>Blog</h1>
+      <h1 style={{ fontSize: 'clamp(1.6rem,4vw,2.4rem)', fontWeight: 800, margin: '1rem 0 2rem' }}>Terzi Blogu: Tamir, Tadilat ve Fiyat Rehberleri</h1>
 
       {YAZILAR.map(y => (
         <a key={y.slug} href={`/blog/${y.slug}`} style={{ display: 'block', textDecoration: 'none', color: 'inherit', padding: '1.5rem', border: '1px solid rgba(245,241,232,.2)', borderRadius: 14, marginBottom: 16 }}>

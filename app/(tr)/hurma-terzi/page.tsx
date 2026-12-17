@@ -127,8 +127,8 @@ export default function HurmaTerziPage() {
           <div className="hero-content">
             <span className="hero-tag">📍 Hurma Mahallesi · Konyaaltı</span>
             <h1 id="hero-h">
-              Hurma <span className="accent">Terzi</span><br />
-              Paça Kısaltma, Bel Daraltma, Fermuar Değişimi
+              Hurma <span className="accent">Terzi</span> Antalya<br />
+              Terzi Çağır, Fotoğraf Gönder, Fiyat Al
             </h1>
             <p className="hero-desc">
               Hurma mahallesine özel adrese servisli terzi hizmeti. Paça kısaltma, fermuar değişimi ve bel daraltma ₺200'den; tadilatta normal işler aynı gün, acil işler 1–2 saatte teslim. Özel dikim ve gelinlik tadilatında fiyat ve süre işe göre belirlenir.

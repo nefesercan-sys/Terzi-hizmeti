@@ -266,7 +266,7 @@ export default function KonyaaltiTailorServicePage() {
             <span className="hero-tag">📍 Hurma · Liman · Sarısu · Uncalı · Gürsu Öncelikli</span>
             <span className="hero-eng">Konyaaltı Tailor Service</span>
             <h1 id="hero-h">
-              Konyaaltı&apos;nda Terzi: <span className="accent">Kısaltma, Daraltma,</span><br />
+              Alo Terzi Antalya, Konyaaltı: <span className="accent">Kısaltma, Daraltma,</span><br />
               Tamir, Tadilat
             </h1>
             <p className="hero-desc" id="hero-desc">

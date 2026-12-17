@@ -57,7 +57,7 @@ export default function Page() {
     <main id="main-content" style={{ ...wrap, lineHeight: 1.6 }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <nav aria-label="Üst bağlantılar" style={{ marginBottom: '1rem' }}><a href="/">← Ana Sayfa</a></nav>
-      <h1 style={{ fontSize: '1.8rem', lineHeight: 1.2, margin: '0 0 .6rem' }}>Terzi Çağır: Adrese Gelen Terzi Servisi</h1>
+      <h1 style={{ fontSize: '1.8rem', lineHeight: 1.2, margin: '0 0 .6rem' }}>Antalya Terzi Çağır: Adrese Gelen Terzi Servisi</h1>
       <p style={{ fontSize: '1.05rem' }}>
         <strong>Terzi servisi:</strong> Uzaktaysanız veya terziye gelmek istemiyorsanız, ürününüzü adresinizden alır, dikim ve tamiratını yapar, tekrar adresinize teslim ederiz.
         Önce arayın veya WhatsApp’tan yazın, fotoğraf gönderin, fiyat ve bilgi alın. Alım ve teslim ücreti bölgeye ve mesafeye göre değişir.

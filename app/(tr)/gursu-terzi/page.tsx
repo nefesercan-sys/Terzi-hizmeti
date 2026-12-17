@@ -127,8 +127,8 @@ export default function GursuPage() {
           <div className="hero-content">
             <span className="hero-tag">📍 Gürsu Mahallesi · Konyaaltı · Adrese Servis</span>
             <h1 id="hero-h">
-              Gürsu <span className="accent">Terzi</span><br />
-              Paça Kısaltma, Bel Daraltma, Fermuar Değişimi
+              Gürsu <span className="accent">Terzi</span> Antalya<br />
+              Pantolon, Ceket, Mont Tadilatı · Fotoğraf Gönder, Fiyat Al
             </h1>
             <p className="hero-desc">
               Gürsu mahallesine terzi hizmeti. Paça kısaltma, fermuar değişimi ve bel daraltma ₺200'den; tadilatta normal işler aynı gün, acil işler 1–2 saatte teslim. Özel dikim ve gelinlik tadilatında fiyat ve süre işe göre belirlenir.

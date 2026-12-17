@@ -14,6 +14,12 @@ import { isPromoPath } from '@/lib/promosyon-paths';
 import { INTL6, STEPS, VALUE_PROPS, pageWaMessage, waUrl, type Lang } from '@/lib/value-props';
 import OtelServisSatiri, { isHotelPath } from '@/components/OtelServisSatiri';
 import { SERVIS } from '@/components/AdreseServis';
+import { ASK } from '@/lib/meta-fit';
+
+// Üst şerit düğme yazıları: "Fotoğraf gönder, fiyat al" · "Terziye sor" · "Alo terzi"
+const FOTO: Record<string, string> = { tr: 'Fotoğraf Gönder, Fiyat Al', en: 'Send a Photo, Get a Price', de: 'Foto senden, Preis erhalten', ru: 'Пришлите фото, узнайте цену' };
+const ALO: Record<string, string> = { tr: 'Alo Terzi', en: 'Call the tailor', de: 'Schneider anrufen', ru: 'Позвонить портному' };
+const ASKMSG: Record<string, string> = { tr: 'Merhaba, terziye bir sorum var: ', en: 'Hello, I have a question for the tailor: ', de: 'Hallo, ich habe eine Frage an den Schneider: ', ru: 'Здравствуйте, у меня вопрос к портному: ' };
 
 const SITE = 'https://terzihizmeti.com.tr';
 
@@ -69,11 +75,15 @@ export function HizliEylemBandi() {
         </span>
         <a href={href} target="_blank" rel="noopener noreferrer"
           style={{ background: '#0F7B3C', color: '#fff', fontWeight: 800, fontSize: '.85rem', padding: '.4rem 1rem', borderRadius: 8, textDecoration: 'none', whiteSpace: 'nowrap' }}>
-          {primary.actionText}
+          {FOTO[lang] ?? primary.actionText}
+        </a>
+        <a href={waUrl(ASKMSG[lang] ?? ASKMSG.en)} target="_blank" rel="noopener noreferrer"
+          style={{ background: '#C9A96E', color: '#1E3329', fontWeight: 800, fontSize: '.85rem', padding: '.4rem 1rem', borderRadius: 8, textDecoration: 'none', whiteSpace: 'nowrap' }}>
+          ❓ {ASK[lang] ?? ASK.en}
         </a>
         <a href="tel:+905318986418" dir="ltr"
           style={{ background: '#1c1814', color: '#fff', fontWeight: 800, fontSize: '.85rem', padding: '.4rem 1rem', borderRadius: 8, textDecoration: 'none', whiteSpace: 'nowrap' }}>
-          📞 +90 531 898 64 18
+          📞 {ALO[lang] ?? ALO.en}: +90 531 898 64 18
         </a>
       </div>
       <p style={{ maxWidth: 1100, margin: '.35rem auto 0', textAlign: 'center', fontSize: '.85rem', lineHeight: 1.4, fontWeight: 600 }}>

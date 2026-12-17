@@ -32,7 +32,7 @@ const OG        = `${SITE}/antalya-terzi-can-dikim-tamir-tadilat.jpg`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: { absolute: 'Schneider Antalya · Nähen, Reparatur, Änderungen | Terzi Can' },
+  title: { absolute: 'Schneider Antalya · Foto senden, Preis erhalten' },
   description:
     photoPrice('Änderungsschneiderei in Antalya (Konyaaltı): Hose kürzen ab ₺200 (~€4), Reißverschluss ab ₺300. Hotelservice mit Abholung, meist am selben Tag.', 'de'),
   keywords: ['Änderungsschneiderei Antalya', 'Schneiderei Antalya', 'Schneider Antalya', 'Schneider Hotel Antalya', 'Kleidung ändern Antalya eilig', 'Schneider Konyaaltı', 'Hose kürzen Antalya', 'Reißverschluss wechseln Antalya', 'Maßanfertigung Antalya'],

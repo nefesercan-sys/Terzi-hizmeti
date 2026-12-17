@@ -11,7 +11,7 @@ const WA_DEF = `https://wa.me/905318986418?text=${encodeURIComponent('Hallo, ich
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: 'Schneider im Hotel Antalya · Reparatur, Änderung',
+  title: { absolute: 'Hotel-Schneider Antalya · Wir kommen zu Ihnen' },
   description: photoPrice('Schneider im Hotel in Belek, Lara, Kemer, Side: Abholung, Hose kürzen ab ₺200 (~€4), meist am selben Tag.', 'de'),
   keywords: ['Schneider Hotel Antalya', 'mobiler Schneider Antalya', 'Schneider Belek Hotel', 'Schneider Lara Hotel', 'Schneider Kemer Hotel', 'Schneider Side Hotel', 'Kleidung ändern Antalya eilig', 'Änderungsschneiderei Hotel Antalya'],
   alternates: withTwin({

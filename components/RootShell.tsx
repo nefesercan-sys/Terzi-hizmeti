@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import FiyatNotu from '@/components/FiyatNotu';
 import FotoCagri from '@/components/FotoCagri';
+import AdreseServis from '@/components/AdreseServis';
 import IlgiliYazilar from '@/components/IlgiliYazilar';
 import SonGuncelleme from '@/components/SonGuncelleme';
 import type { ReactNode } from 'react';
@@ -66,6 +67,7 @@ export default function RootShell({ lang, dir = 'ltr', children }: { lang: strin
         <HizliEylemBandi />
         {children}
         <IlgiliYazilar />
+        <AdreseServis />
         <FotoCagri />
         <FiyatNotu />
         <SonGuncelleme />

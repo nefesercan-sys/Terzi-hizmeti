@@ -67,6 +67,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE}/otele-gelen-terzi-antalya`, lastModified: lm('/otele-gelen-terzi-antalya'), changeFrequency: 'weekly', priority: 0.90, alternates: withTwin({ languages: { tr: `${SITE}/otele-gelen-terzi-antalya`, en: `${SITE}/en/hotel-tailor-antalya`, ru: `${SITE}/ru/vyezdnoy-portnoy-antalya`, de: `${SITE}/de/schneider-service-hotel-antalya`, ...Object.fromEntries(ILANGS.map((x) => [INTL[x].hreflang, `${SITE}${zoneUrl(x, 'antalya')}`])), 'x-default': `${SITE}/otele-gelen-terzi-antalya` } }) },
 
     // 🏠 3. KONYAALTI MAHALLE SAYFALARI (Sıcak Lokal Müşteri - Priority: 0.85)
+    { url: `${SITE}/terzi-cagir-adrese-gelen-terzi`, lastModified: new Date('2026-12-17'), changeFrequency: 'weekly', priority: 0.85 },
     { url: `${SITE}/hurma-terzi`, lastModified: lm('/hurma-terzi'), changeFrequency: 'weekly', priority: 0.85 },
     { url: `${SITE}/liman-terzi`, lastModified: lm('/liman-terzi'), changeFrequency: 'weekly', priority: 0.85 },
     { url: `${SITE}/sarisu-terzi`, lastModified: lm('/sarisu-terzi'), changeFrequency: 'weekly', priority: 0.85 },

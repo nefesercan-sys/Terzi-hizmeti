@@ -16,7 +16,10 @@ export const metadata: Metadata = {
   description: 'Terzi servisi: adresinizden alır, dikim ve tamiratı yapar, adresinize teslim ederiz. Fotoğraf gönderin, fiyat ve servis ücretini WhatsApp’tan sorun.',
   keywords: ['terzi çağır', 'terzi servisi', 'adrese gelen terzi', 'terziye sor', 'adresten alım teslim terzi', 'evden terzi hizmeti', 'terzi kurye Antalya'],
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 } },
-  alternates: withTwin({ canonical: PAGE_URL }),
+  alternates: withTwin({
+    canonical: PAGE_URL,
+    languages: { tr: PAGE_URL, en: `${SITE}/en/tailor-pickup-delivery-antalya`, de: `${SITE}/de/schneider-abholservice-antalya`, ru: `${SITE}/ru/portnoy-na-dom-antalya`, 'x-default': PAGE_URL },
+  }),
   openGraph: { title: 'Terzi Çağır: Adrese Gelen Terzi Servisi', description: 'Adresinizden alır, dikim ve tamiratı yapar, adresinize teslim ederiz.', url: PAGE_URL, siteName: 'Terzi Hizmeti', locale: 'tr_TR', type: 'website' },
 };
 

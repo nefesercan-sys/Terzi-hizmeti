@@ -11,7 +11,7 @@ const WA_DEF = `https://wa.me/905318986418?text=${encodeURIComponent('Hello, I w
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: { absolute: "Hotel Tailor Antalya · We Come to You, Send a Photo" },
+  title: { absolute: "Hotel Tailor Antalya · Repairs, Alterations, Belek, Side" },
   description: photoPrice("Hotel tailor in Antalya: we come to you in Belek, Lara, Kemer, Side. Pick-up, hemming from ₺200 (~€4), same day.", 'en'),
   keywords: ['hotel tailor Antalya', 'tailor Belek hotel', 'tailor Lara hotel', 'tailor Kemer hotel', 'tailor Side hotel', 'urgent clothing alteration Antalya', 'mobile tailor Antalya', 'dress alteration hotel Antalya'],
   alternates: withTwin({

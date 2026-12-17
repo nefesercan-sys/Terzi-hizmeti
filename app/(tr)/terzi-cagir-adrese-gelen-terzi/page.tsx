@@ -12,7 +12,7 @@ const PHONE_TEL = '+905318986418';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: { absolute: 'Terzi Çağır: Adrese Gelen Terzi Servisi · Antalya' },
+  title: { absolute: 'Adrese Gelen Terzi Servisi · Fotoğraf Gönder, Fiyat Al' },
   description: 'Terzi servisi: adresinizden alır, dikim ve tamiratı yapar, adresinize teslim ederiz. Fotoğraf gönderin, fiyat ve servis ücretini WhatsApp’tan sorun.',
   keywords: ['terzi çağır', 'terzi servisi', 'adrese gelen terzi', 'terziye sor', 'adresten alım teslim terzi', 'evden terzi hizmeti', 'terzi kurye Antalya'],
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 } },

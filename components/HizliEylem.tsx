@@ -13,6 +13,7 @@ import { getLang } from '@/lib/icerik-haritasi';
 import { isPromoPath } from '@/lib/promosyon-paths';
 import { INTL6, STEPS, VALUE_PROPS, pageWaMessage, waUrl, type Lang } from '@/lib/value-props';
 import OtelServisSatiri, { isHotelPath } from '@/components/OtelServisSatiri';
+import { SERVIS } from '@/components/AdreseServis';
 
 const SITE = 'https://terzihizmeti.com.tr';
 
@@ -59,6 +60,8 @@ export function HizliEylemBandi() {
 
   return (
     <div id="hizli-eylem" lang={lang} dir={lang === 'ar' ? 'rtl' : undefined} style={{ background: '#2C4A3E', color: '#fff', padding: '.55rem 1rem', fontFamily: 'inherit' }}>
+      {/* Sabit menü (.nav, position:fixed) olan sayfalarda şeridin üst satırı menünün altında kalıyordu: menü yüksekliği kadar boşluk bırakılır. */}
+      <style dangerouslySetInnerHTML={{ __html: 'body:has(.nav) #hizli-eylem{padding-top:5.4rem!important}' }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <div style={{ maxWidth: 1100, margin: '0 auto', display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'center', gap: '.6rem 1rem', textAlign: 'center' }}>
         <span className="hero-slogan" style={{ fontSize: '.92rem', fontWeight: 700 }}>
@@ -68,7 +71,15 @@ export function HizliEylemBandi() {
           style={{ background: '#0F7B3C', color: '#fff', fontWeight: 800, fontSize: '.85rem', padding: '.4rem 1rem', borderRadius: 8, textDecoration: 'none', whiteSpace: 'nowrap' }}>
           {primary.actionText}
         </a>
+        <a href="tel:+905318986418" dir="ltr"
+          style={{ background: '#1c1814', color: '#fff', fontWeight: 800, fontSize: '.85rem', padding: '.4rem 1rem', borderRadius: 8, textDecoration: 'none', whiteSpace: 'nowrap' }}>
+          📞 +90 531 898 64 18
+        </a>
       </div>
+      <p style={{ maxWidth: 1100, margin: '.35rem auto 0', textAlign: 'center', fontSize: '.85rem', lineHeight: 1.4, fontWeight: 600 }}>
+        🚚 {SERVIS[lang as keyof typeof SERVIS]?.h ?? SERVIS.en.h}
+        {lang === 'tr' && (<>{' '}<a href="/terzi-cagir-adrese-gelen-terzi" style={{ color: '#fff', fontWeight: 800, textDecoration: 'underline' }}>Terzi çağır →</a></>)}
+      </p>
       {!isHotelPath(path) && (
         <div style={{ maxWidth: 1100, margin: '0 auto', textAlign: 'center' }}>
           <OtelServisSatiri lang={lang} color="#fff" />

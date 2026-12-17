@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   title: { absolute: "Terzi Fiyat Listesi 2026 Antalya · Paça, Fermuar, Dikim" },
   description:
-    "Antalya terzi fiyatları 2026: paça ₺200, bel ₺200, fermuar ₺300, abiye-gelinlik tadilatı fotoğrafa veya işin detayına göre; dikim fotoğrafa ve modele göre.",
+    "Antalya terzi dikim, tamir, tadilat fiyatları 2026: paça ₺200, bel ₺200, fermuar ₺300. Fotoğraf gönderin, fiyat alın; adrese gelen terzi.",
   keywords: fitKeywords([
     'Antalya terzi', 'terzi fiyatları', 'terzi fiyat listesi 2026', 'Antalya terzi fiyatları',
     'elbise diktirmek', 'elbise tadilatı', 'elbisem yırtıldı', 'bel daraltma', 'paça kısaltma fiyatı',
@@ -169,9 +169,9 @@ export default function TerziFiyatlariPage() {
           </div>
           <div className="hero-content">
             <span className="hero-tag">₺ Şeffaf fiyat · Her gün 08:00–23:00 · Konyaaltı, Antalya</span>
-            <h1 id="hero-h">Antalya Terzi Fiyatları 2026<br /><span className="accent">Fotoğrafı Gönderin, Fiyatı Öğrenin</span></h1>
+            <h1 id="hero-h">Antalya Terzi Dikim, Tamir, Tadilat Fiyatları 2026<br /><span className="accent">Fotoğrafı Gönderin, Fiyatı Öğrenin</span></h1>
             <p className="hero-desc" id="hero-desc">
-              Paça kısaltma ₺200, bel daraltma ₺200, fermuar değişimi ₺300; elbise dikimi fotoğrafa ve istediğiniz modele göre.
+              Antalya terzi dikim, tamir ve tadilat fiyatları: paça kısaltma ₺200, bel daraltma ₺200, fermuar değişimi ₺300; elbise dikimi fotoğrafa ve istediğiniz modele göre.
               Elbise tadilatı, yırtık onarımı, özel dikim, adrese ve otele gelen terzi. İşin fotoğrafını
               WhatsApp&apos;tan gönderin, net fiyat ve süreyi öğrenin.
             </p>

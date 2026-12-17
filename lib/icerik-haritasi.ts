@@ -46,6 +46,7 @@ const TR_SERVICES: MapLink[] = [
   { href: '/antalya-gelinlik-tadilati', label: 'Gelinlik tadilatı' },
   { href: '/antalya-terzi-fiyatlari', label: 'Terzi fiyatları 2026' },
   { href: '/sik-sorulan-sorular-terzi-antalya', label: 'Sık sorulan sorular' },
+  { href: '/terzi-cagir-adrese-gelen-terzi', label: 'Terzi çağır: adrese gelen terzi' },
   { href: '/online-terzi-servisi', label: 'Online terzi servisi' },
   { href: '/evde-olcu-nasil-alinir', label: 'Evde ölçü nasıl alınır?' },
   { href: '/ozel-dikim-siparis-kargo', label: 'Siparişe özel dikim' },

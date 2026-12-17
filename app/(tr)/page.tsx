@@ -345,7 +345,7 @@ export default function TerziHizmetiPage() {
             <p className="sub-line" aria-hidden="true">Tailor · Alterations · Ателье · Schneider</p>
 
             <p className="hero-desc" id="hero-desc">
-              <strong>Terzi Can</strong>, Antalya Konyaaltı Hurma'daki atölyesiyle paça kısaltma, daraltma, fermuar değişimi, özel dikim, abiye dikimi, gelinlik/abiye tadilatı ve perde dikimi yapar. Bay bayan elbise dikimi, tamiri ve tadilatı; pantolon, ceket, etek, gömlek, şort, yelek, palto ve mont tamiri ve tadilatı, kısaltma ve daraltma her gün açık olarak yapılır. WhatsApp ve telefondan +90 531 898 64 18 numarasıyla her gün 08:00–23:00 ulaşılır. {DELIVERY.tr.urgent} {DELIVERY.tr.normal} Otellere alım-teslim yapılır.
+              <strong>Terzi Can</strong>, Antalya Konyaaltı Hurma'daki atölyesiyle paça kısaltma, daraltma, fermuar değişimi, özel dikim, abiye dikimi, gelinlik/abiye tadilatı ve perde dikimi yapar. Bay bayan elbise dikimi, tamiri ve tadilatı; pantolon, ceket, etek, gömlek, şort, yelek, palto ve mont tamiri ve tadilatı, kısaltma ve daraltma her gün açık olarak yapılır. WhatsApp ve telefondan +90 531 898 64 18 numarasıyla her gün 08:00–23:00 ulaşılır. {DELIVERY.tr.urgent} {DELIVERY.tr.normal} Otellere alım-teslim yapılır. Uzaktaysanız terzi servisimiz ürününüzü adresinizden alır, adresinize teslim eder.
             </p>
 
             {/* YABANCI MÜŞTERİ HIZLI ERİŞİM KARTLARI */}

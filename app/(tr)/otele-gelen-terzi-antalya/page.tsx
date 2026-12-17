@@ -202,7 +202,7 @@ export default function MobileTailorHotelPage() {
             <span className="hero-tag">🌟 Mobile Tailor Service for Hotels</span>
             <span className="hero-eng">Belek · Lara · Kundu · Kemer</span>
             <h1 id="hero-h">
-              Otelinize Gelen <span className="accent">Mobil Terzi</span><br />
+              Otelinize Gelen <span className="accent">Mobil Terzi</span> Antalya<br />
               ve Tadilat Servisi
             </h1>
             <p className="hero-desc" id="hero-desc">

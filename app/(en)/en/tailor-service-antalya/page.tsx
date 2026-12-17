@@ -167,7 +167,7 @@ export default function TailorServiceAntalyaPage() {
             <span className="hero-tag">📍 Konyaaltı & Nearby Districts · Hotel & Address Visits</span>
             <span className="hero-eng">Antalya Tailoring Service</span>
             <h1 id="hero-h">
-              Tailor, Repair & Alterations<br /><span className="accent">Delivered to Your Hotel</span>
+              Tailor in Antalya: Repair &amp; Alterations<br /><span className="accent">Delivered to Your Hotel</span>
             </h1>
             <p className="hero-desc" id="hero-desc">
               Terzi Can is a tailor and alterations shop (seamstress and dressmaker work too) in Konyaaltı, Antalya that hems, alters, repairs and sews to measure; reach us on WhatsApp or phone at +90 531 898 64 18, every day 08:00–23:00. {DELIVERY.en.urgent} {DELIVERY.en.normal} Hotel pick-up and delivery is available in every area we serve, including Lara, Belek, Side and Kemer.

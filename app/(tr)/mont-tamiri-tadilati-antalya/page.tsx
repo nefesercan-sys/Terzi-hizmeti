@@ -198,6 +198,26 @@ export default function Page() {
           </div>
         </section>
 
+        <section className="sec" id="oncesi-sonrasi" aria-labelledby="ons-h">
+          <div className="ctr" style={{ maxWidth: 920 }}>
+            <div className="sec-head">
+              <span className="eyebrow">Örnekler</span>
+              <h2 className="sec-h ff" id="ons-h">Mont Yırtık ve Yanık Tamiri: Öncesi ve Sonrası</h2>
+            </div>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '1rem' }}>
+              <figure style={{ margin: 0 }}>
+                <picture><source type="image/webp" srcSet="/gorseller/antalya-mont-yirtik-yanik-tamiri-oncesi-sonrasi-640.webp 640w, /gorseller/antalya-mont-yirtik-yanik-tamiri-oncesi-sonrasi.webp 895w" sizes="(max-width: 700px) 100vw, 420px" /><img src="/gorseller/antalya-mont-yirtik-yanik-tamiri-oncesi-sonrasi.webp" alt="Mont yırtık ve yanık tamiri öncesi ve sonrası, Antalya terzi: kaz tüyü ve şişme mont onarımı" width="895" height="1120" loading="lazy" decoding="async" style={{ width: '100%', height: 'auto', borderRadius: 12 }} /></picture>
+                <figcaption style={{ fontSize: '.85rem', opacity: .8, marginTop: '.4rem' }}>Yırtık, yanık ve kol yırtığı onarımı: öncesi ve sonrası (örnek görsel)</figcaption>
+              </figure>
+              <figure style={{ margin: 0 }}>
+                <picture><source type="image/webp" srcSet="/gorseller/antalya-sisme-kaz-tuyu-mont-tamiri-oncesi-sonrasi-640.webp 640w, /gorseller/antalya-sisme-kaz-tuyu-mont-tamiri-oncesi-sonrasi.webp 895w" sizes="(max-width: 700px) 100vw, 420px" /><img src="/gorseller/antalya-sisme-kaz-tuyu-mont-tamiri-oncesi-sonrasi.webp" alt="Şişme ve kaz tüyü mont yırtık, yanık delik tamiri öncesi ve sonrası, Antalya" width="895" height="1120" loading="lazy" decoding="async" style={{ width: '100%', height: 'auto', borderRadius: 12 }} /></picture>
+                <figcaption style={{ fontSize: '.85rem', opacity: .8, marginTop: '.4rem' }}>Şişme montta yırtık ve yanık delik onarımı: öncesi ve sonrası (örnek görsel)</figcaption>
+              </figure>
+            </div>
+            <p style={{ marginTop: '.8rem' }}>Montunuzun fotoğrafını WhatsApp'tan gönderin, yırtık veya yanığın onarılıp onarılamayacağını ve fiyatı söyleyelim.</p>
+          </div>
+        </section>
+
         <KargoFermuarKutusu lang="tr" variant="mont" />
 
         <section className="sec" id="faq" aria-labelledby="faq-h">

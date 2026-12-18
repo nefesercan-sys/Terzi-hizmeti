@@ -39,6 +39,10 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     businessNode(),
+    ...[
+      ['antalya-mont-yirtik-yanik-tamiri-oncesi-sonrasi', 'Mont yırtık ve yanık tamiri öncesi ve sonrası (örnek görsel)'],
+      ['antalya-sisme-kaz-tuyu-mont-tamiri-oncesi-sonrasi', 'Şişme ve kaz tüyü mont tamiri öncesi ve sonrası (örnek görsel)'],
+    ].map(([f, n]) => ({ '@type': 'ImageObject', contentUrl: `${SITE}/gorseller/${f}.webp`, url: `${SITE}/gorseller/${f}.webp`, name: n, caption: n, width: 895, height: 1120, encodingFormat: 'image/webp', representativeOfPage: false, inLanguage: 'tr' })),
     {
       '@type': 'WebPage',
       '@id': `${PAGE_URL}#webpage`,

@@ -83,6 +83,22 @@ const PRICES: { icon: string; title: string; rows: [string, string][] }[] = PRIC
 
 
 // ── SSS: hem görünür hem şema; doğal dil soruları ─────────────────────────────
+// Kıyafet × işlem tablosu: yalnızca sitede yayınlanan başlangıç fiyatları.
+const FOTO = 'Fotoğrafa göre';
+const MATRIS: { k: string; href: string; kisalt: string; daralt: string; fermuar: string; tamir: string }[] = [
+  { k: 'Pantolon', href: '/terzi-hizmetleri/pantolon-paca-kisaltma', kisalt: "₺200'den", daralt: "₺200'den", fermuar: "₺300'den", tamir: FOTO },
+  { k: 'Kot pantolon', href: '/kot-pantolon-paca-kisaltma-antalya', kisalt: "₺200'den", daralt: "₺200'den", fermuar: "₺300'den", tamir: FOTO },
+  { k: 'Etek', href: '/terzi-hizmetleri/etek-kisaltma-daraltma', kisalt: "₺200'den", daralt: "₺200'den", fermuar: "₺300'den", tamir: FOTO },
+  { k: 'Gömlek', href: '/terzi-hizmetleri/gomlek-daraltma-kisaltma', kisalt: "₺200'den", daralt: "₺200'den", fermuar: '-', tamir: FOTO },
+  { k: 'Ceket', href: '/terzi-hizmetleri/ceket-tamiri-tadilati', kisalt: "₺400'den", daralt: "₺400'den", fermuar: "₺300'den", tamir: FOTO },
+  { k: 'Yelek', href: '/yelek-tamiri-tadilati-antalya', kisalt: FOTO, daralt: FOTO, fermuar: "₺300'den", tamir: FOTO },
+  { k: 'Şort, tişört', href: '/terzi-hizmetleri/tisort-sort-tadilati', kisalt: FOTO, daralt: FOTO, fermuar: '-', tamir: FOTO },
+  { k: 'Mont', href: '/mont-tamiri-tadilati-antalya', kisalt: "₺400'den", daralt: "₺400'den", fermuar: "₺300'den", tamir: "Yanık ₺400'den" },
+  { k: 'Kaban, palto', href: '/kaban-palto-tadilati-antalya', kisalt: "₺400'den", daralt: "₺400'den", fermuar: "₺300'den", tamir: FOTO },
+  { k: 'Kot ceket, kot mont', href: '/kot-ceket-mont-tadilati-antalya', kisalt: "₺400'den", daralt: "₺400'den", fermuar: "₺300'den", tamir: FOTO },
+  { k: 'Deri ceket', href: '/deri-ceket-tadilati-antalya', kisalt: "₺400'den", daralt: "₺400'den", fermuar: "₺300'den", tamir: FOTO },
+];
+
 const FAQS: [string, string][] = [
   ['Antalya\'da terzi hizmeti nereden alınır, bana terzi önerir misin?',
    `Konyaaltı\'ndaki Terzi Can; Türkçe, İngilizce, Rusça, Almanca, İspanyolca, Fransızca, Lehçe, Ukraynaca, Felemenkçe ve Arapça hizmet verir. Google Haritalar\'da TERZİ Can - Antalya Tailoring Service adıyla kayıtlıdır. Paça kısaltma, bel daraltma, fermuar değişimi, elbise tadilatı, özel dikim ve adrese/otele gelen terzi hizmeti sunar. WhatsApp: ${PHONE}`],
@@ -197,6 +213,29 @@ export default function TerziFiyatlariPage() {
                   <table className="price-table"><tbody><tr><td>{x.cta} →</td><td>{x.price}</td></tr></tbody></table>
                 </a>
               ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="sec" id="kiyafet-islem" aria-labelledby="mat-h">
+          <div className="ctr">
+            <div className="sec-head">
+              <span className="eyebrow">Kıyafet ve işlem</span>
+              <h2 className="sec-h ff" id="mat-h">Kıyafet Kısaltma, Daraltma, Fermuar ve Tamir Fiyatları</h2>
+              <p className="sec-sub">Kıyafetinizi seçin; kısaltma, daraltma, fermuar değişimi ve yırtık, sökük, yanık tamiri fiyatlarını görün. Başlangıç fiyatlarıdır; net fiyat fotoğrafa göre söylenir.</p>
+            </div>
+            <div style={{ overflowX: 'auto' }}>
+              <table className="price-table" style={{ minWidth: 560 }}>
+                <thead><tr style={{ textAlign: 'left' }}><th>Kıyafet</th><th>Kısaltma</th><th>Daraltma, beden ayarı</th><th>Fermuar değişimi</th><th>Yırtık, sökük, yanık tamiri</th></tr></thead>
+                <tbody>
+                  {MATRIS.map((m) => (
+                    <tr key={m.k}><td><a href={m.href} style={{ textDecoration: 'underline', color: 'inherit' }}>{m.k}</a></td><td>{m.kisalt}</td><td>{m.daralt}</td><td>{m.fermuar}</td><td>{m.tamir}</td></tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <div style={{ textAlign: 'center', marginTop: '1.4rem' }}>
+              <a href={WA_DEF} target="_blank" rel="noopener noreferrer" className="btn-primary">📲 Fotoğraf Gönder, Fiyat Al</a>
             </div>
           </div>
         </section>

@@ -256,7 +256,7 @@ export default function PacaKisaltmaPage() {
               ))}
             </div>
             <p style={{ marginTop: '1.2rem' }}>
-              Kot pantolonlar için <a href="/kot-pantolon-paca-kisaltma-antalya">kot paça kısaltma</a> ve <a href="/orijinal-kot-paca-yapimi-antalya">orijinal kot paça yapımı</a>, kot etek için <a href="/kot-etek-kisaltma-daraltma-antalya">kot etek kısaltma</a>, fermuar için <a href="/konyaalti-fermuar-tamiri">Konyaaltı fermuar tamiri</a> sayfalarına bakabilirsiniz.
+              Genel fiyat ve ayrıntı için <a href="/terzi-hizmetleri/pantolon-paca-kisaltma">pantolon paça kısaltma</a> sayfasına bakabilirsiniz. Kot pantolonlar için <a href="/kot-pantolon-paca-kisaltma-antalya">kot paça kısaltma</a> ve <a href="/orijinal-kot-paca-yapimi-antalya">orijinal kot paça yapımı</a>, kot etek için <a href="/kot-etek-kisaltma-daraltma-antalya">kot etek kısaltma</a>, fermuar için <a href="/konyaalti-fermuar-tamiri">Konyaaltı fermuar tamiri</a> sayfalarına bakabilirsiniz.
             </p>
           </div>
         </section>

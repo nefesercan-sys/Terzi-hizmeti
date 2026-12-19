@@ -57,7 +57,7 @@ export const metadata: Metadata = {
 const QUICK: { q: string; a: string; price: string; href: string; cta: string }[] = [
   { q: 'Elbisem yırtıldı', a: 'Yırtık, dikiş sökülmesi ve kumaş onarımı yapılır.', price: '₺200\'den', href: '#fiyatlar', cta: 'Fiyat listesi' },
   { q: 'Elbisenin belini daraltmak istiyorum', a: 'Bel ve beden daraltma, normal işte aynı gün.', price: '₺200\'den', href: '#fiyatlar', cta: 'Fiyat listesi' },
-  { q: 'Pantolonumun paçasını kısaltmak istiyorum', a: 'Kot ve kumaş pantolon paça kısaltma, normal işte aynı gün; acilde 1–2 saat.', price: '₺200\'den', href: '/konyaalti-paca-kisaltma', cta: 'Paça kısaltma' },
+  { q: 'Pantolonumun paçasını kısaltmak istiyorum', a: 'Kot ve kumaş pantolon paça kısaltma, normal işte aynı gün; acilde 1–2 saat.', price: '₺200\'den', href: '/terzi-hizmetleri/pantolon-paca-kisaltma', cta: 'Paça kısaltma' },
   { q: 'Fermuar değişimi', a: 'Pantolon, kot, etek, mont ve çanta fermuarı.', price: '₺300\'den', href: '/konyaalti-fermuar-tamiri', cta: 'Fermuar tamiri' },
   { q: 'Deri ceket, pantolon veya yelek tamiri', a: 'Daraltma, kısaltma ve onarım; net fiyat fotoğrafa göre.', price: '₺400\'den', href: '/deri-ceket-tadilati-antalya', cta: 'Deri tadilat' },
   { q: 'Kot paça, kot ceket veya kot etek kısaltma', a: 'Orijinal paça görünümü korunur; daraltma ve kısaltma.', price: '₺200\'den', href: '/kot-pantolon-paca-kisaltma-antalya', cta: 'Kot tadilat' },

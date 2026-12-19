@@ -472,7 +472,7 @@ const ASK_LINE: Record<string, string> = {
   de: 'Schneider fragen: anrufen oder per WhatsApp schreiben. Fragen kostet nichts.',
 };
 
-function Hero({ lang, tag, h1, desc, waMsg }: { lang: Lang; tag: string; h1: React.ReactNode; desc: string; waMsg: string }) {
+function Hero({ lang, tag, h1, desc, waMsg, priceLine }: { lang: Lang; tag: string; h1: React.ReactNode; desc: string; waMsg: string; priceLine?: string }) {
   const u = UI[lang];
   return (
     <section className="hero" aria-labelledby="hero-h">
@@ -484,6 +484,7 @@ function Hero({ lang, tag, h1, desc, waMsg }: { lang: Lang; tag: string; h1: Rea
         <span className="hero-tag">{tag}</span>
         <h1 id="hero-h">{h1}</h1>
         <p className="hero-desc">{desc}</p>
+        {priceLine && <p className="hero-price" style={{ margin: '0 0 .9rem', fontSize: '1.05rem', fontWeight: 700 }}>{priceLine}</p>}
         <div className="hero-btns">
           <a href={WA(waMsg)} target="_blank" rel="noopener noreferrer" className="btn-primary">{u.waBtn}</a>
           <a href={`tel:${PHONE_TEL}`} className="btn-secondary"><span className="ico-tel" aria-hidden="true" /> {PHONE}</a>
@@ -822,7 +823,8 @@ export function ServicePage({ lang, s }: { lang: Lang; s: Service }) {
         { href: u.pricesHref, label: u.pricesLink },
       ]}>
         <Hero lang={lang} tag={`${s.icon} ${u.free} · ${u.hours}`} h1={<>{s.name[lang]}<br /><span className="accent">Antalya</span></>}
-          desc={s.intro[lang]} waMsg={waMsg} />
+          desc={s.intro[lang]} waMsg={waMsg}
+          priceLine={lang === 'tr' && s.id === 'paca' ? "Paça kısaltma fiyatı: ₺200'den. Fotoğraf gönderin, fiyatı hemen alın." : undefined} />
 
         <section className="sec" aria-labelledby="det-h">
           <div className="ctr" style={{ maxWidth: 720 }}>

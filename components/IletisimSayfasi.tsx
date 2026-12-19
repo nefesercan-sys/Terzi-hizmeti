@@ -97,7 +97,7 @@ const T = {
     },
   },
   en: {
-    title: `Contact Tailor Antalya · Phone, WhatsApp`,
+    title: `Contact Tailor Antalya · WhatsApp, Send a Photo, Get a Price`,
     desc: `Terzi Can tailor, Antalya: call or WhatsApp ${PHONE}. Hurma, Konyaaltı. Open daily 08:00–23:00. Send a photo, get the price today.`,
     tag: 'Antalya · Konyaaltı · Open daily 08:00–23:00',
     h1: 'Contact Terzi Can — Tailor in Antalya',

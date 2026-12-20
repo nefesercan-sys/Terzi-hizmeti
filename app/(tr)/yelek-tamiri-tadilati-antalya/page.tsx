@@ -112,8 +112,8 @@ export default function Page() {
                   <div><div className="price-tr">Yelek Tamiri ve Tadilatı</div></div>
                 </div>
                 <table className="price-table"><tbody>
-                  <tr><td>Yelek Daraltma</td><td>Fotoğrafa göre</td></tr>
-                  <tr><td>Yelek Boy / Omuz Ayarı</td><td>Fotoğrafa göre</td></tr>
+                  <tr><td>Yelek Daraltma</td><td>₺200'den</td></tr>
+                  <tr><td>Yelek Boy / Omuz Ayarı</td><td>₺200'den</td></tr>
                   <tr><td>Yelek Fermuarı Değişimi</td><td>Fotoğrafa göre</td></tr>
                   <tr><td>Düğme, Astar, Sökük Onarımı</td><td>Fotoğrafa göre</td></tr>
                 </tbody></table>

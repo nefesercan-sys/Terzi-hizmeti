@@ -363,7 +363,7 @@ export function districtMetadata(lang: Lang, d: District): Metadata {
   ];
   return {
     metadataBase: new URL(SITE),
-    title: { absolute: c.title },
+    title: { absolute: lang === 'tr' && d.slug === 'lara' ? 'Lara Terzi · Alo Terzi 0531 898 64 18 · Fiyat Al' : c.title },
     description: richPhotoPrice(c.desc, lang),
     keywords: fitKeywords(kw),
     // Türkçe + uzak bölge: dizine alınmasın, linkler takip edilsin.

@@ -23,7 +23,7 @@ const OG        = `${SITE}/antalya-terzi-can-dikim-tamir-tadilat.jpg`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: { absolute: "Otele Gelen Terzi Antalya · Terzi Çağır, Fiyat Al" },
+  title: { absolute: "Otele Gelen Terzi Antalya · Alo Terzi 0531 898 64 18" },
   description: resimFiyat(fitDesc("Antalya'da otele gelen terzi: Belek, Lara, Kundu, Kemer, Side bölgelerinde otelden alım, tadilat ve teslimat yapılır. Her gün 08:00–23:00.")),
   keywords: ['otele gelen terzi Antalya', 'otelde terzi hizmeti', 'Belek otel terzi', 'Lara otel terzi', 'Kemer otel terzi', 'Side otel terzi', 'acil terzi Antalya', 'turist terzi Antalya'],
   authors: [{ name: BIZ, url: SITE }],

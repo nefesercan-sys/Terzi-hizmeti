@@ -471,6 +471,7 @@ export const SERVICES: Service[] = [
   },
   {
     id: 'deri', icon: '🧤', time: 'none', priceFrom: 400,
+    extra: { href: '/deri-ceket-tadilati-antalya', label: { tr: 'Deri ceket ve deri mont tamiri sayfası', en: 'Leather jacket page (Turkish)', ru: 'Страница о коже (тур.)', de: 'Lederjacken-Seite (türkisch)' } },
     slug: { tr: 'deri-ceket-pantolon-tadilati', en: 'leather-jacket-alteration', ru: 'remont-kozhanoy-odezhdy', de: 'lederjacke-lederhose-aendern' },
     name: { tr: 'Deri Ceket ve Deri Pantolon Tadilatı', en: 'Leather Jacket & Leather Trousers Alteration', ru: 'Ремонт и подгонка кожаной одежды', de: 'Lederjacke und Lederhose ändern' },
     q: { tr: 'deri ceket tadilatı', en: 'leather jacket alteration', ru: 'ремонт кожаной куртки', de: 'Lederjacke ändern' },

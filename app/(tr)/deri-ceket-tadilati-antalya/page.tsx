@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   title: { absolute: "Deri Ceket Tamiri Antalya · Daraltma, Kol Kısaltma" },
   description:
-    "Deri ceket, pantolon ve yelek tamir ve tadilatı ₺400'den. Daraltma, kol kısaltma, onarım; net fiyat fotoğrafla. Eve ve otele servis.",
+    "Deri ceket, deri mont, pantolon ve yelek tamir ve tadilatı ₺400'den. Daraltma, kol kısaltma, onarım; net fiyat fotoğrafla. Eve ve otele servis.",
   keywords: fitKeywords([
     'deri ceket tadilatı', 'deri ceket tadilatı fiyat', 'deri ceket daraltma', 'deri ceket kol kısaltma', 'deri ceket tamiri', 'deri pantolon tadilatı', 'deri yelek tamiri', 'deri mont terzi', 'Antalya deri ceket terzi',
   ]),
@@ -70,11 +70,12 @@ const jsonLd = {
         '@type': 'AggregateOffer',
         priceCurrency: 'TRY',
         lowPrice: '400',
-        offerCount: 3,
+        offerCount: 4,
         offers: [
           { '@type': 'Offer', name: 'Deri Ceket Tamir / Tadilat', price: '400', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
           { '@type': 'Offer', name: 'Deri Pantolon Tamir / Tadilat', price: '400', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
           { '@type': 'Offer', name: 'Deri Yelek Tamir / Tadilat', price: '400', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
+          { '@type': 'Offer', name: 'Deri Mont Tamir / Tadilat', price: '400', priceCurrency: 'TRY', priceValidUntil: '2027-12-31' },
         ],
       },
     },
@@ -95,6 +96,7 @@ const jsonLd = {
       '@id': `${PAGE_URL}#faq`,
       mainEntity: [
         { '@type': 'Question', name: 'Deri ceket tadilatı fiyatı ne kadar?', acceptedAnswer: { '@type': 'Answer', text: 'Deri ceket, deri pantolon ve deri yelek tamir ve tadilatı ₺400\'den başlar. Net fiyat işin kapsamına ve deri cinsine göre, fotoğrafla WhatsApp\'tan söylenir.' } },
+        { '@type': 'Question', name: 'Deri mont tamiri fiyatı ne kadar?', acceptedAnswer: { '@type': 'Answer', text: "Deri mont tamir ve tadilatı ₺400'den başlar. Yırtık, delik, fermuar, daraltma ve kol kısaltma gibi işlerde net fiyat deri cinsine ve işin kapsamına göre, fotoğrafla WhatsApp'tan söylenir." } },
         { '@type': 'Question', name: 'Deri yelek ve deri pantolon tamiri yapıyor musunuz?', acceptedAnswer: { '@type': 'Answer', text: 'Evet. Deri ceket, deri pantolon ve deri yelekte tamir ve tadilat yapıyoruz; fiyatlar ₺400\'den başlar.' } },
         { '@type': 'Question', name: 'Deri etek tamiri ve tadilatı yapılıyor mu?', acceptedAnswer: { '@type': 'Answer', text: "Evet. Deri etekte kısaltma, daraltma ve onarım yapılır; tamir ve tadilat ₺400'den başlar. Yapılabilecek işlem derinin cinsine göre fotoğraftan değerlendirilir." } },
         { '@type': 'Question', name: 'Yırtık, delik veya yanık deri ceket ve pantolon tamir edilir mi?', acceptedAnswer: { '@type': 'Answer', text: "Çoğu zaman onarım mümkündür; yapılıp yapılamayacağı derinin cinsine ve hasarın boyutuna göre fotoğraftan değerlendirilir. Deri tamir ve tadilatı ₺400'den başlar; fotoğrafı WhatsApp'tan gönderin, net fiyatı söyleyelim." } },
@@ -136,7 +138,7 @@ export default function Page() {
             <p className="hero-desc">
               Deri ceket, deri pantolon ve deri yelekte daraltma, kol kısaltma ve onarım. Eve ve otele servis; her gün 08:00–23:00.
             </p>
-            <p className="hero-desc"><strong>Kısa cevap:</strong> Deri ceket, deri pantolon ve deri yelek tamir ve tadilatı ₺400'den başlar; net fiyat ve süre fotoğrafla WhatsApp'tan söylenir.</p>
+            <p className="hero-desc"><strong>Kısa cevap:</strong> Deri ceket, deri mont, deri pantolon ve deri yelek tamir ve tadilatı ₺400'den başlar; net fiyat ve süre fotoğrafla WhatsApp'tan söylenir.</p>
             <div className="hero-btns">
               <a href={WA_DEF} target="_blank" rel="noopener noreferrer" className="btn-primary">💬 Fotoğraf Gönderin →</a>
               <a href={`tel:${PHONE_TEL}`} className="btn-secondary"><span className="ico-tel" aria-hidden="true" /> {PHONE}</a>
@@ -160,6 +162,7 @@ export default function Page() {
                 <p className="price-desc">Fiyatlar başlangıç fiyatıdır; net fiyat fotoğrafa göre söylenir.</p>
                 <table className="price-table"><tbody>
                   <tr><td>Deri Ceket</td><td>₺400+</td></tr>
+                  <tr><td>Deri Mont</td><td>₺400+</td></tr>
                   <tr><td>Deri Pantolon</td><td>₺400+</td></tr>
                   <tr><td>Deri Yelek</td><td>₺400+</td></tr>
                   <tr><td>Deri Etek</td><td>₺400+</td></tr>
@@ -198,6 +201,7 @@ export default function Page() {
             </div>
             {[
               ['Deri ceket tadilatı fiyatı ne kadar?', 'Deri ceket, deri pantolon ve deri yelek tamir ve tadilatı ₺400\'den başlar. Net fiyat işin kapsamına ve deri cinsine göre, fotoğrafla WhatsApp\'tan söylenir.'],
+              ['Deri mont tamiri fiyatı ne kadar?', "Deri mont tamir ve tadilatı ₺400'den başlar. Yırtık, delik, fermuar, daraltma ve kol kısaltma gibi işlerde net fiyat deri cinsine ve işin kapsamına göre, fotoğrafla WhatsApp'tan söylenir."],
               ['Deri yelek ve deri pantolon tamiri yapıyor musunuz?', 'Evet. Deri ceket, deri pantolon ve deri yelekte tamir ve tadilat yapıyoruz; fiyatlar ₺400\'den başlar.'],
               ['Deri etek tamiri ve tadilatı yapılıyor mu?', "Evet. Deri etekte kısaltma, daraltma ve onarım yapılır; tamir ve tadilat ₺400'den başlar. Yapılabilecek işlem derinin cinsine göre fotoğraftan değerlendirilir."],
               ['Yırtık, delik veya yanık deri ceket ve pantolon tamir edilir mi?', "Çoğu zaman onarım mümkündür; yapılıp yapılamayacağı derinin cinsine ve hasarın boyutuna göre fotoğraftan değerlendirilir. Deri tamir ve tadilatı ₺400'den başlar; fotoğrafı WhatsApp'tan gönderin, net fiyatı söyleyelim."],
@@ -212,7 +216,7 @@ export default function Page() {
               </div>
             ))}
             <p style={{ marginTop: '1.2rem' }}>
-              Genel fiyatlar için <a href="/antalya-terzi-fiyatlari">terzi fiyat listesine</a>, tüm hizmetler için <a href="/antalya-terzi">Antalya terzi sayfasına</a> bakabilirsiniz.
+              Kumaş mont ve şişme mont için <a href="/mont-tamiri-tadilati-antalya">mont tamiri sayfasına</a>, genel fiyatlar için <a href="/antalya-terzi-fiyatlari">terzi fiyat listesine</a>, tüm hizmetler için <a href="/antalya-terzi">Antalya terzi sayfasına</a> bakabilirsiniz.
             </p>
           </div>
         </section>

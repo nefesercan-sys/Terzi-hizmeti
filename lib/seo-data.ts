@@ -431,6 +431,7 @@ export const SERVICES: Service[] = [
   },
   {
     id: 'mont', icon: '🧥', time: 'next',
+    extra: { href: '/mont-tamiri-tadilati-antalya', label: { tr: 'Mont tamiri ve tadilatı sayfası', en: 'Coat & jacket repair page (Turkish)', ru: 'Страница ремонта курток (тур.)', de: 'Jacken-Reparatur-Seite (türkisch)' } },
     damage: true,
     rows: { tr: [['Mont kısaltma ve daraltma', '₺400\'den'], ['Palto ve kaban kısaltma, daraltma', '₺400\'den'], ['Fermuar değişimi', '₺300\'den'], ['Yanık onarımı', '₺400\'den'], ['Yırtık, sökük, delik onarımı', 'Fotoğrafa göre']]},
     slug: { tr: 'mont-palto-tadilati', en: 'coat-jacket-alteration', ru: 'podgonka-kurtki-palto', de: 'mantel-jacke-aendern' },

@@ -19,9 +19,9 @@ const TODAY     = lastMod('/mont-fermuar-degisimi-antalya', '2026-11-03');
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: { absolute: "Mont Fermuar Tamiri ve Değişimi Fiyatı · ₺300'den · Antalya" },
+  title: { absolute: "Mont Fermuarı Değiştirme Fiyatı: ₺300'den · Aynı Gün" },
   description:
-    resimFiyat("Mont, kaban ve ceket fermuarı değişimi ₺300'den; kalın ve su geçirmez montlar dahil. Normal iş aynı gün, acil 1–2 saat."),
+    resimFiyat("Mont ve kaban fermuarı mı bozuldu? Değişim ₺300'den, kalın ve su geçirmez montlar dahil. Aynı gün teslim. Fotoğraf atın, net fiyatı öğrenin."),
   keywords: fitKeywords([
     'mont fermuarı değiştirme', 'mont fermuarı değişimi fiyatları', 'mont fermuar tamiri Antalya',
     'kaban fermuarı değişimi', 'ceket fermuarı değişimi', 'su geçirmez mont fermuarı',

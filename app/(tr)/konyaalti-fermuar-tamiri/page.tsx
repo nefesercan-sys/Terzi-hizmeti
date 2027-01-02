@@ -24,9 +24,9 @@ const TODAY     = lastMod('/konyaalti-fermuar-tamiri', '2026-10-04');
 // sayfaları genel sayfalara göre daha hızlı ve yüksek sıralar.
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: { absolute: "Fermuar Tamiri Konyaaltı · Pantolon, Ceket, Mont" },
+  title: { absolute: "Konyaaltı Fermuar Tamircisi · Hurma Atölyesi, 08–23" },
   description:
-    resimFiyat("Pantolon, mont, ceket ve çanta fermuarı ₺300'den. Normal iş aynı gün, acil 1–2 saat. Eve ve otele servis."),
+    resimFiyat("Konyaaltı Hurma'da fermuar tamiri ve değişimi. Acil işler 1–2 saatte, haftanın 7 günü 08–23. Eve ve otele servis. Fotoğraf atın, fiyat alın."),
   keywords: fitKeywords([
     'fermuar tamiri Konyaaltı', 'fermuar değişimi Antalya', 'fermuar tamiri Antalya',
     'pantolon fermuarı değişimi', 'mont fermuarı tamiri', 'ceket fermuarı değişimi',
